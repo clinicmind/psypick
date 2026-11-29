@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "brief_zh": [
+        "BPD 嚴重程度組內改善幅度大（d = -1.32，95% CI -1.99 至 -0.64）",
+        "抑鬱大幅下降（k = 4，d = -1.04，95% CI -1.33 至 -0.75）；整體精神病理中度下降（d = -0.73）",
+        "合併脫落率 29%（95% CI 23% 至 36%），即保留率約 71%"
+      ],
+      "category": "研究與證據",
+      "caution": "主要是組內前後比較，非與對照組直接比較；異質性高，直接比較 DBT 技巧訓練與其他治療的證據仍不足。",
+      "ethics_flags": [],
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "7 項研究納入回顧，5 項進入統合分析；結果以組內前後比較為主，異質性高，需更多直接對照試驗。",
+      "evidence_quote": "large within-arm improvement (d = -1.32)",
+      "kind": "research",
+      "model_names": [],
+      "page_date": "2026-06-11",
+      "population": [
+        "成人邊緣人格障礙患者"
+      ],
+      "slug": "stand-alone-dbt-skills-training-bpd-meta-analysis",
+      "source": {
+        "author_name": "Maria Arqueros 等，Personality Disorders: Theory, Research, and Treatment",
+        "content": "2026 年 11 月刊，6 月 11 日網上首發；DBT 技巧訓練的症狀改善基準數據。",
+        "title": "Stand-alone dialectical behavior therapy skills training for borderline personality disorder: A systematic review and meta-analysis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42275028/"
+      },
+      "summary_en": "A systematic review and meta-analysis found stand-alone DBT skills training groups for adults with borderline personality disorder were linked to large symptom reductions and about 71% retention, though evidence rests mainly on within-arm pre-post comparisons with substantial heterogeneity.",
+      "summary_zh": "系統性回顧與統合分析發現，單獨使用 DBT 技巧訓練小組治療成人邊緣人格障礙，症狀改善幅度大，保留率約七成，但證據以組內前後比較為主，異質性高。",
+      "supervision_questions": [
+        "只做技巧訓練、不用完整 DBT 時，哪些個案適合？",
+        "29% 脫落率對臨床安排有咩提示？"
+      ],
+      "tags": [
+        "DBT",
+        "邊緣人格障礙",
+        "統合分析",
+        "技巧訓練"
+      ],
+      "title_en": "Stand-alone dialectical behavior therapy skills training for borderline personality disorder: A systematic review and meta-analysis",
+      "title_zh": "單獨 DBT 技巧訓練治療邊緣人格障礙：系統性回顧與統合分析",
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "brief_zh": [
+        "12 個模式的刻意練習套裝（完整錄影、結構化練習、參考文獻、講者簡介），包括 DBT、情緒聚焦治療、EFT 伴侶治療、基模治療等",
+        "臨床範本工具包免費取用：EFT 伴侶治療、DBT（日記卡、連鎖分析）、督導紀錄等，附已填寫範例",
+        "另有督導及諮詢、多元文化取向、治療師個人議題（Person of the Therapist）及 AI 培訓資源"
+      ],
+      "category": "進修培訓",
+      "caution": "資源不屬學位課程，不計研究生學分；不提供 CE 學分；原頁無標示發佈日期。",
+      "ethics_flags": [],
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "培訓資源介紹頁，非研究；內容免費開放，模式包括 DBT、EFT 等 12 個治療取向。",
+      "evidence_quote": "Every resource on this page is free",
+      "kind": "training",
+      "model_names": [],
+      "page_date": "",
+      "population": [
+        "執業治療師",
+        "臨床督導",
+        "研究生"
+      ],
+      "slug": "sentio-free-therapist-training-deliberate-practice",
+      "source": {
+        "author_name": "Sentio University",
+        "content": "洛杉磯非營利機構 Sentio University 免費治療師培訓資源庫；開放取用，毋須報名。",
+        "title": "Free Therapist Training Resources | Sentio University",
+        "url": "https://sentio.org/free-therapist-training"
+      },
+      "summary_en": "Sentio University offers a free deliberate practice library covering 12 therapy models including DBT and emotion-focused therapy, with full recordings, structured exercises and clinical templates, plus supervision, multicultural and AI training resources, all free and self-paced.",
+      "summary_zh": "Sentio University 免費開放刻意練習資源庫，涵蓋 DBT、情緒聚焦治療等 12 個治療模式的完整錄影、結構化練習及臨床範本，另有督導、多元文化及 AI 培訓資源，全部免費自學。",
+      "supervision_questions": [
+        "刻意練習點樣放入督導時段？",
+        "邊個模式嘅練習最啱你目前嘅個案？"
+      ],
+      "tags": [
+        "刻意練習",
+        "DBT",
+        "EFT",
+        "督導",
+        "免費資源"
+      ],
+      "title_en": "Free Therapist Training Resources: Deliberate Practice Library Across 12 Therapy Models",
+      "title_zh": "Sentio 免費治療師刻意練習資源庫：12 個治療模式",
+      "training": {
+        "audience_level": "執業治療師、臨床督導、研究生",
+        "ce_credits": "無",
+        "deadline": "",
+        "event_date": "隨選",
+        "format": "線上自學（錄影及練習）",
+        "language": "英文",
+        "price": "免費",
+        "price_tier": "免費",
+        "provider": "Sentio University",
+        "signup_url": "https://sentio.org/free-therapist-training",
+        "topic": "刻意練習：DBT、EFT 等 12 個治療模式"
+      },
+      "type": "case",
+      "verify_needed": true,
+      "verify_reason": "原頁無標示發佈日期"
+    }
+  ],
+  "run_at": "2026-11-29T13:30:00+00:00",
+  "version": 2
+}
