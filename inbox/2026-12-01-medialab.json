@@ -1,0 +1,134 @@
+{
+  "version": 2,
+  "run_at": "2026-12-01T13:59:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "title_zh": "ImpactBench 與 AI 營養標籤：量度 AI 對人類福祉影響的開放基準",
+      "title_en": "ImpactBench and AI Nutrition Labels: an open benchmark of AI's impact on human wellbeing",
+      "summary_zh": "MIT Media Lab「Advancing Humans with AI」（AHA）計劃聯同 UC Berkeley Haas、USC Marshall Neely Center 與 Psychology of Technology Institute，於 2026 年 10 月 7 日推出 ImpactBench：以 800 項指標、26 套專家基準，評測前沿 AI 模型對人類心理、自主性與福祉的影響，並把結果轉化為消費者可讀的「AI 營養標籤」。初步結果顯示，所有受測模型「避免傷害」的表現都優於「主動促進人類蓬勃」，而支援使用者學習與能動性是最弱一環。",
+      "summary_en": "The MIT Media Lab's Advancing Humans with AI (AHA) program, with UC Berkeley Haas, USC Marshall's Neely Center and the Psychology of Technology Institute, launched ImpactBench on 7 October 2026: an open framework evaluating frontier AI models across 800 metrics and 26 expert benchmarks for their impact on human psychology, autonomy and wellbeing, translated into consumer-facing AI Nutrition Labels. Early signals: every model tested performed better at avoiding harm than at actively promoting human flourishing, and supporting users' learning and agency was the weakest category.",
+      "category": "AI 與倫理",
+      "kind": "product",
+      "evidence_hint": "產品宣稱",
+      "evidence_note": "MIT Media Lab 官方發布（2026-10-07 新聞稿）；由 80 多位、40 多間機構的專家參與建構，團隊曾做五次獨立穩健性檢查；屬框架發布與初步訊號，非同儕審查論文。",
+      "evidence_quote": "ImpactBench asks what AI does to people",
+      "page_date": "2026-10-07",
+      "brief_zh": [
+        "以 800 項指標、26 套基準，量度 AI 對心理、身體與社會福祉的影響",
+        "結果轉化為「AI 營養標籤」，讓公眾一眼比較不同模型的影響",
+        "初步發現：模型較擅長避免傷害，支援學習與能動性最弱"
+      ],
+      "caution": "屬框架發布與初步測試結果，非同儕審查研究；標籤評級會隨基準更新而變，不宜視為個別系統安全性的定論。基準由研究團隊牽頭建構，其獨立性仍待外界驗證。",
+      "supervision_questions": [
+        "當個案日常使用 AI 聊天工具時，你會如何與他討論這些工具對其情緒、思考與自主性的影響？"
+      ],
+      "tags": [
+        "AI倫理",
+        "MIT Media Lab",
+        "AI與福祉",
+        "評測基準"
+      ],
+      "population": [
+        "臨床心理師",
+        "輔導員",
+        "AI 使用者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.media.mit.edu/posts/researchers-launch-ai/",
+        "title": "Researchers Launch AI Nutrition Labels, A New Tool Measuring AI's Impact on Human Wellbeing",
+        "author_name": "MIT Media Lab"
+      }
+    },
+    {
+      "type": "case",
+      "title_zh": "蘇格拉底遇上核安全：以腦波感測比較三種 AI 學習互動策略",
+      "title_en": "Socrates went Nuclear: Comparing Interaction Strategies for AI systems in a Learning Context using Brain Sensing",
+      "summary_zh": "MIT Media Lab Fluid Interfaces 團隊比較三種 AI 學習互動設計：無限制聊天機械人、只給提示不給答案的「蘇格拉底模式」，以及按腦波認知投入即時調節難度的適應式導師系統。50 名參加者學習核安全知識：無限制模式的即時學習增益最高（p<.03，d>0.80），但使用模式分析顯示多屬直接取答案，未必是深層學習；適應式模式的腦波認知投入顯著較高（p=.018）。",
+      "summary_en": "Researchers at MIT Media Lab's Fluid Interfaces group compared three designs for user-AI interaction in learning: an unrestricted conversational bot, a pedagogically constrained Socratic bot that gives hints without final answers, and a non-conversational adaptive tutor adjusting difficulty from brain-signal cognitive engagement. Fifty participants learned nuclear safety protocols. The unrestricted chatbot produced higher immediate learning gains (p<.03, d>0.80), but usage patterns suggested direct answer retrieval rather than deeper learning; the adaptive condition generated significantly higher EEG engagement (p=.018).",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "HAI 2026 同儕審查會議論文（ACM，DOI: 10.1145/3841580.3841620）；50 名參加者的三條件對照實驗，以 Muse 腦波頭帶量度認知投入；學習成果只測即時後測。",
+      "evidence_quote": "Students are adopting LLMs at scale.",
+      "page_date": "2026-11-16",
+      "brief_zh": [
+        "無限制 AI 的即時測驗增益最高，但多屬直接取答案",
+        "蘇格拉底式提示組參加者逐漸退出思考",
+        "按腦波調節難度的系統帶來最高認知投入"
+      ],
+      "caution": "樣本僅 50 人、單一學科（核安全知識）、只測即時後測；「學習增益」不等於長期保留或理解。腦波投入以消費級 Muse 頭帶量度，精度有限，不宜過度演繹。",
+      "supervision_questions": [
+        "若學生或個案以 AI 完成學習或反思練習，你會如何分辨「做到」與「學到」？"
+      ],
+      "tags": [
+        "AI與學習",
+        "腦機介面",
+        "MIT Media Lab",
+        "認知投入"
+      ],
+      "population": [
+        "教育心理學家",
+        "輔導員",
+        "教師"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.media.mit.edu/publications/socrates-went-nuclear-comparing-interaction-strategies-for-ai-systems-in-a-learning-context-using-brain-sensing/",
+        "title": "Socrates went Nuclear: Comparing Interaction Strategies for AI systems in a Learning Context using Brain Sensing",
+        "author_name": "Deffarges, Kosmyna & Maes / MIT Media Lab (HAI 2026)"
+      }
+    },
+    {
+      "type": "case",
+      "title_zh": "邁向閉環化學介面：以穿戴系統感測情緒並調節生理",
+      "title_en": "Towards Closed-Loop Chemical Interfaces: Sensing Mood and Modulating Physiology Through Wearable Systems",
+      "summary_zh": "MIT Media Lab Fluid Interfaces 的碩士研究提出「閉環化學介面」：穿戴裝置先感測使用者當下狀態，再經皮遞送物質調節生理。感測方面，個人化模型以 7 天每小時生態瞬時評估，從平價智能手錶解碼六個 BRUMS 情緒維度（包括抑鬱、緊張、憤怒）；另一研究在手機使用前預測使用者事後會否後悔（N=21，1,445 次使用，AUC=.740）。遞送方面，載有 100 mg 咖啡因的超聲波裝置在雙盲研究出現心血管差異訊號（p=0.025，d=1.48）。論文同時討論心理私隱、同意與依賴的倫理治理。",
+      "summary_en": "An MIT Media Lab master's thesis (Kye Shimizu, supervised by Pattie Maes) advances closed-loop chemical interfaces: wearables that sense a user's momentary state and modulate physiology through transdermal substance delivery. Personalized models trained on 7 days of hourly ecological momentary assessment decode six BRUMS mood dimensions (including depression and tension) from a low-cost smartwatch; a companion study predicts pre-session whether users will later regret a smartphone session (N=21, 1,445 sessions, AUC=.740). A double-blind study of a sonophoresis device with a 100 mg caffeine reservoir found measurable cardiovascular differences (p=0.025, d=1.48). The thesis also analyses ethics and governance of physiological actuation, mental privacy, consent and dependency.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "MIT 媒體藝術與科學碩士論文（2026 年 9 月，指導教授 Pattie Maes），非同儕審查期刊論文；含三項人體／實境研究，樣本小（N=21、N=26），閉環系統尚未真正接通。",
+      "evidence_quote": "can now both detect and predict mood",
+      "page_date": "2026-08-19",
+      "brief_zh": [
+        "智能手錶可解碼六個情緒維度，包括抑鬱與緊張",
+        "可在手機使用前預測事後後悔（AUC=.740）",
+        "經皮遞送咖啡因的雙盲研究出現生理效應訊號"
+      ],
+      "caution": "碩士論文，未經同儕審查；樣本細、效應屬早期訊號。經皮遞送物質涉及同意、依賴與安全風險，離臨床應用甚遠，切勿視為治療方法。",
+      "supervision_questions": [
+        "若穿戴裝置能自動因應情緒向身體遞送物質，臨床上的知情同意與自主應如何把關？"
+      ],
+      "tags": [
+        "情感運算",
+        "穿戴裝置",
+        "MIT Media Lab",
+        "情緒感測"
+      ],
+      "population": [
+        "臨床心理師",
+        "數碼心理健康研究者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "經皮遞送物質的同意與依賴風險",
+        "心理私隱"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://www.media.mit.edu/publications/towards-closed-loop-chemical-interfaces-sensing-mood-and-modulating-physiology-through-wearable-systems/",
+        "title": "Towards Closed-Loop Chemical Interfaces: Sensing Mood and Modulating Physiology Through Wearable Systems",
+        "author_name": "Kye Shimizu / MIT Media Lab"
+      }
+    }
+  ]
+}
