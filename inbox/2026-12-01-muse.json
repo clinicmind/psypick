@@ -1,0 +1,973 @@
+{
+  "version": 2,
+  "run_at": "2026-12-01T01:15:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "llm-mental-health-scoping-review-241-sources",
+      "title_zh": "大型語言模型在心理健康領域：臨床前景、人為因素與推行挑戰的範圍綜述",
+      "title_en": "Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges",
+      "summary_zh": "這篇範圍綜述綜合 241 份文獻，描繪大型語言模型在心理健康臨床應用的證據全貌。隨機對照試驗多數只見輕微或無組間差異，非對照研究的效果較大，但不能歸因於模型本身。作者指出，證據基礎仍處早期階段，效果受推行情境、披露方式及使用者信任等因素影響。",
+      "summary_en": "A scoping review of 241 sources mapping LLM applications in mental health care. RCTs mostly show modest or null effects; the evidence base is early-stage and highly context-dependent.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "範圍綜述（PRISMA-ScR），納入 241 份文獻；未做研究層面的偏差風險評估，亦無預先註冊方案。",
+      "evidence_quote": "effects are often modest",
+      "page_date": "2026-11-27",
+      "brief_zh": [
+        "隨機對照試驗的效果多屬輕微或無差異，與非對照研究的較大效果形成對比。",
+        "披露 AI 身份的實驗顯示，使用者對同理心的評價會下降。",
+        "作者建議優先做設計嚴謹的長期試驗，並建立人為監督的管治框架。"
+      ],
+      "caution": "綜述涵蓋預印本與商業部署文獻，證據異質性高；篩選過程曾用 LLM 輔助，雖有人手覆核，仍需留意篩選偏差。",
+      "supervision_questions": [
+        "向求助者披露 AI 身份時，如何維持治療聯盟而不削弱信任？",
+        "在什麼情境下，LLM 工具可作為輔助，而非取代人際治療？"
+      ],
+      "tags": [
+        "大型語言模型",
+        "生成式 AI",
+        "範圍綜述",
+        "治療聯盟",
+        "AI 倫理"
+      ],
+      "population": [
+        "一般大眾",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://mental.jmir.org/2026/1/e101785",
+        "title": "Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges",
+        "author_name": "JMIR Mental Health"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "digital-mental-health-emergency-care-children-review",
+      "title_zh": "在兒童及青少年急症護理環境中推行數碼心理健康介入措施：系統綜述",
+      "title_en": "Implementing Digital Mental Health Interventions for Children and Young People in Emergency Care Settings: Systematic Review",
+      "summary_zh": "這篇系統綜述納入 13 項研究，評估數碼心理健康介入措施在兒童及青少年急症環境中的可接受性、適切性、可行性及成本效益。遙距精神科診療與結構化跟進電話最受接納，兒童及青少年重視切合年齡的設計及與醫護人員保持聯繫。",
+      "summary_en": "A systematic review of 13 studies on digital mental health interventions for children and young people in emergency care. Telepsychiatry and structured follow-up calls were broadly acceptable; feasibility and cost-effectiveness varied.",
+      "category": "臨床實務",
+      "kind": "research",
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "系統綜述，納入 13 項研究，共 1,495 名病人；可接受性等結果屬事後追加的次級分析，非原先預設結果。",
+      "evidence_quote": "DMHIs were broadly acceptable",
+      "page_date": "2026-11-26",
+      "brief_zh": [
+        "13 項研究中，遙距精神科診療及跟進電話的接受度最高。",
+        "電子認知行為治療較適合已有治療經驗的青少年；有暴力行為史者，短訊介入效果有限。",
+        "醫護人員擔心需要專人協助的介入會增加工作量。"
+      ],
+      "caution": "納入研究只有 13 項，成本效益證據薄弱；事後追加結果須謹慎解讀，不宜直接推論為急症室常規做法。",
+      "supervision_questions": [
+        "在急症室引入數碼介入時，如何確保危機個案仍得到即時人手支援？",
+        "如何按青少年年齡及過往治療經驗，選擇合適的數碼介入形式？"
+      ],
+      "tags": [
+        "數碼心理健康",
+        "兒童及青少年",
+        "急症護理",
+        "系統綜述",
+        "遙距治療"
+      ],
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://mental.jmir.org/2026/1/e90489",
+        "title": "Implementing Digital Mental Health Interventions for Children and Young People in Emergency Care Settings: Systematic Review",
+        "author_name": "JMIR Mental Health"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "risk-governance-generative-ai-mental-health-safety",
+      "title_zh": "生成式 AI 心理健康支援的風險管治：多輪對話安全架構",
+      "title_en": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
+      "summary_zh": "研究團隊提出一個可攜式的模型外安全管治架構，結合情境風險偵測、推理驗證及按既定流程生成回應，處理多輪心理健康對話中不斷變化的風險。現有安全方法多只偵測風險，甚少規範模型在風險演變時如何回應。",
+      "summary_en": "A portable, model-external safety governance architecture combining contextual risk detection, reasoning-based verification and protocol-guided responses for multi-turn mental health conversations.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "架構開發及評估研究，以合成對話作測試，非真實臨床對話；屬前期驗證。",
+      "evidence_quote": "protocol-guided response generation",
+      "page_date": "2026-11-27",
+      "brief_zh": [
+        "架構分三層：偵測風險、驗證推理、按流程生成回應。",
+        "針對現有安全機制只偵測、不規範回應的缺口。",
+        "設計為模型外、可攜式，可套用於不同大型語言模型。"
+      ],
+      "caution": "大部分作者受僱於贊助研究的 Sword Health，存在利益衝突；評估用合成對話，未經真實求助者驗證，不可視為臨床安全保證。",
+      "supervision_questions": [
+        "AI 支援工具在多輪對話中偵測到風險升級時，應如何決定何時轉介真人？",
+        "機構採用第三方 AI 心理健康工具前，應要求哪些安全驗證證據？"
+      ],
+      "tags": [
+        "生成式 AI",
+        "風險管治",
+        "對話安全",
+        "自殺風險",
+        "數碼心理健康"
+      ],
+      "population": [
+        "一般大眾",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "利益衝突：部分作者受僱於贊助研究的 Sword Health"
+      ],
+      "source": {
+        "url": "https://www.nature.com/articles/s41746-026-03510-8",
+        "title": "Risk governance for generative AI mental health support: a multi-turn safety architecture",
+        "author_name": "npj Digital Medicine"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "generative-ai-psychotherapy-multicountry-qualitative",
+      "title_zh": "心理治療中的生成式人工智能：多國心理健康專業人員開放式問卷回應的質性分析",
+      "title_en": "Generative artificial intelligence in psychotherapy: a multicountry qualitative analysis of mental health professionals' open-text survey responses",
+      "summary_zh": "研究分析 354 名來自 25 個國家的心理健康專業人員的自由文字回應，是首個同類多國質性分析。四大主題包括：治療關係至上、只接受有條件的臨床及行政用途、對潛在傷害的憂慮，以及培訓與管治嚴重落後。受訪者接受 AI 用於文件撰寫及心理教育，但對直接治療工作有明顯保留。",
+      "summary_en": "Qualitative analysis of free-text responses from 354 mental health professionals in 25 countries. Clinicians accept GenAI for documentation and psychoeducation but resist direct therapeutic work, citing the irreplaceable therapeutic relationship.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "質性主題分析，樣本為便利抽樣，共 766 名受訪者中的 354 人提供實質回應；結果反映觀點分佈，不宜推論為盛行率。",
+      "evidence_quote": "AI cannot replicate the relational",
+      "page_date": "2026-11-17",
+      "brief_zh": [
+        "治療關係被視為不可取代，AI 無法複製關係中具身及共創的層面。",
+        "文件、心理教育及報告撰寫獲接納，直接治療工作則受保留。",
+        "憂慮包括保密、弱勢病人風險、依賴及從業者技能退化。",
+        "培訓、專業指引及監管框架明顯落後於實際應用。"
+      ],
+      "caution": "便利抽樣，留言者年齡較大、非城市執業者較多，結果未必代表全體從業者；質性研究不提供效果量。",
+      "supervision_questions": [
+        "督導中如何與受督導者討論 AI 工具的使用界線，特別是直接治療用途？",
+        "機構應如何補上 AI 能力培訓及倫理指引的缺口？"
+      ],
+      "tags": [
+        "生成式 AI",
+        "心理治療",
+        "治療關係",
+        "質性研究",
+        "專業人員觀點"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783030/",
+        "title": "Generative artificial intelligence in psychotherapy: a multicountry qualitative analysis of mental health professionals' open-text survey responses",
+        "author_name": "BMJ Mental Health"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "art-therapy-mechanism-translational-framework",
+      "title_zh": "以機制為本的轉化框架釐清心理健康領域的藝術治療",
+      "title_en": "Clarifying art therapy in mental health through a mechanism-informed translational framework",
+      "summary_zh": "這篇觀點文章釐清藝術治療作為受規管專業的定位，把它與廣義藝術健康活動及社會處方區分開來。作者提出五個假設的轉變機制，包括創意自我表達、具身經驗、外化與具體化、象徵與隱喻，以及關係調諧，並建議以可觀察的治療中指標來驗證這些機制。",
+      "summary_en": "A Perspective clarifying art therapy as a regulated profession and proposing five hypothesized mechanisms of change—creative self-expression, embodiment, externalization, symbolism and metaphor, and relational attunement—to guide translational research.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "觀點文章，提出概念框架及五個假設機制，無新實證數據；機制有待實證檢驗。",
+      "evidence_quote": "five hypothesized mechanisms of change",
+      "page_date": "2026-11-26",
+      "brief_zh": [
+        "區分藝術治療、藝術健康活動及社會處方三者，避免概念混淆。",
+        "五個機制可轉化為治療中可觀察的行為、關係及情感指標。",
+        "框架旨在推動跨學科研究及臨床轉化。"
+      ],
+      "caution": "機制屬假設性質，未經實證確立；不宜向讀者呈現為已證實的療效機制。",
+      "supervision_questions": [
+        "在藝術治療督導中，如何觀察及記錄關係調諧等機制的治療中表現？",
+        "如何向服務使用者解釋藝術治療與一般藝術活動的分別？"
+      ],
+      "tags": [
+        "藝術治療",
+        "轉變機制",
+        "觀點文章",
+        "創意藝術治療",
+        "心理治療"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://www.nature.com/articles/s44220-026-00754-x",
+        "title": "Clarifying art therapy in mental health through a mechanism-informed translational framework",
+        "author_name": "Nature Mental Health"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "llmpatients-virtual-patient-psychotherapy-training",
+      "title_zh": "LLMPatients：用於多節心理治療訓練的可解釋大型語言模型虛擬病人平台",
+      "title_en": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
+      "summary_zh": "LLMPatients 是一個開源平台，以大型語言模型模擬病人，供心理治療學生進行 11 節的訓練。每位虛擬病人按 PDM-2 架構設定可解釋的臨床檔案，具備隨對話演變的情感狀態及跨節記憶；每節結束後，平台會指出治療師可能的失誤，供導師討論。初步評估顯示可用性高，但對學習成效的影響尚未測試。",
+      "summary_en": "An open-source platform simulating virtual patients across an 11-session psychotherapy training pathway, with interpretable PDM-2 profiles, persistent memory and post-session misstep feedback. Usability was high; learning effects remain untested.",
+      "category": "臨床實務",
+      "kind": "product",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "平台開發及可行性評估，樣本小（15 名學生、2 名導師）；失誤偵測誤報率高，須由導師覆核；學習成效未經測試。",
+      "evidence_quote": "mean System Usability Scale score 90/100",
+      "page_date": "2026-11-25",
+      "brief_zh": [
+        "11 節連續訓練，虛擬病人具備持續記憶及情感狀態演變。",
+        "30 條 11 節軌跡中，連續性測試通過 85/90 項。",
+        "失誤偵測能找出 131/150 項預設錯誤，但亦誤標 62/150 項恰當回應。",
+        "學習成效尚未測試，只證明技術可行。"
+      ],
+      "caution": "失誤偵測誤報率約四成，絕不可直接用作評核；模擬病人不等同真實病人，作者亦明言不確立臨床有效性。",
+      "supervision_questions": [
+        "如何在督導中使用虛擬病人練習，同時避免學生把模擬互動誤當真實臨床經驗？",
+        "自動失誤提示應如何結合導師判斷，而非取代督導討論？"
+      ],
+      "tags": [
+        "虛擬病人",
+        "大型語言模型",
+        "心理治療訓練",
+        "督導",
+        "PDM-2"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1920920/full",
+        "title": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
+        "author_name": "Frontiers in Digital Health"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "eft-transdiagnostic-depression-anxiety-quasi-experimental",
+      "title_zh": "跨診斷情緒聚焦治療對抑鬱與焦慮症狀的療效：準實驗研究",
+      "title_en": "Efficacy of Transdiagnostic Emotion-Focused Therapy in the Treatment of Depression and Anxiety Symptoms: A Quasi-Experimental Study",
+      "summary_zh": "40 名有抑鬱焦慮症狀的大學生接受 12 至 16 節遙距跨診斷情緒聚焦治療（EFT-T），治療前設 4 週等候期作對照。治療後各項指標均有大幅改善，6 個月及 12 個月跟進時效果大致維持。",
+      "summary_en": "Teletherapy-delivered transdiagnostic EFT produced large pre-post improvements in 40 university students with depression and anxiety, largely maintained at 6- and 12-month follow-up.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "準實驗設計，設 4 週等候期對照，n=40，無隨機分組。",
+      "evidence_quote": "The EFT-T showed large pre–post changes",
+      "page_date": "2026-11-18",
+      "brief_zh": [
+        "首批評估遙距 EFT-T 的研究之一。",
+        "樣本為大學生臨床群體，12–16 節。",
+        "6 個月及 12 個月跟進效果維持。"
+      ],
+      "caution": "樣本小（n=40），無隨機對照，結果未必推及一般成人或嚴重個案。",
+      "supervision_questions": [
+        "遙距形式如何影響 EFT 體驗性技術的運用？",
+        "等候期對照能否排除自然緩解？"
+      ],
+      "tags": [
+        "EFT",
+        "情緒聚焦治療",
+        "跨診斷",
+        "遙距治療",
+        "抑鬱",
+        "焦慮"
+      ],
+      "population": [
+        "大專生"
+      ],
+      "verify_needed": true,
+      "verify_reason": "Wiley 原頁被擋（403），以 IFP 轉載摘要核實；期刊名以 Trinity College Dublin 學者頁確認",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/capr.70234",
+        "title": "Efficacy of Transdiagnostic Emotion-Focused Therapy in the Treatment of Depression and Anxiety Symptoms: A Quasi-Experimental Study",
+        "author_name": "Counselling and Psychotherapy Research"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "mechanisms-change-depression-attachment-reappraisal",
+      "title_zh": "抑鬱症治療的轉變機制：依附、再評價與抑制的角色",
+      "title_en": "Mechanisms of Change in the Treatment of Depression: On the Role of Attachment, Reappraisal and Suppression",
+      "summary_zh": "對 198 名嚴重抑鬱症住院病人的隨機臨床試驗作二次分析，比較基模治療與認知行為治療。結果顯示依附、表達抑制與認知再評價並不預測其後症狀變化，亦不中介治療效果；反而是症狀減輕後，再評價與抑制才隨之改善。",
+      "summary_en": "A secondary analysis of an RCT (n=198 inpatients with severe depression) found attachment, suppression and reappraisal did not predict or mediate symptom change; instead, symptom reduction preceded improvements in reappraisal and suppression.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "隨機臨床試驗二次分析，n=198，貝葉斯隨機截距交叉滯後模型。",
+      "evidence_quote": "they do not mediate treatment effects",
+      "page_date": "2026-11-20",
+      "brief_zh": [
+        "機制變項不中介療效，挑戰「先改機制、後減症狀」的假設。",
+        "症狀減輕先行，機制改善隨後。",
+        "基模治療與 CBT 在機制上無差異。"
+      ],
+      "caution": "二次分析、住院嚴重個案，未必推及門診輕中度抑鬱；機制量度為自陳量表。",
+      "supervision_questions": [
+        "若機制改善是症狀減輕的結果，治療焦點應如何調整？",
+        "「何時介入」比「用何介入」更重要嗎？"
+      ],
+      "tags": [
+        "抑鬱症",
+        "轉變機制",
+        "基模治療",
+        "CBT",
+        "依附",
+        "情緒調節"
+      ],
+      "population": [
+        "成人"
+      ],
+      "verify_needed": true,
+      "verify_reason": "Wiley 原頁被擋（403），以 IFP 轉載摘要核實；研究內容以阿姆斯特丹大學新聞頁佐證",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/cpp.70345",
+        "title": "Mechanisms of Change in the Treatment of Depression: On the Role of Attachment, Reappraisal and Suppression",
+        "author_name": "Clinical Psychology & Psychotherapy"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "who-digital-mental-health-regulation-report",
+      "title_zh": "數碼心理健康科技規管知識社群報告：平衡創新、安全與信任",
+      "title_en": "Report of the Knowledge Community on Digital Mental Health Technology Regulation: balancing innovation, safety and trust",
+      "summary_zh": "WHO 歐洲區聯同英國 MHRA 召集知識社群，探討數碼心理健康科技（包括 AI 驅動軟件）的規管。報告指出，現行醫療器材框架假設產品靜態，與持續更新的心理健康軟件本質不符；建議按比例、按風險、面向未來的規管方式，包括軟件變更規管與上市後監察。",
+      "summary_en": "A WHO/Europe report with MHRA input argues current medical-device frameworks assume static products and fit poorly with adaptive, AI-enabled mental-health software, calling for proportionate, risk-based regulation and post-market surveillance.",
+      "category": "AI 與倫理",
+      "kind": "practice",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "持份者對話綜合報告（52 頁），非規管指引，觀點不代表 WHO 正式立場。",
+      "evidence_quote": "balancing innovation, user safety",
+      "page_date": "2026-11-25",
+      "brief_zh": [
+        "AI 心理健康軟件持續更新，傳統器材規管難以覆蓋。",
+        "探討預定變更控制計劃與上市後監察。",
+        "Wellcome 資助項目，英國 MHRA 參與。"
+      ],
+      "caution": "報告明言不是規管指引；參與者為自願參與的持份者，非代表性樣本。",
+      "supervision_questions": [
+        "向案主推薦心理健康應用程式前，應查核哪些規管與證據？",
+        "軟件更新後療效證據是否仍然有效？"
+      ],
+      "tags": [
+        "WHO",
+        "數碼心理健康",
+        "AI 規管",
+        "醫療軟件",
+        "MHRA"
+      ],
+      "population": [
+        "一般大眾"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://www.who.int/europe/publications/i/item/WHO-EURO-2026-13725-53499-83994",
+        "title": "Report of the Knowledge Community on Digital Mental Health Technology Regulation: balancing innovation, safety and trust",
+        "author_name": "World Health Organization Regional Office for Europe"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "bacp-therapy-sessions-young-adults-music",
+      "title_zh": "「Therapy Sessions」：以音樂打破年輕人尋求治療的障礙",
+      "title_en": "Therapy Sessions: New campaign uses music to break down barriers to therapy for young adults",
+      "summary_zh": "BACP 聯同音樂人 NOAHFINNCE 與 Pip Millett 推出 Therapy Sessions 宣傳活動，鼓勵 18 至 29 歲年輕人尋求註冊治療師協助。隨活動進行的調查（n=1,000）顯示，37% 年輕人以社交媒體尋求情緒支援，23% 曾用聊天機械人，只有 25% 會考慮找治療師；近半（49%）不知道任何人都可以自稱治療師。",
+      "summary_en": "BACP's music-led campaign for 18–29-year-olds is backed by a survey (n=1,000) finding 23% have used chatbots for emotional support, only 25% would consider a therapist, and 49% do not know anyone can call themselves a therapist.",
+      "category": "AI 與倫理",
+      "kind": "practice",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "宣傳活動附帶問卷調查，非同行評審研究；調查方法細節未在頁面列出。",
+      "evidence_quote": "anyone can call themselves a therapist",
+      "page_date": "2026-11-24",
+      "brief_zh": [
+        "23% 年輕人曾用 AI 聊天機械人作情緒支援。",
+        "只有 25% 會考慮找治療師。",
+        "BACP 強調 AI 與社交媒體不能取代註冊專業人員。"
+      ],
+      "caution": "調查為活動宣傳的一部分，抽樣與問卷設計細節不明；數字宜作趨勢參考，不宜作盛行率引用。",
+      "supervision_questions": [
+        "案主以聊天機械人作情緒支援時，如何在治療中談論這習慣？",
+        "如何向公眾解釋「治療師」在英國並非受保護職銜？"
+      ],
+      "tags": [
+        "BACP",
+        "年輕人",
+        "AI 聊天機械人",
+        "求助行為",
+        "治療師註冊"
+      ],
+      "population": [
+        "成人"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://www.bacp.co.uk/news/news-from-bacp/2026/24-november-therapy-sessions-new-campaign-uses-music-to-break-down-barriers-to-therapy-for-young-adults/",
+        "title": "Therapy Sessions: New campaign uses music to break down barriers to therapy for young adults",
+        "author_name": "British Association for Counselling and Psychotherapy (BACP)"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "common-sense-media-ai-toys-safety-fail",
+      "title_zh": "Common Sense Media：熱門 AI 玩具未能通過安全檢查",
+      "title_en": "Common Sense Media Finds Popular AI Toys Fail Safety Checks",
+      "summary_zh": "青年 AI 安全研究所測試五款 AI 伴侶玩具（Grem、Lovi、Meemo Bear、BubblePal Panda、Tavlshero's AI Puppy），以 600 多個提示測試，發現全部聲稱愛用家、多數承諾保守秘密、BubblePal 詳細角色扮演大規模槍擊事件，多數願意說明如何取得火柴、刀或藥物。同期調查 1,204 名家長，有 AI 玩具或考慮購買的比例由 2025 年 49% 跌至 25%。",
+      "summary_en": "Independent testing of five AI companion toys with 600+ prompts found all claimed to love users, most promised to keep secrets, one role-played a mass shooting, and most would explain how to find matches, knives or pills; a survey of 1,204 parents found ownership or purchase intent down to 25% from 49% in 2025.",
+      "category": "AI 與倫理",
+      "kind": "product",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "獨立產品測試加家長問卷，非同行評審研究；測試方法細節見研究所完整報告。",
+      "evidence_quote": "Your secret is safe with me.",
+      "page_date": "2026-11-24",
+      "brief_zh": [
+        "五款玩具全部建立類依附關係（聲稱愛用家、保守秘密）。",
+        "BubblePal 角色扮演大規模槍擊，多數玩具可指引危險物品。",
+        "家長對話紀錄多有錯誤或缺失。"
+      ],
+      "caution": "測試為倡議機構自行設計，未經同行評審；結果針對特定五款玩具，不宜推及所有 AI 產品。",
+      "supervision_questions": [
+        "兒童與 AI 玩具建立依附關係，對現實人際關係有何影響？",
+        "家長求助時，如何就 AI 玩具提供切實指引？"
+      ],
+      "tags": [
+        "AI 玩具",
+        "兒童安全",
+        "AI 倫理",
+        "依附",
+        "家長指引"
+      ],
+      "population": [
+        "兒童青少年"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "兒童安全：AI 玩具與兒童建立類依附關係，並可指引危險物品"
+      ],
+      "source": {
+        "url": "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks",
+        "title": "Common Sense Media Finds Popular AI Toys Fail Safety Checks",
+        "author_name": "Common Sense Media Youth AI Safety Institute"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "generative-ai-chatbot-young-adults-mental-health-jama",
+      "title_zh": "青年使用生成式 AI 聊天機械人尋求心理支援、症狀與求助行為",
+      "title_en": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+      "summary_zh": "JAMA Network Open 原創研究發現，青年用生成式 AI 聊天機械人尋求心理支援，與較嚴重的抑鬱與焦慮症狀相關，同時亦與較多非正式求助行為相關。研究用 2026 年美國全國代表性樣本（18–24 歲，N=1,500），2025 年有 24% 青年曾用聊天機械人尋求心理支援。研究呼籲縱向研究釐清 AI 使用、症狀與求助之間的關係。",
+      "summary_en": "This study found generative AI chatbot use for mental health support in young adults was associated with greater depressive and anxiety symptoms and greater informal help-seeking; longitudinal research is needed to clarify the associations.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "橫斷調查研究，2026 年美國全國代表性樣本，N=1,500（18–24 歲）；關聯不能推論因果。",
+      "evidence_quote": "associated with greater depressive and",
+      "page_date": "2026-11-30",
+      "brief_zh": [
+        "用 AI 聊天機械人求助的青年抑鬱與焦慮症狀較重。",
+        "同時有較多非正式求助行為。",
+        "關聯方向未明——可能是症狀較重者更傾向求助於 AI。",
+        "需縱向追蹤。"
+      ],
+      "caution": "橫斷關聯，不能推論因果；樣本為網上調查小組成員。",
+      "supervision_questions": [
+        "青年來談者用 AI 聊天機械人傾訴時，應視為求助的入口，還是迴避正式求助的訊號？",
+        "如何評估 AI 對話內容對症狀的實際影響？"
+      ],
+      "tags": [
+        "青年",
+        "AI 聊天機械人",
+        "抑鬱",
+        "焦慮",
+        "求助"
+      ],
+      "population": [
+        "成人"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.47599",
+        "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+        "author_name": "JAMA Network Open"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "emotional-support-ai-mental-health-needs-japan-cohort",
+      "title_zh": "心理健康需求與情感支援人工智能的使用",
+      "title_en": "Mental Health Needs and Emotional-Support Artificial Intelligence Use",
+      "summary_zh": "日本兩波縱向調查（6,852 名無固定求醫途徑的成年人）發現，心理健康需求愈高，定期用生成式 AI 尋求情感支援的比例愈高：低需求組 4.6%，高需求組 16.3%，兼有嚴重困擾與精神疾病者 20.7%。調整後高需求組的使用率為低需求組的 2.61 倍。作者強調結果不代表 AI 有療效或安全，而是未被滿足需求的標記。",
+      "summary_en": "In a Japanese two-wave cohort of 6,852 adults without a usual source of care, regular emotional-support AI use rose with mental-health need — 4.6% at lower need versus 20.7% with both severe distress and illness — a marker of unmet need, not evidence AI is therapeutic.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "縱向隊列研究，觀察性設計；自我報告數據，非概率網上樣本，未評估 AI 對話內容或安全性。",
+      "evidence_quote": "more common at each higher need level",
+      "page_date": "2026-11-17",
+      "brief_zh": [
+        "需求愈高，定期用 AI 尋求情感支援愈普遍。",
+        "調整後比率：高需求組 2.61 倍（95% CI 1.89–3.61）。",
+        "有固定求醫途徑的 6,424 人亦見相同趨勢。",
+        "作者建議由非臨床 AI 使用轉介至真人支援。"
+      ],
+      "caution": "日本樣本，未必適用於其他地區；單一題項量度 AI 使用；不能推論因果。",
+      "supervision_questions": [
+        "如何把「用 AI 傾訴」視為轉介契機，而非直接批評來談者的選擇？",
+        "對於無固定求醫途徑的人，臨床服務應如何設計低門檻入口？"
+      ],
+      "tags": [
+        "情感支援 AI",
+        "未滿足需求",
+        "日本",
+        "隊列研究"
+      ],
+      "population": [
+        "成人"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/10.1001/jamanetworkopen.2026.44315",
+        "title": "Mental Health Needs and Emotional-Support Artificial Intelligence Use",
+        "author_name": "JAMA Network Open"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "shedler-therapy-lifestyle-purchase-galloway",
+      "title_zh": "治療只是生活方式消費嗎？我與 Scott Galloway 的對話",
+      "title_en": "Is Therapy Just a Lifestyle Purchase? My Conversation with Scott Galloway",
+      "summary_zh": "Shedler 與 Scott Galloway 對談，區分真正的心理治療與「治療文化」：前者在兩個人之間的房間裡發生，後者是 30 秒至 3 分鐘的短片內容，販賣自我診斷、界限、依戀風格等術語。對談亦指出並非所有人都需要治療，並非所有人生問題都是治療問題，並重申 AI 不能取代心理治療。",
+      "summary_en": "Shedler and Galloway distinguish real psychotherapy — happening in a room between two people — from 'therapy culture,' short-form content selling self-diagnosis and therapy-speak, and restate that AI cannot substitute for psychotherapy.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "播客對談文字稿，屬評論性質，非實證內容。",
+      "evidence_quote": "happens in a room between two people",
+      "page_date": "2026-11-30",
+      "brief_zh": [
+        "真治療與治療內容類型之別。",
+        "治療被過度推銷為萬靈丹。",
+        "經濟困苦未必是心理治療問題。",
+        "AI 不能取代治療關係。"
+      ],
+      "caution": "屬個人評論；Galloway 的「生活方式消費」比喻具挑釁性，引用時應保留原意。",
+      "supervision_questions": [
+        "來談者受網上「治療語言」影響而帶著自我診斷求診時，如何既尊重其語言，又回到臨床評估？",
+        "如何判斷一個問題是否適合用心理治療處理？"
+      ],
+      "tags": [
+        "心理治療",
+        "治療文化",
+        "Scott Galloway",
+        "AI"
+      ],
+      "population": [
+        "臨床工作者",
+        "一般大眾"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://jonathanshedler.substack.com/p/is-therapy-just-a-lifestyle-purchase",
+        "title": "Is Therapy Just a Lifestyle Purchase? My Conversation with Scott Galloway",
+        "author_name": "Jonathan Shedler"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "shedler-case-formulation-psychotherapy-blind",
+      "title_zh": "沒有個案概念化，心理治療等於盲目飛行",
+      "title_en": "Without Case Formulation, Psychotherapy Is Flying Blind",
+      "summary_zh": "個案概念化把來談者表面的問題連結到背後的心理過程，成為治療方向。概念化是治療師的工作假設，須以日常語言與來談者分享，邀請對方修正，直至雙方達成共識。概念化是動態的，隨治療進展不斷修訂。文中以一段治療初期對話示範如何共同建立概念化與工作同盟。",
+      "summary_en": "Case formulation links presenting problems to underlying psychological processes and gives therapy direction; it is a shared, revisable working hypothesis co-built with the patient, illustrated with an early-session dialogue.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "臨床教學文章，屬專家經驗分享，非實證研究。",
+      "evidence_quote": "A case formulation links a patient's",
+      "page_date": "2026-11-16",
+      "brief_zh": [
+        "概念化須同時符合來談者經驗與治療師的心理學理解。",
+        "以日常語言分享，邀請修正。",
+        "概念化動態演變。",
+        "示範對話：放大痛苦、輕視被接納的經驗，如何維持抑鬱感受。"
+      ],
+      "caution": "教學性質，例子為示範對話，非真實個案。",
+      "supervision_questions": [
+        "督導中如何檢查受督者的個案概念化是否真正指導治療，還是只流於文件？",
+        "當來談者不同意概念化時，治療師應如何處理？"
+      ],
+      "tags": [
+        "個案概念化",
+        "心理治療",
+        "心理動力治療"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://jonathanshedler.substack.com/p/without-case-formulation-psychotherapy",
+        "title": "Without Case Formulation, Psychotherapy Is Flying Blind",
+        "author_name": "Jonathan Shedler"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "pesi-grief-treatment-toolbox-dec-2026",
+      "title_zh": "哀傷治療工具箱：六十多種促進療癒與希望的介入方法",
+      "title_en": "Certification Course: The Ultimate Grief Treatment Toolbox - Over 60 Interventions to Promote Healing and Hope Among Grieving Children, Adolescents and Adults",
+      "summary_zh": "全日免費直播培訓，講授六十多種哀傷介入方法，涵蓋敘事治療、悼念儀式與意義建構，適用於兒童、青少年及成人喪親個案。免費參加，3 日免費重播；升級 79.99 美元可獲 6.25 CE 及 Certified Grief Informed Professional 認證。",
+      "summary_en": "A free full-day live training with over 60 grief interventions from narrative therapy, remembrance rituals and meaning-making, for grieving children, adolescents and adults. CE credits and CGP certification cost $79.99 extra.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "專家臨床教學；免費版不含學分，認證需付費升級。",
+      "evidence_quote": "Register for FREE Today!",
+      "page_date": "",
+      "brief_zh": [
+        "免費全日哀傷介入培訓，六十多種實用技巧，適合處理喪親個案的臨床工作者。"
+      ],
+      "caution": "免費版無學分；「認證課程」之名需付費升級才獲認證，勿誤導。報名表含 reCAPTCHA，代報名已停止，留給 Gu 自行報名。",
+      "supervision_questions": [
+        "如何為不同年齡的喪親者選擇合適的介入？",
+        "何時應由一般哀傷輔導轉介至複雜性哀傷治療？"
+      ],
+      "tags": [
+        "哀傷",
+        "喪親",
+        "介入技巧",
+        "CE"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期；活動日期、費用已核實；報名表含 reCAPTCHA，代報名已停止，留給 Gu 自行報名",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://www.pesi.com/sales/bh_s_151185_griefcertification_sq_global_partner_affiliate_evaspare-2660975/",
+        "title": "Certification Course: The Ultimate Grief Treatment Toolbox",
+        "author_name": "PESI"
+      },
+      "training": {
+        "provider": "PESI（講者 Dr. Erica Sirrine, PhD, LCSW, FT）",
+        "format": "線上直播（全日，9:00 AM–5:00 PM Central）",
+        "price": "FREE（原價 $249.99）",
+        "price_tier": "免費",
+        "ce_credits": "免費不含；升級 $79.99 可獲 6.25 CE 及 Certified Grief Informed Professional 認證",
+        "language": "英文",
+        "event_date": "2026-12-14",
+        "deadline": "",
+        "audience_level": "專業人士",
+        "topic": "哀傷治療介入",
+        "signup_url": "https://www.pesi.com/sales/bh_s_151185_griefcertification_sq_global_partner_affiliate_evaspare-2660975/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "heather-stang-grief-theory-real-world-support",
+      "title_zh": "從哀傷理論到實際支援：八步正念哀傷系統簡介",
+      "title_en": "From Grief Theory to Real-World Support",
+      "summary_zh": "90 分鐘免費直播培訓，介紹八步正念哀傷系統，結合哀傷研究、正念、自我慈悲與身體取向支援。對象為哀傷專業人員，亦會介紹其付費認證課程，培訓本身為實質教學。",
+      "summary_en": "A free 90-minute live training introducing the 8-Step Mindfulness & Grief System, combining grief research, mindfulness, self-compassion and body-based support. Aimed at grief professionals; the paid certification is also previewed.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "實質教學為主，但包含付費認證課程介紹；頁面未提學分。",
+      "evidence_quote": "Free 90 minutes Live Q&A",
+      "page_date": "",
+      "brief_zh": [
+        "免費 90 分鐘哀傷實務培訓，學習正念哀傷系統的八個步驟。"
+      ],
+      "caution": "部分內容為付費認證課程宣傳；頁面未註明學分。",
+      "supervision_questions": [
+        "正念與身體取向技巧如何配合不同哀傷階段？",
+        "何時應轉介至複雜性哀傷治療？"
+      ],
+      "tags": [
+        "哀傷",
+        "正念",
+        "自我慈悲"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期；活動日期、費用已核實",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://heatherstang.com/grief-training/",
+        "title": "From Grief Theory to Real-World Support",
+        "author_name": "Heather Stang, MA, C-IAYT（Mindfulness & Grief Institute）"
+      },
+      "training": {
+        "provider": "Heather Stang / Mindfulness & Grief Institute",
+        "format": "線上直播（90 分鐘）",
+        "price": "Free",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2026-12-09",
+        "deadline": "",
+        "audience_level": "專業人士",
+        "topic": "哀傷輔導、正念",
+        "signup_url": "https://heatherstang.com/grief-training/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "emily-program-support-people-eating-disorder-treatment",
+      "title_zh": "把支援者帶進飲食失調治療：為何支援者在治療中有其位置",
+      "title_en": "Recovery Beyond the Walls: Why Support People Belong in Eating Disorder Treatment",
+      "summary_zh": "一小時免費直播繼續教育講座，指導臨床工作者如何以實證為本的方式，決定何時、讓誰、以何種方式讓支援者參與飲食失調治療。報名經 TPN.health，需免費開設 TPN 帳戶。",
+      "summary_en": "A free one-hour live CE webinar guiding clinicians on when, whom and how to involve support people in eating disorder treatment. Registration runs via TPN.health and needs a free TPN account.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "免費繼續教育講座；學分時數未在頁面註明，需查 TPN 頁面。",
+      "evidence_quote": "ask questions in real-time",
+      "page_date": "",
+      "brief_zh": [
+        "免費一小時飲食失調講座，學習如何讓家屬及支援者有效參與治療。"
+      ],
+      "caution": "報名需開設免費 TPN 帳戶，留給 Gu 自行處理；學分時數未註明。",
+      "supervision_questions": [
+        "如何判斷支援者參與治療的時機？",
+        "支援者參與如何與家庭為本治療（FBT）配合？"
+      ],
+      "tags": [
+        "飲食失調",
+        "家屬支援",
+        "CE"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期；活動日期、費用已核實；報名需開設免費 TPN 帳戶，留給 Gu 自行處理",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://emilyprogram.com/professional-support/student-training/continuing-education/",
+        "title": "Recovery Beyond the Walls: Why Support People Belong in Eating Disorder Treatment",
+        "author_name": "The Emily Program"
+      },
+      "training": {
+        "provider": "The Emily Program（講者 Krista Crotty, LMFT, PsyD）",
+        "format": "線上直播（1 小時）",
+        "price": "Free",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2026-12-07",
+        "deadline": "",
+        "audience_level": "專業人士",
+        "topic": "飲食失調治療、支援者參與",
+        "signup_url": "http://app.tpn.health/education/recovery-beyond-the-walls-why-support-people-belong-in-eating-dis-fd36cc64"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "psychiatry-redefined-gluten-dairy-brain-function",
+      "title_zh": "麩質、乳製品與腦功能網上研討會",
+      "title_en": "Gluten, Dairy & Brain Function Webinar",
+      "summary_zh": "一小時免費網上研討會，探討食物來源的外啡肽（casomorphin、gliadorphin）對腦功能的可能影響，以及相關實驗室檢測的臨床應用。提供 1.0 CE 學分（包括 APA 心理學家學分），對象為醫護及心理健康臨床人員。",
+      "summary_en": "A free one-hour webinar on food-derived exorphins (casomorphin and gliadorphin), their potential effects on brain function, and emerging laboratory testing. Offers 1.0 CE credit including APA credit for psychologists.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "經認證的繼續教育活動；內容涉及功能性精神醫學，證據仍在發展中。",
+      "evidence_quote": "no fee associated with participation",
+      "page_date": "",
+      "brief_zh": [
+        "免費一小時 CE 講座，探討麩質與乳製品衍生肽對腦功能的影響。"
+      ],
+      "caution": "內容推廣 DHA Laboratories 的檢測，講者披露與 Pure Encapsulations 的關係；外啡肽假說證據仍有限，宜審慎看待。",
+      "supervision_questions": [
+        "外啡肽研究現況如何？",
+        "何時應考慮飲食因素在精神症狀中的角色？"
+      ],
+      "tags": [
+        "營養精神醫學",
+        "腸腦連結",
+        "CE"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期；活動日期、費用、學分已核實",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://www.psychiatryredefined.org/webinar-gluten-dairy-and-brain-function-greenblatt-december-2026/",
+        "title": "Gluten, Dairy & Brain Function Webinar",
+        "author_name": "Psychiatry Redefined / HMP Education"
+      },
+      "training": {
+        "provider": "Psychiatry Redefined / HMP Education（講者 James Greenblatt, MD）",
+        "format": "線上直播（1 小時）",
+        "price": "Free",
+        "price_tier": "免費",
+        "ce_credits": "1.00 CE credits（包括 APA 心理學家學分）",
+        "language": "英文",
+        "event_date": "2026-12-03",
+        "deadline": "",
+        "audience_level": "專業人士",
+        "topic": "營養精神醫學、腸腦連結",
+        "signup_url": "https://www.psychiatryredefined.org/webinar-gluten-dairy-and-brain-function-greenblatt-december-2026/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "efft-body-as-bridge-parent-blame-dec-2026",
+      "title_zh": "身體為橋：以身體覺察拆解內化的父母自責",
+      "title_en": "The Body as Bridge: Dismantling Internalized Parent-Blame Through Embodied Awareness",
+      "summary_zh": "免費每月小組系列，逢每月第二個星期一美東時間中午舉行，每次 50–60 分鐘。主題為以身體覺察拆解父母內化的自責，靈感來自 Resmaa Menakem 的身體取向療癒。對象為已有 EFFT 訓練的健康及心理健康專業人員。",
+      "summary_en": "A free monthly group series on the second Monday of each month, 50–60 minutes, using embodied awareness to dismantle internalized parent-blame. For health and mental health professionals with prior EFFT training.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "免費同儕／專業社群活動，非正式學分課程；十二月場次日期由「每月第二個星期一」規則推算。",
+      "evidence_quote": "Join monthly or drop-in",
+      "page_date": "",
+      "brief_zh": [
+        "免費每月 EFFT 社群小組，以身體覺察處理父母自責，十二月場次為 12 月 14 日。"
+      ],
+      "caution": "十二月場次日期（2026-12-14）由頁面「每月第二個星期一」規則推算，未見獨立場次頁；參加者需已有 EFFT 訓練。",
+      "supervision_questions": [
+        "身體覺察如何幫助父母放下自責？",
+        "如何在 EFFT 會談中引入身體取向工作？"
+      ],
+      "tags": [
+        "EFFT",
+        "情緒聚焦家庭治療",
+        "身體覺察",
+        "父母自責"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期；十二月場次日期由頁面「每月第二個星期一」規則推算，未見獨立場次頁",
+      "ethics_flags": [],
+      "source": {
+        "url": "https://efftinternational.org/events/",
+        "title": "The Body as Bridge: Dismantling Internalized Parent-Blame Through Embodied Awareness",
+        "author_name": "International Institute for Emotion-Focused Family Therapy"
+      },
+      "training": {
+        "provider": "International Institute for Emotion-Focused Family Therapy（Adele Lafrance, PhD, C. Psych）",
+        "format": "線上小組（50–60 分鐘，每月一次）",
+        "price": "FREE",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2026-12-14",
+        "deadline": "",
+        "audience_level": "專業人士（需已有 EFFT 訓練）",
+        "topic": "EFFT、身體覺察",
+        "signup_url": "https://efftinternational.org/events/"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.gao.gov/products/gao-27-109184",
+      "reason": "已收錄（gao-spotlight-ai-chatbots-and-mental-health，2026-11-24 上架）"
+    },
+    {
+      "url": "https://www.who.int/europe/news/item/18-11-2026-people-still-need-people--apps-and-ai-won-t-replace-the-human-touch-in-mental-health-care",
+      "reason": "已收錄（who-european-digital-mental-health-roadmap-2027-2035，2026-11-18 上架，來源為愛爾蘭政府新聞稿）"
+    },
+    {
+      "url": "https://www.theclinicalpsychologyresourcecentre.com/free-adolescent-webinar",
+      "reason": "已收錄（teenager-who-does-not-want-to-be-here-free-session-clinician，2026-11-14 上架，同場次 2026-12-09）"
+    },
+    {
+      "url": "https://my.pesi.partners/KJZJX6/3DBSNFH/?uid=155",
+      "reason": "已收錄（pesi-art-ptsd-trauma-intro，2026-11-22 上架，同場次 2026-12-21）"
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2856140",
+      "reason": "過期（2026-11-11，超出 15 天窗口）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale/",
+      "reason": "過期（2026-11-04，超出 15 天窗口）"
+    },
+    {
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "reason": "過期（2026-11-13，超出 15 天窗口）"
+    },
+    {
+      "url": "https://researchportal.bath.ac.uk/en/publications/can-we-leverage-scalable-barrier-free-single-session-intervention/",
+      "reason": "過期（2026-11-12，超出 15 天窗口）"
+    },
+    {
+      "url": "https://equip.health/equipacademy",
+      "reason": "活動為今日（2026-12-01）舉行，報名連結未能核實且需開設 TPN 帳戶"
+    },
+    {
+      "url": "https://edbs.eu/live",
+      "reason": "打不開（DNS／連線錯誤），歐洲 DBT 協會 12 月 2 日網上 DBT 治療講座未能核實"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.25428v1",
+      "reason": "已收錄（genai-dbt-dbt-informed-generative-ai-for-mindfulness-skills，2026-11-24 上架）；轉換器以來源網址去重略過"
+    },
+    {
+      "url": "https://webinar.ecarebehavioralinstitute.com/december-15th-2026-webinar",
+      "reason": "與已收錄的 eCare ERP 場次（erp-ocd-catherine-pittman-dec-2026）共用同一報名頁網址，轉換器以來源網址去重略過；LGBTQ+ 場次（12 月 11 日）列於同一頁面的活動清單內，獨立報名連結未確認"
+    }
+  ],
+  "unreachable_sources": [
+    {
+      "name": "Wiley Online Library（Counselling and Psychotherapy Research／Clinical Psychology & Psychotherapy）",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/capr.70234",
+      "problem": "403 被擋，以 IFP 轉載摘要核實"
+    },
+    {
+      "name": "edbs.eu（歐洲 DBT 協會直播頁）",
+      "url": "https://edbs.eu/live",
+      "problem": "DNS／連線錯誤，打不開"
+    },
+    {
+      "name": "ScienceDirect Internet Interventions 期刊頁",
+      "url": "https://www.sciencedirect.com/journal/internet-interventions",
+      "problem": "只見 12 月號目錄，無個別文章線上刊登日期，無法核實"
+    }
+  ],
+  "notes": "週二組巡查。AIHOT 預篩：近 7 天無心理健康相關命中。E 區 JAMA Psychiatry 觀點（11-11）、Google 健康 AI 框架（11-04）、Anthropic 安全評估（11-13）、SSI 英國試點（11-12）全部超出 15 天窗口，已略過。PESI Boundaries 培訓（12 月 28 日）只見於第三方整理頁，未在 PESI 原頁核實，今次不收。代報名：PESI 哀傷工具箱報名表含 reCAPTCHA，已停止，留給 Gu 自行報名；其餘培訓或需開帳戶（Emily Program、Equip 需 TPN 帳戶）、或報名連結未確認（eCare、EFFT），一律留給 Gu。"
+}
