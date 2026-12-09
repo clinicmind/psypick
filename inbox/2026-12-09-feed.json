@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "brief_zh": [
+    "邪教招募機制：強制影響、社會認同、身份操控，以及 BITE 模型與思想改造準則",
+    "分辨邪教團體與其他高投入組織；探討對前成員的心理與關係影響",
+    "創傷知情治療取向：羞恥、認知失調、重返社會；篩查時的倫理考慮"
+   ],
+   "category": "進修培訓",
+   "caution": "報名需經 CE-Go 平台，表格是否只需姓名加電郵未核實，留待 Gu 自行處理；CE 學分只限直播參加，錄影不設學分。",
+   "ethics_flags": [],
+   "evidence_hint": "產品宣稱",
+   "evidence_note": "主辦方活動頁說明免費、日期、線上形式、CE 學分及對象",
+   "evidence_quote": "1.5 CE credit hours",
+   "kind": "training",
+   "model_names": [],
+   "page_date": "",
+   "population": [
+    "心理治療師",
+    "輔導員",
+    "社工"
+   ],
+   "slug": "ethos-undue-influence-cults-dec-2026",
+   "source": {
+    "author_name": "Ethos Treatment / CE Learning Systems",
+    "title": "Undue Influence: Unpacking the Psychology of Cults",
+    "url": "https://ethos-treatment.ce-go.com/undue-influence-unpacking-the-psychology-of-cults-21-10-2026-664"
+   },
+   "summary_en": "A free 90-minute live Zoom webinar on 17 December 2026, 9:00-10:30 a.m. EST (22:00-23:30 Macau time), with Douglas Stewart, MS, LPC, on the psychology of cult recruitment, indoctrination and retention, frameworks for distinguishing cultic groups from other high-commitment organizations, and trauma-informed treatment for former members. Free; 1.5 CE credit hours.",
+   "summary_zh": "Ethos Treatment 免費 1.5 小時 Zoom 直播培訓，2026 年 12 月 17 日美東時間 09:00–10:30（澳門 22:00–23:30），由 Douglas Stewart 講解邪教招募與留人的心理機制、辨別高投入團體的框架，以及對前成員的創傷知情治療與倫理篩查。免費參加，1.5 CE 學分。",
+   "supervision_questions": [
+    "如何分辨高投入團體與邪教團體，避免過度標籤求助者的信仰群體？",
+    "前成員常見的身份瓦解與家庭疏離，治療上如何排序處理？"
+   ],
+   "tags": [
+    "邪教心理",
+    "強制影響",
+    "創傷知情治療",
+    "免費培訓"
+   ],
+   "title_en": "Free Live Webinar: Undue Influence — Unpacking the Psychology of Cults",
+   "title_zh": "免費網上培訓：拆解邪教的心理操控——招募、留人與創傷知情治療（12 月 17 日）",
+   "training": {
+    "audience_level": "心理健康專業人員",
+    "ce_credits": "1.5 CE（只限直播）",
+    "deadline": "",
+    "event_date": "2026-12-17",
+    "format": "線上直播",
+    "language": "英文",
+    "price": "免費",
+    "price_tier": "免費",
+    "provider": "Ethos Treatment（CE Learning Systems）",
+    "signup_url": "https://ethos-treatment.ce-go.com/undue-influence-unpacking-the-psychology-of-cults-21-10-2026-664",
+    "topic": "邪教心理操控與創傷知情治療"
+   },
+   "type": "case",
+   "verify_needed": true,
+   "verify_reason": "活動頁無註明發布日期"
+  },
+  {
+   "brief_zh": [
+    "四節自學課：標準 DBT 概覽與個案概念化、成人 DBT 技能小組、個別治療中提升動機（兩節）",
+    "六小時錄影教學，附四週學習指引，完成可獲 6 CPD 時數",
+    "課程只作入門，不等同具備獨立提供完整 DBT 的能力"
+   ],
+   "category": "進修培訓",
+   "caution": "報名需用網站表格（需啟用 JavaScript），課程設學習平台帳戶，留待 Gu 自行處理；免費課程不包進階工作坊（DBT Essentials 2027 年 2 月為收費項目）。",
+   "ethics_flags": [],
+   "evidence_hint": "產品宣稱",
+   "evidence_note": "主辦方課程頁說明免費、自學形式、時數及對象",
+   "evidence_quote": "DBT Foundations. Four sessions. Free.",
+   "kind": "training",
+   "model_names": [],
+   "page_date": "",
+   "population": [
+    "心理治療師",
+    "輔導員",
+    "社工",
+    "精神健康護士",
+    "職業治療師"
+   ],
+   "slug": "dbt-central-foundations-free-course",
+   "source": {
+    "author_name": "DBT Central",
+    "title": "Free DBT Foundations Course for Clinicians | DBT Central",
+    "url": "https://www.dbtcentral.com/foundations"
+   },
+   "summary_en": "A free self-paced DBT introduction from DBT Central: four sessions, six hours of recorded teaching with a four-week guide, 6 CPD hours on completion, for psychologists, social workers, mental health nurses, OTs and counsellors. Start any time; an introductory course that does not establish independent competence to deliver comprehensive DBT.",
+   "summary_zh": "DBT Central 免費自學課程，四節共六小時錄影教學，附四週學習指引，完成可獲 6 CPD 時數，適合心理學家、社工、精神健康護士、職業治療師及輔導員，隨時開始；課程只作入門，不等同具備獨立提供完整 DBT 的能力。",
+   "supervision_questions": [
+    "入門課之後，臨床上如何判斷自己是否已準備好在督導下嘗試 DBT 技巧？",
+    "DBT 模式與技能教學如何連成一體，而非零散技巧的集合？"
+   ],
+   "tags": [
+    "DBT",
+    "辯證行為治療",
+    "免費培訓",
+    "自學課程"
+   ],
+   "title_en": "Free DBT Foundations Course for Clinicians (DBT Central)",
+   "title_zh": "免費自學課程：DBT 基礎入門（四節、六小時，心理健康專業人員）",
+   "training": {
+    "audience_level": "心理健康專業人員",
+    "ce_credits": "6 CPD 時數",
+    "deadline": "",
+    "event_date": "隨選",
+    "format": "線上自學（錄影）",
+    "language": "英文",
+    "price": "免費",
+    "price_tier": "免費",
+    "provider": "DBT Central",
+    "signup_url": "https://www.dbtcentral.com/foundations",
+    "topic": "DBT 基礎入門"
+   },
+   "type": "case",
+   "verify_needed": true,
+   "verify_reason": "活動頁無註明發布日期"
+  },
+  {
+   "brief_zh": [
+    "99 名重度抑鬱症成人 RCT 數據：CBT 對短期精神動力治療",
+    "敘事分類評分者間信度高（Fleiss κ = .81）；敘事吻合組改善較大（BDI-II d = .87、WSAS d = .90）",
+    "存在主義敘事組在兩種治療中改善相若；屬概念驗證，尚未證明按敘事分派治療可改善結果"
+   ],
+   "category": "研究與證據",
+   "caution": "事後分析，非預先設計的分派研究；樣本只有 99 人，單一試驗數據；存在主義敘事組結果未分勝負，不宜據此選擇治療。",
+   "ethics_flags": [],
+   "evidence_hint": "對照試驗",
+   "evidence_note": "隨機試驗數據的事後分析（n=99）；敘事分類屬事後劃分，樣本細，作者指明需前瞻研究驗證",
+   "evidence_quote": "Prospective studies are needed",
+   "kind": "research",
+   "model_names": [],
+   "page_date": "2026-12-03",
+   "population": [
+    "成人抑鬱症患者",
+    "心理治療師"
+   ],
+   "slug": "matching-psychotherapy-to-narratives-depression-rct",
+   "source": {
+    "author_name": "Malkomsen 等／Psychotherapy（APA）",
+    "title": "Matching psychotherapy to patients' narratives in depression: A proof-of-concept analysis of a randomized trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130729/"
+   },
+   "summary_en": "Published online 3 December 2026 in Psychotherapy (APA): a proof-of-concept analysis of RCT data from 99 adults with major depressive disorder, testing whether matching psychotherapy to patients' illness narratives improves outcomes. Narratives were classified post hoc into CBT-, short-term psychodynamic- or existential-aligned categories; narrative-congruent therapy showed greater improvement (BDI-II d = .87; WSAS d = .90). Authors call the findings preliminary support, requiring prospective validation.",
+   "summary_zh": "《Psychotherapy》2026 年 12 月 3 日網上首發研究：以 99 名重度抑鬱症成人的隨機試驗數據，檢視病人患病敘事與治療取向是否吻合。敘事分類分為配合 CBT、短期精神動力治療或存在主義觀點三類；接受敘事吻合治療的病人改善較大，貝克抑鬱量表效應值 d = .87，工作與社會適應量表 d = .90。作者指結果屬初步支持，仍需前瞻研究驗證。",
+   "supervision_questions": [
+    "敘事吻合的效應是否反映治療關係質素，而非敘事分類本身？",
+    "如何在初次評估中可靠地辨識病人的患病敘事？"
+   ],
+   "tags": [
+    "個人化治療",
+    "敘事",
+    "抑鬱症",
+    "存在主義",
+    "隨機試驗"
+   ],
+   "title_en": "Matching Psychotherapy to Patients' Narratives in Depression: A Proof-of-Concept Analysis of a Randomized Trial",
+   "title_zh": "敘事配對心理治療：抑鬱症隨機試驗的概念驗證分析（《Psychotherapy》）",
+   "type": "case",
+   "verify_needed": false,
+   "verify_reason": ""
+  }
+ ],
+ "run_at": "2026-12-09T13:30:00+00:00",
+ "version": 2
+}
