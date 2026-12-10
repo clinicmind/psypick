@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "run_at": "2026-12-10T21:21:00+08:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "nocd-generalized-anxiety-disorder-jan-2027",
+      "title_zh": "免費線上培訓：認識與治療廣泛性焦慮症（Mia Nuñez）",
+      "title_en": "Free Live Webinar: Recognizing and Treating Generalized Anxiety Disorder (Mia Nuñez)",
+      "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 20 日美西時間 9:00–11:00（港澳 1 月 21 日凌晨 1:00–3:00），由 Mia Nuñez 博士主講：廣泛性焦慮症（GAD）辨識、評估工具、CBT 模型與行為介入，包括反芻、不確定性不耐受、安全行為與暴露階梯。完成可獲 2 CE 學分。",
+      "summary_en": "A free 2-hour live webinar from NOCD Academy on 20 January 2027, 9:00-11:00am PT (1:00-3:00am Macau time on 21 January), led by Mia Nuñez, PhD, on recognizing generalized anxiety disorder, assessment tools, the CBT model and behavioural interventions including rumination, intolerance of uncertainty, safety behaviours and exposure hierarchies. 2 CE credits available.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "培訓課程介紹，非研究證據；講者為 NOCD 員工，已申報財務利益關係。",
+      "evidence_quote": "Live, interactive webinar",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 1 月 20 日美西 9:00–11:00 線上直播（港澳 1 月 21 日 01:00–03:00），免費，2 CE 學分",
+        "內容：GAD 特徵與鑑別、專門評估工具、CBT 模型、行為介入與暴露階梯",
+        "對象：心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門程度）",
+        "報名須開 NOCD Academy 帳戶；全程出席者錄影通常於活動後 10 日內提供，教材可看 60 日"
+      ],
+      "caution": "講者受僱於主辦方 NOCD（頁面已申報）；CE 學分是否獲本地認可須自行查證。報名需開帳戶設密碼，留待 Gu 處理。",
+      "supervision_questions": [
+        "個案的擔憂是 GAD 還是其他焦慮障礙的表現？用甚麼工具追蹤？",
+        "安全行為如何維持個案的不確定性不耐受？"
+      ],
+      "tags": [
+        "廣泛性焦慮症",
+        "GAD",
+        "CBT",
+        "焦慮",
+        "免費培訓"
+      ],
+      "population": [
+        "心理學家",
+        "輔導員",
+        "社工",
+        "婚姻家庭治療師"
+      ],
+      "verify_needed": true,
+      "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名方式已核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.nocdacademy.com/courses/recognizing-and-treating-generalized-anxiety-disorder-jan",
+        "title": "Recognizing and Treating Generalized Anxiety Disorder",
+        "author_name": "NOCD Academy",
+        "content": "免費 2 小時 GAD 線上培訓，含 2 CE 學分。"
+      },
+      "training": {
+        "provider": "NOCD Academy",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "2 CE 學分",
+        "language": "英文",
+        "event_date": "2027-01-20",
+        "deadline": "",
+        "audience_level": "心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門）",
+        "topic": "廣泛性焦慮症的辨識、評估與 CBT 治療",
+        "signup_url": "https://www.nocdacademy.com/courses/recognizing-and-treating-generalized-anxiety-disorder-jan"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "pce-person-centered-psychotic-process-jan-2027",
+      "title_zh": "免費線上工作坊：精神病性歷程個案的個人中心治療（Mathias Dekeyser）",
+      "title_en": "Free Online Workshop: Person-Centered Therapy for Clients in Psychotic Process (Mathias Dekeyser)",
+      "summary_zh": "Pre-Therapy International Network 免費 3 小時線上體驗工作坊，2027 年 1 月 8 日中歐時間 10:00–13:00（港澳 17:00–20:00），由 Mathias Dekeyser 主持：以 Rogers、Gendlin、Prouty 的理論理解精神病性歷程，練習核心態度與接觸反映（contact reflections），連結復元導向與創傷知情照顧。",
+      "summary_en": "A free 3-hour online experiential workshop hosted by the Pre-Therapy International Network on 8 January 2027, 10:00-13:00 CET (17:00-20:00 Macau time), led by Mathias Dekeyser, on person-centered therapy and Pre-Therapy contact work with clients in psychotic process, drawing on Rogers, Gendlin and Prouty.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "體驗式培訓工作坊，非研究證據；內容屬個人中心／存在主義取向實務訓練。",
+      "evidence_quote": "Cost: Free of charge.",
+      "page_date": "2026-12-02",
+      "brief_zh": [
+        "2027 年 1 月 8 日中歐時間 10:00–13:00 Zoom 線上舉行（港澳 17:00–20:00），免費",
+        "內容：精神病性歷程的人際動力、治療師偏見與迴避、核心態度與接觸反映練習",
+        "形式：理論、體驗探索、雙人練習與小組討論，非單向講課",
+        "對象：心理治療師、輔導員、實習生及其他精神健康專業人員"
+      ],
+      "caution": "主辦方建議以簽署或捐款支持 Avaaz 作自願回饋，非收費。工作坊屬體驗性質，處理精神病性個案仍須配合醫療與風險評估。",
+      "supervision_questions": [
+        "我對聽見聲音的個案有何恐懼或偏見，如何影響接觸？",
+        "接觸反映與一般同理反映在心理接觸受損時有何不同？"
+      ],
+      "tags": [
+        "個人中心治療",
+        "Pre-Therapy",
+        "精神病",
+        "存在主義",
+        "免費培訓"
+      ],
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "實習生",
+        "精神健康專業人員"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.pce-world.org/events/community-events/experiential-crash-course-person-centered-therapy-for-clients-in-psychotic-process.html",
+        "title": "Experiential Crash Course: Person-Centered Therapy for Clients in Psychotic Process",
+        "author_name": "PCE World / Pre-Therapy International Network",
+        "content": "免費 3 小時個人中心治療線上體驗工作坊。"
+      },
+      "training": {
+        "provider": "Pre-Therapy International Network",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "無",
+        "language": "英文",
+        "event_date": "2027-01-08",
+        "deadline": "",
+        "audience_level": "心理治療師、輔導員、實習生及其他精神健康專業人員",
+        "topic": "精神病性歷程個案的個人中心治療與 Pre-Therapy 接觸工作",
+        "signup_url": "https://us06web.zoom.us/meeting/register/uId3p7VtSRWrtAu5pLYe6A"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "cdp-cbt-suicide-prevention-jan-2027",
+      "title_zh": "免費兩日線上培訓：自殺預防認知行為治療 CBT-SP（CDP）",
+      "title_en": "Free Two-Day Online Training: Cognitive Behavioral Therapy for Suicide Prevention (CBT-SP)",
+      "summary_zh": "美國國防心理學聯盟（Consortium for Defense Psychology）免費兩日 Zoom 培訓，2027 年 1 月 21–22 日美東時間 10:00–18:30（港澳 1 月 21 日 23:00 至 1 月 23 日 07:30），教授自殺意念與行為的評估及 CBT-SP 治療，含影片示範與角色扮演，完成可獲 14 CE 學分。名額有限，額滿即止。",
+      "summary_en": "A free two-day Zoom training from the Consortium for Defense Psychology on 21-22 January 2027, 10:00am-6:30pm Eastern (23:00 Macau time on 21 January to 07:30 on 23 January), on assessment and cognitive behavioral therapy for suicide prevention, with video demonstrations and role-plays. 14 CE credits; space is limited.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "培訓課程介紹，非研究證據；主辦方為 APA 認可 CE 提供者。",
+      "evidence_quote": "Registration for the course is FREE",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 1 月 21–22 日美東 10:00–18:30 Zoom 線上舉行，免費，14 CE 學分，須兩日全程出席",
+        "內容：自殺意念與行為評估、CBT-SP 介入、SDVCS 分類系統、風險與保護因素",
+        "形式：影片示範、角色扮演與討論；參加者須自備可運作麥克風並以個人電腦登入",
+        "對象：與軍人及退伍軍人工作的行為健康提供者；名額有限，額滿即止"
+      ],
+      "caution": "課程以美國軍人／退伍軍人脈絡設計，本地應用須調整。報名及出席經 CE21 帳戶登入，留待 Gu 處理；CE 學分本地認可須自行查證。",
+      "supervision_questions": [
+        "我現時的自殺風險評估如何區分意念、計劃與行為？",
+        "CBT-SP 的個案配方與我慣用的安全計劃如何整合？"
+      ],
+      "tags": [
+        "CBT-SP",
+        "自殺預防",
+        "CBT",
+        "免費培訓"
+      ],
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "行為健康提供者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及學分已核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://cdp.usuhs.edu/training/online-cognitive-behavioral-therapy-for-suicide-prevention-cbt-sp-training-21-22-Jan-2027",
+        "title": "Online Cognitive Behavioral Therapy for Suicide Prevention (CBT-SP) Training via Zoom, 21-22 January 2027",
+        "author_name": "Consortium for Defense Psychology (USUHS CDP)",
+        "content": "免費兩日 CBT-SP 線上培訓，含 14 CE 學分。"
+      },
+      "training": {
+        "provider": "Consortium for Defense Psychology",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "14 CE 學分",
+        "language": "英文",
+        "event_date": "2027-01-21",
+        "deadline": "",
+        "audience_level": "行為健康提供者（以服務軍人及退伍軍人者為主）",
+        "topic": "自殺預防認知行為治療（CBT-SP）評估與介入",
+        "signup_url": "https://cdp.usuhs.edu/training/online-cognitive-behavioral-therapy-for-suicide-prevention-cbt-sp-training-21-22-Jan-2027"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "jama-psychiatry-enhance-tf-pdt-snt-ptsd-2026",
+      "title_zh": "ENHANCE RCT：創傷聚焦心理動力治療對童年虐待相關 PTSD 不劣於 STAIR 敘事治療",
+      "title_en": "ENHANCE RCT: Trauma-Focused Psychodynamic Therapy Noninferior to STAIR Narrative Therapy for PTSD Related to Childhood Maltreatment",
+      "summary_zh": "JAMA Psychiatry 2026 年 12 月 9 日刊出 ENHANCE 隨機試驗：德國 5 個大學城市、363 名童年虐待相關 PTSD 成人隨機分派，341 人納入分析。創傷聚焦心理動力治療（TF-PDT）與 STAIR 敘事治療（SNT）各最多 24 節，兩者均優於最少關注等候名單（d = −1.18）；治療後 CAPS-5 組間差 −0.05 分，TF-PDT 達非劣效標準。反應率 SNT 39%、TF-PDT 42%；緩解率 26% 對 24%。",
+      "summary_en": "The ENHANCE randomized trial in JAMA Psychiatry (9 December 2026) randomized 363 adults with PTSD related to childhood maltreatment across 5 German university cities; 341 were analyzed. Trauma-focused psychodynamic therapy (TF-PDT) and STAIR Narrative Therapy (SNT), up to 24 sessions each, both beat minimal-attention waiting list (d = -1.18); the posttreatment CAPS-5 difference was -0.05 points, meeting noninferiority for TF-PDT. Response rates were 39% (SNT) and 42% (TF-PDT); remission 26% vs 24%.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "多中心隨機、觀察者盲法非劣效試驗，預先註冊（DRKS00021142），刊於 JAMA Psychiatry。",
+      "evidence_quote": "TF-PDT proved to be noninferior to SNT",
+      "page_date": "2026-12-09",
+      "brief_zh": [
+        "363 人隨機分派、341 人分析（平均年齡 38.49 歲）；TF-PDT 與 SNT 各最多 24 節／24 週",
+        "兩種治療均優於等候名單，效應量相同（d = −1.18，P < .001）",
+        "治療後 CAPS-5 組間差 −0.05 分（97.5% CI −3.83 至 3.72），TF-PDT 非劣效成立",
+        "反應率 SNT 39%（55/140）、TF-PDT 42%（57/135）；緩解率 26% 對 24%"
+      ],
+      "caution": "非劣效設計證明 TF-PDT 不差於 SNT 多於預設界值，不等於優於 SNT。樣本為德國大學城市成人，6 及 12 個月追蹤結果尚未刊出；作者指需進一步研究確認。",
+      "supervision_questions": [
+        "個案偏好敘事暴露還是心理動力取向時，我如何呈現兩者證據？",
+        "反應率約四成對治療期望管理有何含意？"
+      ],
+      "tags": [
+        "PTSD",
+        "童年虐待",
+        "心理動力治療",
+        "STAIR",
+        "隨機試驗"
+      ],
+      "population": [
+        "成人",
+        "PTSD 個案",
+        "創傷治療師"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2857840",
+        "title": "Trauma-Focused Psychodynamic Therapy vs STAIR Narrative Therapy in Adults With Posttraumatic Stress Disorder Related to Childhood Maltreatment: The ENHANCE Randomized Clinical Trial",
+        "author_name": "JAMA Psychiatry",
+        "content": "ENHANCE 多中心隨機非劣效試驗，DOI 10.1001/jamapsychiatry.2026.3925。"
+      }
+    }
+  ],
+  "unreachable_sources": [
+    "Feed 工具喺排程環境不可用（只有 unit_create），改用公開搜尋後備",
+    "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2857840 原頁 bot 驗證攔截，數字經搜尋索引摘要與 Crossref 核對"
+  ]
+}
