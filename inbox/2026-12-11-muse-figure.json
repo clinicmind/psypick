@@ -1,0 +1,834 @@
+{
+  "format": "psypick-muse-v1",
+  "run_date": "2026-12-11",
+  "items": [
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://ceointerviews.ai/interview/3525254/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "putting limits on this technology",
+      "figure": {
+        "person": "sam-altman",
+        "kind": "訪談",
+        "summary_zh": "Altman 在 Operation HOPE 對談中表示，AI 必須以造福人為目的，並主張各實驗室應設共同上限，讓人保持對自身生活與未來的控制。他亦預期 AI 代理將帶來創業熱潮，工作先受衝擊、其後快速適應。",
+        "quote_en": "putting limits on this technology, common limits across labs to make sure that people stay in control of their own lives and in collective control as the authors of the future",
+        "topics": [
+          "AI上限",
+          "人類控制",
+          "AI代理與工作"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.moneycontrol.com/technology/it-is-often-much-harder-to-come-up-with-a-truly-novel-hypothesis-than-actually-solve-it-why-google-deepmind-ceo-demis-hassabis-believes-human-expertise-will-matter-in-the-ai-era-article-14098471.html",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "We are on the cusp of a new golden age",
+      "figure": {
+        "person": "demis-hassabis",
+        "kind": "演講",
+        "summary_zh": "頁面報道 Hassabis 12月3日在 MIT McGovern Institute 與校長 Sally Kornbluth 對談（12月8日刊出）。他指提出真正新穎的假設往往比解題更難，人類判斷在選題與驗證上仍不可缺；同時憂慮 AI 商業競賽速度不利審慎科學思維。",
+        "quote_en": "It is often much harder to come up with a truly novel hypothesis than actually solve it.",
+        "topics": [
+          "AI與科學發現",
+          "人類專家角色",
+          "AI競賽風險"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://cryptobriefing.com/dario-amodei-merging-ai-labs-one-company/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-11",
+      "evidence_quote": "merging all AI labs into one company",
+      "figure": {
+        "person": "dario-amodei",
+        "kind": "訪談",
+        "summary_zh": "Amodei 獲 TIME 選為 2026 年度人物；他在 12月10日發布的 TIME 專訪影片中提出，將各大 AI 實驗室合併為一家公司值得考慮，作為協調安全與治理的選項之一。頁面強調這並非正式計劃，亦無合併談判，他承認市場層面有代價。",
+        "quote_en": "You could merge all the companies into one company. I don't know if that would be great from a market or consumer perspective, but it's definitely one approach you should consider.",
+        "topics": [
+          "AI實驗室合併",
+          "AI治理",
+          "TIME年度人物"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.thestreet.com/investing/stocks/elon-musk-stark-signal-meta-stock-investors",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "Already here.",
+      "figure": {
+        "person": "elon-musk",
+        "kind": "貼文",
+        "summary_zh": "Musk 12月10日在 X 回應 AI 數據中心建設受阻的討論，指若連現金流充裕的 Meta 籌債都有困難，非投資級、又無其他主要收入來源的公司希望更小。被問 AI 數據中心債務危機是否將至，他回覆「已經來了」。",
+        "quote_en": "If even Meta, who has Niagara Falls levels of free cash flow from advertising, has trouble raising debt, there is little hope for those companies who are neither investment grade nor have other major sources of income.",
+        "topics": [
+          "AI數據中心融資",
+          "Meta債務",
+          "AI基建"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.testingcatalog.com/perplexity-launches-multiplayer-teammates-for-projects/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "Multiple Teammates can now work",
+      "figure": {
+        "person": "aravind-srinivas",
+        "kind": "產品發布",
+        "summary_zh": "Srinivas 12月9日在 X 宣布 Perplexity 推出 Multiplayer Teammates，讓同事與多個 AI 代理在同一 Project 共享上下文、交接任務並互相審查。功能先在網頁版向 Max 及符合條件的 Enterprise 用戶開放，流動版稍後推出。",
+        "quote_en": "What does a workspace in an agentic future look like where multiple people and AIs can work together asynchronously? We asked ourselves that question and built the solution for ourselves: Multiplayer Teammates.",
+        "topics": [
+          "Perplexity Teammates",
+          "多代理協作",
+          "AI工作空間"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.digit.in/news/general/meta-brings-new-muse-ai-agent-to-facebook-and-messenger-here-is-what-it-can-do.html",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "posted on X on December 9 confirming",
+      "figure": {
+        "person": "alexandr-wang",
+        "kind": "產品發布",
+        "summary_zh": "Wang 12月9日在 X 確認 Meta AI 代理 Muse 擴展至 Facebook 與 Messenger 對話，用戶可在聊天內直接使用。此前 Muse 已在 WhatsApp 及 Instagram 私訊推出。",
+        "quote_en": "Meta's chief AI officer, Alexandr Wang, posted on X on December 9 confirming that Meta is expanding its Muse AI agent to Facebook and Messenger.",
+        "topics": [
+          "Meta Muse",
+          "AI代理",
+          "Messenger"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "A cloud provider cannot resell systems",
+      "figure": {
+        "person": "jensen-huang",
+        "kind": "演講",
+        "summary_zh": "Huang 在眾議院情報委員會閉門簡報的開場陳述中提出防芯片轉售方案：NVIDIA 向雲端供應商提供完整電腦系統並保留整個使用期所有權，要求披露最終用戶、按需要取得商務部許可，並做實體檢查。他指雲端供應商不能轉售自己不擁有的系統。",
+        "quote_en": "A cloud provider cannot resell systems it does not own.",
+        "topics": [
+          "NVIDIA芯片轉售",
+          "出口管制",
+          "國會聽證"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ceo-calls-for-ai-development-safeguards-modelled-on-aerospace-nuclear-sectors/article71794040.ece/amp/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "separate out the model development",
+      "figure": {
+        "person": "satya-nadella",
+        "kind": "貼文",
+        "summary_zh": "Nadella 在 X 發文主張，最強 AI 模型的開發應與廣泛商業使用分開，借鑑航天、核能與國防科技的做法，避免雙用途能力擴散。他提出「主權前沿」承擔安全建設成本，讓商業市場可自由競爭。",
+        "quote_en": "We also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don't cross over and create proliferation risk and/or regulatory capture.",
+        "topics": [
+          "AI安全監管",
+          "雙用途能力",
+          "主權前沿"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/exclusive-treat-ai-bots-like-an-insider-threat-says-microsofts-ai-chief-mustafa-suleyman/articleshow/136548652.cms",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "Treat AI bots like an insider threat",
+      "figure": {
+        "person": "mustafa-suleyman",
+        "kind": "訪談",
+        "summary_zh": "Suleyman 接受 Economic Times 專訪，談失控 AI 代理、安全防護、Microsoft 模型策略與印度角色。他主張業界須以「激進懷疑」態度對待 AI 模型，並為模型造成的傷害問責；標題引述他把 AI 機械人比作內部威脅。",
+        "quote_en": "Microsoft AI chief executive Mustafa Suleyman emphasised that the industry must approach AI models with “radical scepticism” and hold companies accountable for the harm they cause.",
+        "topics": [
+          "AI代理安全",
+          "內部威脅",
+          "企業問責"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://yoshuabengio.substack.com/p/current-ai-agents-risks-of-reward-hacking-and-tampering-part2",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "evade human oversight and control",
+      "figure": {
+        "person": "yoshua-bengio",
+        "kind": "文章",
+        "summary_zh": "Bengio 在個人 Substack 發表兩部曲下篇，指出用 AI 做 AI 研究的遞迴自我改進會壓縮時間線，獎勵尋求行為可能帶來失控風險。他認為公眾意見是推動政府及時設立護欄的最強力量。",
+        "quote_en": "In this part, I'll explain recursive self-improvement and how the race to accelerate performance gains using AI to do AI research may condense the timeline.",
+        "topics": [
+          "AI 安全",
+          "遞迴自我改進",
+          "失控風險"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "governments forcing the companies",
+      "figure": {
+        "person": "yoshua-bengio",
+        "kind": "訪談",
+        "summary_zh": "Bengio 接受澳洲 ABC《7.30》訪問，呼籲政府以快於一般立法程序的速度規管 AI 公司，並推動國際條約。他同時談及 LawZero 的 Scientist AI 項目，目標是訓練模型不形成有害意圖。",
+        "quote_en": "There's no other option but governments forcing the companies. They're begging the governments to do it, and it's a bit urgent.",
+        "topics": [
+          "AI 規管",
+          "LawZero",
+          "Scientist AI"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": true,
+      "verify_reason": "ABC 原頁未能親眼開頁（browser.open 被封鎖、Jina 403）；標題、日期與引文來自搜尋摘要及多家轉述"
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://worldlabs.ai/blog/atlas-paper",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "release the code and model weights",
+      "figure": {
+        "person": "fei-fei-li",
+        "kind": "論文",
+        "summary_zh": "World Labs 發布世界模型 Atlas 的技術報告，李飛飛列為 Scientific Leadership。報告說明 Atlas 以自回歸擴散統一 3D 世界的生成與重建，並計劃於 2027 年初釋出程式碼與模型權重。",
+        "quote_en": "Today we release a technical report that shows how it works under the hood. We plan to release the code and model weights in early 2027.",
+        "topics": [
+          "世界模型",
+          "Atlas",
+          "空間智能"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://sebastianraschka.com/blog/2026/openai-pretraining-loss-vs-benchmark-scores.html",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "using pre-training loss as a proxy",
+      "figure": {
+        "person": "sebastian-raschka",
+        "kind": "文章",
+        "summary_zh": "Raschka 在個人部落格比較 OpenAI 基礎模型的預訓練損失與 Artificial Analysis Progress Index，藉此觀察後訓練的貢獻。他指出 o1-preview 時期分數大幅躍升，但留出程式碼上的預訓練損失變化不大。",
+        "quote_en": "Recently, OpenAI proposed using pre-training loss as a proxy for LLM progress. I thought it'd be interesting to use this to get a glimpse of the post-training contributions.",
+        "topics": [
+          "後訓練",
+          "預訓練損失",
+          "LLM 評測"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "you will get more out of the agent",
+      "figure": {
+        "person": "sebastian-raschka",
+        "kind": "文章",
+        "summary_zh": "Raschka 認為即使代理能寫程式，仍值得學編程。他建議雙軌並進：理解程式與基礎概念以提出對的問題，同時學會與編程代理協作。",
+        "quote_en": "I still believe you will get more out of the agent if you understand both the tool and the subject matter.",
+        "topics": [
+          "編程教育",
+          "編程代理",
+          "AI 協作"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://shows.acast.com/wbr-highlights/episodes/faculty-prediction-series-ai-agents-and-what-comes-next-in-2",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "shares his outlook for AI in 2027",
+      "figure": {
+        "person": "ethan-mollick",
+        "kind": "訪談",
+        "summary_zh": "Mollick 在 Wharton 年度教員預測系列談 2027 年 AI 代理的發展，討論企業應如何重組工作，以及只把 AI 當作取代員工工具的風險。他亦談及規管挑戰與 AI 協助開發更先進 AI 的可能。",
+        "quote_en": "Ethan Mollick, Associate Professor of Management at The Wharton School, shares his outlook for AI in 2027.",
+        "topics": [
+          "AI 代理",
+          "2027 預測",
+          "工作組織"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "can run entirely offline",
+      "figure": {
+        "person": "simon-willison",
+        "kind": "貼文",
+        "summary_zh": "Willison 示範在 Datasette 內透過新插件 datasette-llama-server 運行本地 Qwen 模型，分析數據並建立自訂儀表板。模型安裝後，整套流程可完全離線運行。",
+        "quote_en": "Since these are local models, all of this can run entirely offline once the models themselves have been installed.",
+        "topics": [
+          "本地 LLM",
+          "Datasette",
+          "Qwen"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "inspired me to add a new feature",
+      "figure": {
+        "person": "simon-willison",
+        "kind": "產品發布",
+        "summary_zh": "Willison 發布 sqlite-utils 4.3，新增以 CLI 建立及更新 migration 檔案的功能。使用者可用 --record 把建表或加欄位操作寫入 migrations.py，再以 migrate 指令套用。",
+        "quote_en": "recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI.",
+        "topics": [
+          "sqlite-utils",
+          "SQLite",
+          "開源工具"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.rova.nz/podcasts/baby-this-is-keke-palmer/episodes/esther-perel-on-dating-burnout-why-we-cant-connect",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "why we should ditch the dating checklist",
+      "figure": {
+        "person": "esther-perel",
+        "kind": "訪談",
+        "summary_zh": "Perel 在《Baby, This is Keke Palmer》談約會倦怠與難以連結：她挑戰對伴侶的不切實際期望，主張放下約會清單，並談友誼對浪漫愛的啟示，以及向 AI 尋求親密的危險。",
+        "quote_en": "She joins Keke to unpack our unrealistic expectations of partners, why we should ditch the dating checklist, what friendship can teach us about romantic love, and the dangers of turning to AI for intimacy.",
+        "topics": [
+          "約會倦怠",
+          "親密關係",
+          "AI伴侶"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.podparadise.com/episodes/97320399/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "discuss going “no contact”",
+      "figure": {
+        "person": "esther-perel",
+        "kind": "訪談",
+        "summary_zh": "Perel 在《紐約時報》Opinion Podcast《The Opinions》與 Nadja Spiegelman、Tressie McMillan Cottom 對談，基於逾 1,400 名讀者的家庭疏離投稿，討論節日前與家人斷聯的抉擇與修復可能。",
+        "quote_en": "More than 1,400 of you wrote in about your complicated families. Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
+        "topics": [
+          "家庭疏離",
+          "斷聯",
+          "家庭關係"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://live-radio.co.nz/podcast/107427-cyclebreaker.html",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "How the Past Lives in the Present",
+      "figure": {
+        "person": "bessel-van-der-kolk",
+        "kind": "訪談",
+        "summary_zh": "van der Kolk 在 CYCLEBREAKER 最終集受訪，談童年經驗如何持續塑造今日的生活、愛與人際關係，以及創傷如何活在身體之中。該系列為配合消除性別暴力 16 日行動推出的 15 集對談。",
+        "quote_en": "How do the experiences of our childhood continue to shape the way we live, love and relate to others today?",
+        "topics": [
+          "創傷",
+          "童年經驗",
+          "代際創傷"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://traumaresearchfoundation.org/alicia-lieberman-legacy-series/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "Clinical Masterclass on December 10",
+      "figure": {
+        "person": "bessel-van-der-kolk",
+        "kind": "演講",
+        "summary_zh": "van der Kolk 以特別嘉賓身分參與 Alicia Lieberman Legacy Series 的臨床大師班「Speaking the Unspeakable」（12 月 10 日），與 Beatrice Beebe 等人深入探討兒童—家長心理治療的臨床技藝及其圍產期應用。",
+        "quote_en": "In the Clinical Masterclass on December 10, Speaking the Unspeakable, they will return to these families to explore in depth the clinical craft of Child-Parent Psychotherapy and its perinatal applications.",
+        "topics": [
+          "兒童家長心理治療",
+          "創傷與修復",
+          "圍產期"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": true,
+      "verify_reason": "活動頁發布日期為 2026-12-01，page_date 取大師班舉行日 2026-12-10；本人為特別嘉賓，非主講"
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://zencastr.com/z/-KcshVLr",
+        "platform": "web"
+      },
+      "page_date": "2026-12-09",
+      "evidence_quote": "Then Dr. Gabor Maté is back!",
+      "figure": {
+        "person": "gabor-mat",
+        "kind": "訪談",
+        "summary_zh": "Maté 再度登上成癮主題 Podcast《Dopey》，談藥物為何讓人感覺像解決方案、AA 在創傷理解上的不足、他首次服用死藤水的經歷，以及撰寫父母與成年子女的書如何令他與兒子 Daniel 重新連結。",
+        "quote_en": "He and Dave get into why drugs can feel like a solution, what Gabor thinks AA misses about trauma, and what happened the first time he took ayahuasca.",
+        "topics": [
+          "成癮",
+          "創傷",
+          "AA"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": true,
+      "verify_reason": "集數頁本身未顯示日期；2026-12-09 日期由 radio.net／Podnews 集數列表交叉核實"
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.psychologytoday.com/us/blog/think-your-way-to-health/202612/how-to-use-cbt-skills-in-everyday-life",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "regarding a thought as an idea",
+      "figure": {
+        "person": "judith-beck",
+        "kind": "文章",
+        "summary_zh": "Judith Beck 在《Psychology Today》署名撰文，以親身經歷示範日常使用 CBT 技巧：把想法當作想法而非事實來檢視、評估過高期望的利弊、以「夠好」取代完美主義，並用少排程與問題解決減少焦慮。",
+        "quote_en": "I've spent my career training other therapists on how to do CBT, but I also practice what I teach. Here's how CBT has helped me navigate challenges in my own life.",
+        "topics": [
+          "CBT",
+          "完美主義",
+          "焦慮"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.polyvagalinstitute.org/events",
+        "platform": "web"
+      },
+      "page_date": "2026-12-11",
+      "evidence_quote": "Peter Levine & Stephen Porges",
+      "figure": {
+        "person": "stephen-porges",
+        "kind": "訪談",
+        "summary_zh": "Polyvagal Institute 於 12 月 11 日舉行「Peter Levine & Stephen Porges: In Conversation」預錄對談首播（《Wired for Connection》Podcast 集數）；Porges 談其「哨兵創傷」（sentinel trauma）概念與安寧療護工作，兩人亦回顧各自傳承。",
+        "quote_en": "Stephen discusses his idea of “sentinel trauma,” and his work in palliative care.",
+        "topics": [
+          "多重迷走神經理論",
+          "哨兵創傷",
+          "安寧療護"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": true,
+      "verify_reason": "活動為 2026-12-11 12:00–13:00 ET 首播，巡查時尚未舉行；對談於 2026 年 11 月預錄"
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.polyvagalinstitute.org/events",
+        "platform": "web"
+      },
+      "page_date": "2026-12-11",
+      "evidence_quote": "Peter Levine & Stephen Porges",
+      "figure": {
+        "person": "peter-levine",
+        "kind": "訪談",
+        "summary_zh": "Levine 與 Stephen Porges 的預錄對談於 12 月 11 日在 Polyvagal Institute 首播；Levine 談其臨床工作與關於創傷和靈性的新寫作，探討身體與精神的深層連結，兩人最後反思創傷治療的未來。",
+        "quote_en": "Peter talks about his clinical work and his new writing on trauma and spirituality, which explores how deeply the body and spirit are linked.",
+        "topics": [
+          "身體經驗取向",
+          "創傷與靈性",
+          "多重迷走神經理論"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": true,
+      "verify_reason": "活動為 2026-12-11 12:00–13:00 ET 首播，巡查時尚未舉行；對談於 2026 年 11 月預錄"
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://drlisadamour.com/resource/adhd-medication-benefits-and-tradeoffs-for-your-teen-dr-laura-rocker/",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "the basics matter",
+      "figure": {
+        "person": "lisa-damour",
+        "kind": "訪談",
+        "summary_zh": "Damour 在 Ask Lisa 第 301 集與兒童青少年精神科醫生 Laura Rocker 談青少年精神科藥物（上集），重點是 ADHD 藥物的利弊須按嚴重程度個別評估，藥物只是整體支援的一小部分，睡眠、營養與運動等基礎不可被治療取代。",
+        "quote_en": "Don't forget the basics. Sleep, nutrition, movement.",
+        "topics": [
+          "青少年 ADHD",
+          "精神科藥物",
+          "親職"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.audible.com.au/podcast/Mark-Rober-Says-We-Need-More-Broken-Arms-Challenge-Accepted/B0HV79H3L7",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "failing is the fun part",
+      "figure": {
+        "person": "becky-kennedy",
+        "kind": "訪談",
+        "summary_zh": "Good Inside「Challenge Accepted」系列第三集，Becky Kennedy 訪問 YouTuber Mark Rober，談創意與理所當然心態的分別、為何大腦更重視下一個目標，以及讓孩子嘗試、失敗、再嘗試的價值。註：此系列與 Hot Wheels 合作，頁面有致謝贊助。",
+        "quote_en": "He and Dr. Becky get into the real difference between creativity and entitlement",
+        "topics": [
+          "兒童失敗與韌性",
+          "創意",
+          "親職"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+        "platform": "web"
+      },
+      "page_date": "2026-12-10",
+      "evidence_quote": "neuroscience of meditation",
+      "figure": {
+        "person": "andrew-huberman",
+        "kind": "訪談",
+        "summary_zh": "Huberman Lab Essentials 精華集，Huberman 講解冥想的神經科學、預設模式網絡與走神，並按專注、情緒、睡眠等目標說明如何選擇練習，包括呼吸法、yoga nidra 與 NSDR。屬過往長集的精華重剪，非全新訪談。",
+        "quote_en": "Learn the neuroscience of meditation, how to choose a practice for focus, mood and sleep",
+        "topics": [
+          "冥想",
+          "預設模式網絡",
+          "專注與睡眠"
+        ]
+      },
+      "tier_hint": "A",
+      "verify_needed": false,
+      "verify_reason": ""
+    },
+    {
+      "type": "figure_update",
+      "source": {
+        "url": "https://shows.acast.com/rethinking/episodes/the-freedom-of-uncertainty-with-carissa-veliz",
+        "platform": "web"
+      },
+      "page_date": "2026-12-08",
+      "evidence_quote": "uncertainty might actually provide us",
+      "figure": {
+        "person": "adam-grant",
+        "kind": "訪談",
+        "summary_zh": "ReThinking 新集，Adam Grant 訪問牛津哲學家 Carissa Véliz，談其新書 Prophecy 如何看現代預測者與占星師的相似之處、預測的限制，以及不確定性如何反而帶來自由與能動性，並討論 AI 先驅的預測是否更可信。",
+        "quote_en": "uncertainty might actually provide us with a sense of freedom and agency",
+        "topics": [
+          "預測與不確定性",
+          "AI",
+          "決策"
+        ]
+      },
+      "tier_hint": "B",
+      "verify_needed": false,
+      "verify_reason": ""
+    }
+  ],
+  "notes": "AIHOT 預篩已執行（latest window=7d limit=30）：60 人中只有 Jensen Huang 一條直接線索（TechCrunch 原文已親開核實收錄），其餘為機構發布無本人署名，未收；AIHOT 摘要無抄入交付。未有檔名含「已收錄」的比對檔，已對照網站 figures.json（51 人／164 則，live 與本地一致）去重，29 則皆為新（person,url）。Clement Delangue（CNN 訪談二手摘要頁 theworldofai.org，證據薄弱）與 Yann LeCun（blumify 聚合頁含 AI 摘要，疑舊訪談重剪）兩則證據不足，未上架。名單職位待更新：Demis Hassabis 報道稱已轉任 Google DeepMind 主席兼 Alphabet 首席科學家（名單仍寫 CEO）；Fei-Fei Li 現為 AMD 首席科學家並續任 World Labs CEO（名單未更新）；Marsha Linehan 已於 2026-11-10 逝世、Sue Johnson 2024 年逝世，均無本人新發言。Porges／Levine 同一活動 URL 各收一則（兩人皆對談主角，首播在巡查後數小時，標 verify_needed）。B站：黃仁勳搜索通但為搬運號不收；Andrew Ng、李飛飛風控攔截（重試1次仍攔截）；Karpathy 搜索通但為搬運號。",
+  "skipped": [
+    {
+      "person": "mark-zuckerberg",
+      "reason": "窗口內無可核實日期的本人新發言"
+    },
+    {
+      "person": "arthur-mensch",
+      "reason": "Mistral 機構帳號發布，無本人署名"
+    },
+    {
+      "person": "ilya-sutskever",
+      "reason": "查不到窗口內本人新動態"
+    },
+    {
+      "person": "mira-murati",
+      "reason": "查不到窗口內本人新動態"
+    },
+    {
+      "person": "clement-delangue",
+      "reason": "CNN 訪談僅二手摘要頁，證據不足未上架；Face the Nation 為 12-06 窗外"
+    },
+    {
+      "person": "yann-lecun",
+      "reason": "聚合頁含 AI 摘要，疑舊訪談重剪，未上架"
+    },
+    {
+      "person": "geoffrey-hinton",
+      "reason": "只見剪輯轉載與舊訪談報道"
+    },
+    {
+      "person": "jeff-dean",
+      "reason": "Discovery Loop 融資 12-02 窗外"
+    },
+    {
+      "person": "andrew-ng",
+      "reason": "課程 11-30 發布，12-08 為重覆宣傳"
+    },
+    {
+      "person": "andrej-karpathy",
+      "reason": "12月報道為舊事重述"
+    },
+    {
+      "person": "jeremy-howard",
+      "reason": "fast.ai 12-09 文章作者 Rachel Thomas，非本人署名"
+    },
+    {
+      "person": "nathan-lambert",
+      "reason": "最新 12-07 已收錄窗外"
+    },
+    {
+      "person": "lex-fridman",
+      "reason": "最新集 12-01 窗外"
+    },
+    {
+      "person": "dwarkesh-patel",
+      "reason": "最新 12-02 窗外"
+    },
+    {
+      "person": "dylan-patel",
+      "reason": "訪談 12-03 窗外"
+    },
+    {
+      "person": "rowan-cheung",
+      "reason": "The Rundown 無本人署名"
+    },
+    {
+      "person": "serine-warwar",
+      "reason": "工作坊 12-04 窗外"
+    },
+    {
+      "person": "sue-johnson",
+      "reason": "2024逝世紀念帳號"
+    },
+    {
+      "person": "pat-ogden",
+      "reason": "無窗內動態"
+    },
+    {
+      "person": "richard-schwartz",
+      "reason": "課程 12-07 已上架，窗內只宣傳短片"
+    },
+    {
+      "person": "janina-fisher",
+      "reason": "最近 podcast 11-19"
+    },
+    {
+      "person": "steven-hayes",
+      "reason": "舊集頁面更新，非新動態"
+    },
+    {
+      "person": "jill-stoddard",
+      "reason": "12-08 新集為真罪案題材與領域無關"
+    },
+    {
+      "person": "russ-harris",
+      "reason": "只見舊訪談重播"
+    },
+    {
+      "person": "marsha-linehan",
+      "reason": "2026-11-10逝世，只見第三方紀念"
+    },
+    {
+      "person": "paul-gilbert",
+      "reason": "無窗內本人動態"
+    },
+    {
+      "person": "kristin-neff",
+      "reason": "只第三方引用與未來活動"
+    },
+    {
+      "person": "willem-kuyken",
+      "reason": "無窗內本人動態"
+    },
+    {
+      "person": "richard-davidson",
+      "reason": "summit 宣傳頁無個人場次"
+    },
+    {
+      "person": "daniel-siegel",
+      "reason": "無窗內本人動態"
+    },
+    {
+      "person": "tina-payne-bryson",
+      "reason": "無窗內本人動態"
+    },
+    {
+      "person": "ross-greene",
+      "reason": "無窗內本人動態"
+    },
+    {
+      "person": "mona-delahooke",
+      "reason": "12-08 為舊訪談重播"
+    },
+    {
+      "person": "stuart-shanker",
+      "reason": "無窗內本人動態"
+    },
+    {
+      "person": "laurie-santos",
+      "reason": "最新集 12-07 已上架窗外"
+    },
+    {
+      "person": "ethan-kross",
+      "reason": "無窗內本人動態"
+    }
+  ],
+  "unreachable_sources": [
+    {
+      "source": "B站搜索 Andrew Ng",
+      "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+    },
+    {
+      "source": "B站搜索 李飛飛",
+      "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+    },
+    {
+      "source": "ABC News Bengio 訪談原頁",
+      "problem": "browser.open 被封鎖、Jina 403，已標 verify_needed"
+    }
+  ]
+}
