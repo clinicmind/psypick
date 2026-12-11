@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "run_at": "2026-12-11T13:21:00+00:00",
+ "items": [
+  {
+   "type": "case",
+   "slug": "nocd-exposure-based-therapy-ocd-anxiety-jan-2027",
+   "title_zh": "免費線上培訓：OCD 與焦慮障礙的暴露治療基礎（Patrick McGrath）",
+   "title_en": "Free Live Webinar: Fundamentals of Exposure-Based Therapy for OCD and Anxiety Disorders (Patrick B. McGrath)",
+   "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 12 日美西時間 9:00–11:00（港澳 1 月 13 日凌晨 1:00–3:00），由 Patrick B. McGrath 博士主講：暴露治療的定義與歷史、行為模型與強化原理、作為 OCD 與焦慮障礙一線治療的實證、風險與限制，以及臨床應用技巧，附個案示例。完成可獲 2 CE 學分。",
+   "summary_en": "A free 2-hour live webinar from NOCD Academy on 12 January 2027, 9:00-11:00am PT (1:00-3:00am Macau time on 13 January), led by Patrick B. McGrath, PhD, covering exposure-based therapy terminology and history, the behavioural model and reinforcement, evidence as a first-line treatment for OCD and anxiety disorders, risks and limitations, and clinical techniques with case studies. 2 CE credits available.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓課程介紹，非研究證據；講者受僱於主辦方 NOCD，頁面已申報財務利益關係。",
+   "evidence_quote": "Live, interactive webinar",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 1 月 12 日美西 9:00–11:00 線上直播（港澳 1 月 13 日 01:00–03:00），免費，2 CE 學分",
+    "內容：暴露治療原理、行為模型、實證與限制、臨床技巧與個案示例",
+    "對象：心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門程度）",
+    "報名須開 NOCD Academy 帳戶；全程出席者錄影通常於活動後 10 日內提供，教材可看 60 日"
+   ],
+   "caution": "講者受僱於主辦方 NOCD 並收取書籍版稅（頁面已申報）；課程不構成正式認證，CE 學分是否獲本地認可須自行查證。報名需開帳戶設密碼，留待 Gu 處理。",
+   "supervision_questions": [
+    "個案的暴露階梯如何設計，才不變成另一種安全行為？",
+    "暴露治療的風險與限制在這個個案身上如何呈現？"
+   ],
+   "tags": [
+    "OCD",
+    "焦慮障礙",
+    "暴露治療",
+    "ERP",
+    "免費培訓"
+   ],
+   "population": [
+    "心理學家",
+    "輔導員",
+    "社工",
+    "婚姻家庭治療師"
+   ],
+   "verify_needed": true,
+   "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及報名方式已核實",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://www.nocdacademy.com/courses/fundamentals-of-exposure-based-therapy-for-ocd-and-anxiety-disorders",
+    "title": "Fundamentals of Exposure-Based Therapy for OCD and Anxiety Disorders",
+    "author_name": "NOCD Academy",
+    "content": "免費 2 小時暴露治療線上培訓，含 2 CE 學分。"
+   },
+   "training": {
+    "provider": "NOCD Academy",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 CE 學分",
+    "language": "英文",
+    "event_date": "2027-01-12",
+    "deadline": "",
+    "audience_level": "心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門）",
+    "topic": "OCD 與焦慮障礙的暴露治療基礎",
+    "signup_url": "https://www.nocdacademy.com/courses/fundamentals-of-exposure-based-therapy-for-ocd-and-anxiety-disorders"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "pdbti-dissociation-dbt-chain-analysis-jan-2027",
+   "title_zh": "免費線上培訓：DBT 鏈分析中辨識與處理解離（Abby Hurley）",
+   "title_en": "Free Online Training: Recognizing and Working with Dissociation in DBT Chain Analysis (Abby Hurley)",
+   "summary_zh": "Portland DBT Institute（PDBTI）「Learn and Earn Over Lunch」免費 1 小時 Zoom 培訓，2027 年 1 月 13 日美西時間 12:00–13:00（港澳 1 月 14 日凌晨 4:00–5:00），由 Abby Hurley 博士主講：個案在會談中解離、關閉或低喚起時，傳統鏈分析如何失效，以及如何在不放棄 DBT 原則下辨識狀態轉換、調整節奏與接地。含免費 NBCC／APA 認可 CE 學分。",
+   "summary_en": "A free 1-hour Zoom training in Portland DBT Institute's Learn and Earn Over Lunch series on 13 January 2027, 12:00-1:00pm PT (4:00-5:00am Macau time on 14 January), led by Abby Hurley, PsyD, on how standard DBT chain analysis breaks down when clients dissociate or shut down, and how to recognise state shifts, pace and ground the work without abandoning DBT principles. Free NBCC/APA-approved CE credit included.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓課程介紹，非研究證據；主辦方為 DBT 培訓機構。",
+   "evidence_quote": "free NBCC & APA approved",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 1 月 13 日美西 12:00–13:00 Zoom 線上舉行（港澳 1 月 14 日 04:00–05:00），免費，1 CE 學分",
+    "內容：解離的身心標記、鏈分析如何捕捉狀態轉換、節奏與接地、技能優先次序",
+    "對象：DBT 臨床工作者（創傷知情取向）",
+    "報名 2027 年 1 月 12 日截止"
+   ],
+   "caution": "1 小時簡介式培訓，不等同 DBT 完整訓練；CE 學分是否獲本地認可須自行查證。報名表格形式未能由公開頁確認為只需姓名加電郵，留待 Gu 處理。",
+   "supervision_questions": [
+    "個案在鏈分析中解離時，我如何分辨是迴避還是威脅反應？",
+    "哪些身體線索提示我需要先接地、後分析？"
+   ],
+   "tags": [
+    "DBT",
+    "解離",
+    "鏈分析",
+    "創傷知情",
+    "免費培訓"
+   ],
+   "population": [
+    "DBT 臨床工作者",
+    "心理學家",
+    "輔導員",
+    "治療師"
+   ],
+   "verify_needed": true,
+   "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及截止日期已核實",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://www.pdbti.org/learnandearn/",
+    "title": "Learn and Earn Over Lunch Series — Recognizing and Working with Dissociation in DBT Chain Analysis",
+    "author_name": "Portland DBT Institute (PDBTI)",
+    "content": "免費 1 小時 DBT 解離與鏈分析線上培訓，含 1 CE 學分。"
+   },
+   "training": {
+    "provider": "Portland DBT Institute (PDBTI)",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1 CE 學分（NBCC／APA 認可）",
+    "language": "英文",
+    "event_date": "2027-01-13",
+    "deadline": "2027-01-12",
+    "audience_level": "DBT 臨床工作者",
+    "topic": "DBT 鏈分析中的解離：辨識與處理",
+    "signup_url": "https://www.pdbti.org/learnandearn/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "cttc-free-introduction-to-space-jan-2027",
+   "title_zh": "免費線上介紹：SPACE——治療師的「人」而非技巧（Complex Trauma Training Center）",
+   "title_en": "Free Introduction to SPACE: The Person of the Therapist (Complex Trauma Training Center)",
+   "summary_zh": "Complex Trauma Training Center 免費 1 小時 Zoom 直播，2027 年 1 月 29 日美西時間 10:00–11:00（港澳 1 月 30 日凌晨 2:00–3:00），由 Brad Kammer、Stefanie Klein 與 Lisa Gillispie 主持：介紹其全年體驗式課程 SPACE 的取向——關係、人本、心理動力與正念根源，個人／社群／神聖三個空間向度，附短體驗練習與答問。",
+   "summary_en": "A free 1-hour live Zoom introduction from the Complex Trauma Training Center on 29 January 2027, 10:00-11:00am PT (2:00-3:00am Macau time on 30 January), with Brad Kammer, Stefanie Klein and Lisa Gillispie, introducing the year-long experiential SPACE program for therapists: its relational, humanistic, psychodynamic and mindfulness roots, the personal, community and sacred dimensions, with a short experiential exercise and Q&A.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "全年課程的免費介紹會，屬主辦方宣傳性質，非研究證據。",
+   "evidence_quote": "Location: Online via Zoom",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 1 月 29 日美西 10:00–11:00 Zoom 線上舉行（港澳 1 月 30 日 02:00–03:00），免費",
+    "內容：治療師的「人」、SPACE 三個向度、2027 課程主題預覽、短體驗練習",
+    "對象：心理治療師",
+    "屬全年付費課程 SPACE 2027 的介紹會，報名前請留意"
+   ],
+   "caution": "此為全年付費體驗課程的免費介紹會，帶宣傳性質；無 CE 學分資料。報名表格形式未能由公開頁確認為只需姓名加電郵，留待 Gu 處理。",
+   "supervision_questions": [
+    "我在會談中「收起」的反應，長期累積成甚麼？",
+    "技巧之外，我以甚麼狀態在場？"
+   ],
+   "tags": [
+    "治療師自我",
+    "體驗式培訓",
+    "複雜創傷",
+    "免費培訓"
+   ],
+   "population": [
+    "心理治療師",
+    "輔導員"
+   ],
+   "verify_needed": true,
+   "verify_reason": "來源頁無標示發佈日期；活動日期、免費及線上形式已核實",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-space-2027-01-29/",
+    "title": "Free Introduction to SPACE (Live Webinar)",
+    "author_name": "Complex Trauma Training Center",
+    "content": "免費 1 小時 SPACE 全年課程介紹會（Zoom）。"
+   },
+   "training": {
+    "provider": "Complex Trauma Training Center",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無",
+    "language": "英文",
+    "event_date": "2027-01-29",
+    "deadline": "",
+    "audience_level": "心理治療師",
+    "topic": "SPACE 全年體驗式課程介紹：治療師的「人」",
+    "signup_url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-space-2027-01-29/"
+   }
+  }
+ ]
+}
