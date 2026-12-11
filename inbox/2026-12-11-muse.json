@@ -1,0 +1,541 @@
+{
+  "version": 2,
+  "run_at": "2026-12-11T01:05:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "title_zh": "Anna Freud Studio：兒童及青少年心理健康專業人員數碼學習社群",
+      "title_en": "Anna Freud Studio digital learning community for child mental health professionals",
+      "summary_zh": "Anna Freud 推出 Anna Freud Studio，供健康、教育及社會照顧等跨界別專業人員使用。平台提供短模組課程、研究摘要、實務資源、即時問答、專家環節及反思實踐小組，部分活動可計入持續專業發展。2026 年 10 月軟啟動後，已有超過 700 名來自世界各地的專業人員加入。推出價為每月 £10，亦可免費登記使用部分內容及接收更新。",
+      "summary_en": "Anna Freud has launched Anna Freud Studio for professionals across health, education and social care. It offers short courses, research summaries, practical resources, live Q&As, expert sessions and reflective practice groups, including CPD activities. More than 700 professionals worldwide joined after the October 2026 soft launch. Launch pricing is £10 a month, with free access to selected content and updates.",
+      "category": "臨床實務",
+      "kind": "product",
+      "evidence_hint": "產品宣稱",
+      "evidence_note": "Anna Freud 官方新聞稿；平台成效未有獨立評估，700 人為主辦方公布的加入人數。",
+      "evidence_quote": "new content is released every month",
+      "page_date": "2026-12-10",
+      "brief_zh": [
+        "每月圍繞特定主題發布新內容。",
+        "課程以短模組設計，配合繁忙工作。",
+        "內容包括課程、研究摘要、實務資源及反思實踐小組。",
+        "推出價每月 £10；另有免費部分內容。"
+      ],
+      "caution": "屬會員制學習平台宣傳，內容質素與 CPD 認可範圍須按使用者所在地專業要求自行核實。",
+      "supervision_questions": [
+        "跨界別學習社群如何避免個案資料外洩？",
+        "短模組學習如何轉化為督導中的臨床決策？"
+      ],
+      "tags": [
+        "Anna Freud",
+        "兒童心理健康",
+        "青少年心理健康",
+        "專業發展",
+        "CPD",
+        "數碼學習"
+      ],
+      "population": [
+        "兒童及青少年心理健康專業人員",
+        "教育專業人員",
+        "社會照顧專業人員"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "商業會員產品；成效宣稱來自主辦方"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://www.annafreud.org/news/new-digital-learning-community-for-professionals-supporting-children-and-young-peoples-mental-health/",
+        "title": "New digital learning community for professionals supporting children and young people's mental health",
+        "author_name": "Anna Freud"
+      }
+    },
+    {
+      "type": "case",
+      "title_zh": "Anna Freud 與 UCL 調查幼兒工作者經驗，發展 NEMO 免費培訓",
+      "title_en": "Anna Freud and UCL survey nursery workers to develop free NEMO training",
+      "summary_zh": "Anna Freud 與 UCL 推出 Early Years in Mind Survey，邀請英國直接照顧五歲以下兒童的人員分享經驗。調查結果將用於發展 Nurturing Early Minds for positive Outcomes（NEMO）計劃下的新免費培訓。培訓以心智化為方向，協助工作者理解兒童行為可能傳達的意思，並以支持情緒發展的方式回應。NEMO 由 Peter Fonagy、Camilla Rosan 與 Kim Alyousefi-van Dijk 領導，2026 至 2029 年運行；調查約需 15 分鐘，開放至 1 月 14 日。",
+      "summary_en": "Anna Freud and UCL have launched the Early Years in Mind Survey for people in the UK working directly with children under five. Findings will inform a new free training programme under Nurturing Early Minds for positive Outcomes (NEMO). The training will use a mentalization approach to help practitioners understand what children's behaviour may communicate and respond in ways that support emotional development. NEMO runs from 2026 to 2029; the survey takes about 15 minutes and remains open until January 14.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "官方計劃公布；目前為調查及培訓共同設計階段，尚未公布培訓成效結果。",
+      "evidence_quote": "will remain open until January 14",
+      "page_date": "2026-12-08",
+      "brief_zh": [
+        "對象為英國五歲以下兒童的直接照顧及相關專業人員。",
+        "調查探討支援幼兒心理健康與情緒發展的挑戰。",
+        "結果將用於共同設計免費培訓。",
+        "培訓核心是心智化：理解行為背後的想法、感受與經驗。",
+        "NEMO 運行期為 2026 至 2029 年。"
+      ],
+      "caution": "調查只開放予在英國與五歲以下兒童工作的人；培訓尚未推出，不能視為現可報名課程。",
+      "supervision_questions": [
+        "如何把「行為即溝通」轉化為幼兒場景中的具體回應？",
+        "心智化培訓如何避免把兒童行為過度心理化？"
+      ],
+      "tags": [
+        "Anna Freud",
+        "UCL",
+        "NEMO",
+        "幼兒心理健康",
+        "心智化",
+        "早期介入"
+      ],
+      "population": [
+        "五歲以下兒童",
+        "幼兒教育人員",
+        "兒童照顧者",
+        "健康專業人員"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "調查招募；培訓成效尚未驗證"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://www.annafreud.org/news/nursery-workers-urged-to-share-their-experiences-to-improve-support-for-the-mental-health-of-under-fives/",
+        "title": "Nursery workers urged to share their experiences to improve support for the mental health of under fives",
+        "author_name": "Anna Freud"
+      }
+    },
+    {
+      "type": "case",
+      "title_zh": "夢、藝術與戰爭：創傷修通與象徵化專業工作坊（線上／實體並行）",
+      "title_en": "Dream Art and War Jungian workshop Taiwan 2026",
+      "summary_zh": "臺灣榮格心理學會與實踐大學主辦，Svitlana Shevchenko 主講，陳育涵逐步口譯。2026 年 12 月 14 日 09:30–17:00 舉行，可全程以 Zoom 線上參加，亦可到台北實體參加；上午探討夢如何協助修通戰爭創傷，下午探討藝術如何協助恢復象徵化能力。對象為對榮格心理學有基礎的相關專業人員。線上非會員價原頁列 3500、會員 3200，未標幣別；提供錄影回看，觀看期限兩個月。主辦方稱正申請精神科醫師、諮商心理師、臨床心理師繼續教育學分。",
+      "summary_en": "A professional workshop led by Svitlana Shevchenko with consecutive interpretation by Yuhan Chen, held on 14 December 2026 from 09:30 to 17:00, online via Zoom and in person in Taipei. The morning explores dreams in working through war trauma; the afternoon examines art and symbolisation. It is for professionals with a foundation in Jungian psychology. Online prices are listed as 3200 for members and 3500 for non-members, with currency not stated on the page. Replay is available for two months, and continuing-education credits are being applied for.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方課程頁；內容以榮格分析臨床經驗與理論反思為主，未列對照研究證據。",
+      "evidence_quote": "形式｜線上 Zoom & 實體並行",
+      "page_date": "",
+      "brief_zh": [
+        "2026-12-14 09:30–17:00，Zoom 與實體並行。",
+        "講者為烏克蘭榮格分析師 Svitlana Shevchenko，逐步口譯。",
+        "主題包括戰爭夢境、創傷修通、藝術與象徵化。",
+        "對象限對榮格心理學有基礎的相關專業人員。",
+        "線上價：會員 3200、非會員 3500，原頁未標幣別。",
+        "提供兩個月錄影回看；繼續教育學分申請中。"
+      ],
+      "caution": "費用幣別、報名截止日及學分批核結果未在原頁列明；報名需填表、匯款並電郵通知。",
+      "supervision_questions": [
+        "如何在不把夢境當預言的前提下使用集體創傷夢素材？",
+        "治療師與個案同受集體事件影響時，移情與界線如何處理？"
+      ],
+      "tags": [
+        "榮格心理學",
+        "創傷",
+        "夢",
+        "藝術治療",
+        "戰爭創傷",
+        "象徵化"
+      ],
+      "population": [
+        "心理治療師",
+        "諮商心理師",
+        "臨床心理師",
+        "相關專業人員"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期、費用幣別及報名截止日；繼續教育學分仍在申請中。",
+      "ethics_flags": [
+        "課程涉及臨床素材，須守個案保密；禁止私下錄音錄影"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://tsap.info/product/2026國際研討會會前與會外專題工作坊/",
+        "title": "2026國際研討會會前與會外專題工作坊 - 臺灣榮格心理學會",
+        "author_name": "臺灣榮格心理學會"
+      },
+      "training": {
+        "provider": "臺灣榮格心理學會、實踐大學",
+        "format": "線上 Zoom 與實體並行，可全程線上參加",
+        "price": "線上會員 3200、非會員 3500（原頁未標幣別）",
+        "price_tier": "收費",
+        "ce_credits": "申請精神科醫師、諮商心理師、臨床心理師繼續教育學分中",
+        "language": "中文逐步口譯",
+        "event_date": "2026-12-14",
+        "deadline": "",
+        "audience_level": "對榮格心理學有基礎的相關專業人員",
+        "topic": "夢、藝術與戰爭創傷",
+        "signup_url": "https://tsap.info/product/2026國際研討會會前與會外專題工作坊/"
+      }
+    },
+    {
+      "type": "case",
+      "title_zh": "2027 ICEEFT 國際認證情緒取向家庭治療（EFFT）理論與技術線上課程",
+      "title_en": "2027 ICEEFT Certified Emotionally Focused Family Therapy EFFT Online Course Asia EFT",
+      "summary_zh": "Asia EFT 由 ICEEFT 認證訓練員劉婷博士主講，整合初階與進階內容，教授運用情緒取向治療協助家庭走出困境。課程以 Zoom 線上進行，共 8 次、每次 3 小時，合共 24 小時，日期為 2027 年 1 月 6、13、20、27 日、2 月 17、24 日及 3 月 3、10 日週三 19:30–22:30。參加者必須已完成 EFT 初階暨伴侶初階訓練並取得完訓證書；缺席超過 3 小時不能取得完訓證書。原頁未列費用、發布日期及報名截止日。",
+      "summary_en": "Asia EFT's online EFFT course, led by ICEEFT-certified trainer Dr Ting Liu, integrates introductory and advanced material on using Emotionally Focused Therapy with families. It runs on Zoom for eight 3-hour sessions, 24 hours in total, on Wednesdays from 6 January to 10 March 2027, 19:30–22:30. Participants must have completed EFT introductory and couples introductory training with a certificate; absence over 3 hours precludes a completion certificate. Price, publication date and deadline are not stated.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方課程頁；頁面稱 EFT 有實證研究支持，但本課程本身為認證培訓，未列課程成效研究。",
+      "evidence_quote": "Zoom 線上授課（課前寄發會議連結）",
+      "page_date": "",
+      "brief_zh": [
+        "Zoom 線上授課，共 24 小時。",
+        "2027-01-06 至 2027-03-10 指定週三晚間上課。",
+        "講師為劉婷博士，ICEEFT 認證訓練員。",
+        "必須先完成 EFT 初階暨伴侶初階訓練並取得證書。",
+        "缺席超過 3 小時不發完訓證書。",
+        "費用與報名截止日未列。"
+      ],
+      "caution": "有先修資格限制；費用、授課語言明示、學分及截止日均須向主辦方核實。",
+      "supervision_questions": [
+        "如何協助父母由子女的「問題來源」轉為安全避風港？",
+        "家庭惡性循環中，治療師如何同時涵容父母與子女的依附需求？"
+      ],
+      "tags": [
+        "EFT",
+        "EFFT",
+        "情緒取向家庭治療",
+        "ICEEFT",
+        "家庭治療",
+        "依附"
+      ],
+      "population": [
+        "已完成 EFT 初階訓練的治療師及助人專業人員"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期、費用、報名截止日、學分及明示授課語言。",
+      "ethics_flags": [
+        "先修資格審核；證書出席要求"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://asia-eft.com/courses/%e3%80%902027-iceeft-%e5%9c%8b%e9%9a%9b%e8%aa%8d%e8%ad%89%e6%83%85%e7%b7%92%e5%8f%96%e5%90%91%e5%ae%b6%e5%ba%ad%e6%b2%bb%e7%99%82%ef%bc%88efft%ef%bc%89%e7%90%86%e8%ab%96%e8%88%87%e6%8a%80%e8%a1%93/",
+        "title": "2027 ICEEFT 國際認證情緒取向家庭治療（EFFT）理論與技術線上課程",
+        "author_name": "Asia EFT"
+      },
+      "training": {
+        "provider": "Asia EFT",
+        "format": "Zoom 線上授課",
+        "price": "",
+        "price_tier": "",
+        "ce_credits": "",
+        "language": "中文（頁面為中文，原頁未明言授課語言）",
+        "event_date": "2027-01-06",
+        "deadline": "",
+        "audience_level": "必須上過 EFT 初階暨伴侶初階訓練課程，並取得完訓證書",
+        "topic": "情緒取向家庭治療理論與技術",
+        "signup_url": "https://forms.gle/XySTWWym3DRz212M7"
+      }
+    },
+    {
+      "type": "family",
+      "page_date": "2026-12-09",
+      "evidence_quote": "幫助孩子辨認情緒，比糾正情緒更重要。",
+      "source": {
+        "url": "https://futureparenting.cwgv.com.tw/family/content/index/37552",
+        "platform": "web",
+        "title": "話才說幾句，孩子就想走開？光叫他「耐心一點」有用嗎？5個做法，親子一起練耐心-未來親子",
+        "author_name": "尚瑞君",
+        "description": "未來親子文章談青少年不耐煩與情緒覺察。"
+      },
+      "family": {
+        "kind": "article",
+        "title_zh": "話才說幾句，孩子就想走開？5 個做法，親子一起練耐心",
+        "title_en": "Be More Patient Doesn't Work: 5 Ways to Practise Patience with Your Teen",
+        "summary_zh": "未來親子 2026-12-09 文章。作者指出青少年不耐煩多源於未覺察情緒，前額葉仍在發展；建議家長描述具體行為而非貼標籤、辨認不耐煩背後的壓力或挫折、創造等待體驗、自己做耐心榜樣。",
+        "summary_en": "Future Parenting article (9 Dec 2026) on teen impatience: describe behaviour instead of labelling, name the emotion underneath, create waiting experiences, and model patience.",
+        "ages": [
+          "12-18歲"
+        ],
+        "topic": "情緒行為與管教",
+        "region": "台灣",
+        "tips": [
+          "描述行為不貼標籤：『我才說兩句，你就開始嘆氣了』",
+          "多問一句分辨情緒：『你是很煩，還是很累？』",
+          "用種植物、拼圖、烘焙創造等待體驗"
+        ],
+        "when_to_seek_help": "若青少年情緒失控頻繁、伴隨睡眠食慾明顯改變或拒學，宜尋求學校輔導或心理專業評估。",
+        "source_type": "媒體",
+        "posted_at": "2026-12-09",
+        "tags": [
+          "青少年",
+          "耐心",
+          "情緒覺察",
+          "未來親子"
+        ],
+        "verify_needed": false,
+        "verify_reason": "",
+        "activity": null,
+        "bounty": null
+      }
+    },
+    {
+      "type": "family",
+      "page_date": "",
+      "evidence_quote": "on Saturday 12 December",
+      "source": {
+        "url": "https://www.mur.com.mo/en/news/view/144",
+        "platform": "web",
+        "title": "Macau New Neighbourhood Teams Up with Macao Cultural and Creative IP to Create Dreamy Christmas Town",
+        "author_name": "Macau Urban Renewal Limited",
+        "description": "澳門新街坊聖誕小鎮及親子繪畫坊。"
+      },
+      "family": {
+        "kind": "activity",
+        "title_zh": "澳門新街坊「粉啵啵」聖誕小鎮及原作者親授繪畫坊（12 月 12 日）",
+        "title_en": "Macau New Neighbourhood Mr Bubbles Christmas Town and Painting Workshop 12 Dec",
+        "summary_zh": "橫琴澳門新街坊 2026-12-05 至 2027-01-04 設粉紅聖誕小鎮；12 月 12 日上午由 IP 創作者 Jessica Ieong 帶領親子繪畫坊，限 20 組，先到先得，掃海報二維碼報名。地點在橫琴，澳門家庭需過關前往。",
+        "summary_en": "Christmas town at Hengqin's Macau New Neighbourhood (5 Dec 2026–4 Jan 2027); creator-led painting workshop for kids and adults on 12 Dec morning, 20 groups, first-come-first-served.",
+        "ages": [
+          "3-6歲",
+          "6-12歲"
+        ],
+        "topic": "親子活動",
+        "region": "澳門",
+        "tips": [
+          "繪畫坊限 20 組，盡早掃海報二維碼報名",
+          "可乘澳門新街坊穿梭巴士（橫琴口岸 L2 北門 2 上落客區）"
+        ],
+        "when_to_seek_help": "",
+        "source_type": "專業機構",
+        "posted_at": "",
+        "tags": [
+          "聖誕",
+          "繪畫坊",
+          "澳門新街坊",
+          "橫琴"
+        ],
+        "verify_needed": true,
+        "verify_reason": "原頁未列繪畫坊費用及適用年齡，詳情在海報二維碼內，未能核實；名額狀態待查。",
+        "activity": {
+          "date_start": "2026-12-12",
+          "date_end": "2026-12-12",
+          "time": "上午10:30–12:00（繪畫坊）；聖誕小鎮 2026-12-05 至 2027-01-04",
+          "venue": "橫琴澳門新街坊會所（繪畫坊）／蓮花廣場（聖誕小鎮）",
+          "price": "",
+          "free": false,
+          "age_range": "原頁未列（兒童及成人）",
+          "signup": "掃活動海報二維碼報名，先到先得",
+          "deadline": "",
+          "organizer": "澳門都市更新股份有限公司（Macau Urban Renewal Limited）",
+          "last_checked": "2026-12-11"
+        },
+        "bounty": null
+      }
+    },
+    {
+      "type": "family",
+      "page_date": "",
+      "evidence_quote": "日期｜2026年12月21日（一）",
+      "source": {
+        "url": "https://family-fhss.polyu.edu.hk/tc/newfamily.php?tid=189",
+        "platform": "web",
+        "title": "賽馬會抗逆有「家」計劃",
+        "author_name": "香港理工大學賽馬會抗逆有「家」計劃",
+        "description": "理大免費網上家長講座。"
+      },
+      "family": {
+        "kind": "activity",
+        "title_zh": "免費網上家長講座《孩子的言行，是父母的一面鏡子？從育兒中遇見更好的自己》（12 月 21 日）",
+        "title_en": "Free Online Parent Talk Your Child Behaviour as a Mirror PolyU 21 Dec",
+        "summary_zh": "理大賽馬會抗逆有「家」計劃幼兒成長系列講座，何珈燕主講，談父母言行如何被孩子吸收模仿、為人父母的身份轉變。Zoom 進行，幼兒家長對象，全免，講座當天上午 9 時截止報名。",
+        "summary_en": "PolyU Jockey Club family resilience project free Zoom talk for parents of young children on how children mirror parents' words and actions, 21 Dec.",
+        "ages": [
+          "0-1歲",
+          "1-3歲",
+          "3-6歲"
+        ],
+        "topic": "親子活動",
+        "region": "香港",
+        "tips": [
+          "報名後電郵附 Zoom 連結",
+          "截止報名：講座當天上午 9:00"
+        ],
+        "when_to_seek_help": "若育兒壓力持續影響情緒與睡眠，可向家庭服務或心理專業求助。",
+        "source_type": "大學",
+        "posted_at": "",
+        "tags": [
+          "家長講座",
+          "幼兒",
+          "身教",
+          "免費",
+          "Zoom"
+        ],
+        "verify_needed": false,
+        "verify_reason": "",
+        "activity": {
+          "date_start": "2026-12-21",
+          "date_end": "2026-12-21",
+          "time": "上午10:00-11:30",
+          "venue": "Zoom網上會議",
+          "price": "全免",
+          "free": true,
+          "age_range": "幼兒家長",
+          "signup": "網上報名表（原頁「按此報名」）",
+          "deadline": "2026-12-21 09:00",
+          "organizer": "香港理工大學賽馬會抗逆有「家」計劃",
+          "last_checked": "2026-12-11"
+        },
+        "bounty": null
+      }
+    },
+    {
+      "type": "family",
+      "page_date": "",
+      "evidence_quote": "完成並提交全部問卷之合資格參與者可獲澳門元50元報酬",
+      "source": {
+        "url": "https://zh.surveymonkey.com/r/CityU20261209",
+        "platform": "web",
+        "title": "澳門職場女性研究問卷 Survey",
+        "author_name": "方思薇（指導教師：汪洋副教授）",
+        "description": "澳門城市大學碩士論文問卷。"
+      },
+      "family": {
+        "kind": "bounty",
+        "title_zh": "澳門城市大學研究招募：澳門職場女性問卷（澳門元 50 元）",
+        "title_en": "City University of Macau Working Women in Macao Survey MOP 50",
+        "summary_zh": "澳門城市大學大健康學院碩士論文研究，探討職場女性工作－家庭衝突等。對象：年滿 18 歲、居澳就業、已婚或與伴侶同居且育有至少一名子女的女性。匿名網上問卷約 10–15 分鐘，合資格完成者獲澳門元 50 元。",
+        "summary_en": "City University of Macau master's thesis survey on work-family conflict among working mothers in Macao; about 10–15 min anonymous online survey, MOP 50 for eligible completers.",
+        "ages": [],
+        "topic": "賞金獵人",
+        "region": "澳門",
+        "tips": [
+          "問卷本身不收集電話電郵；領報酬另填獨立付款登記表，只需收款手機號碼",
+          "不符合資格或中途退出不設報酬"
+        ],
+        "when_to_seek_help": "",
+        "source_type": "大學",
+        "posted_at": "",
+        "tags": [
+          "問卷",
+          "職場女性",
+          "工作家庭衝突",
+          "澳門城市大學"
+        ],
+        "verify_needed": true,
+        "verify_reason": "原頁未列截止日期；連結代碼含 20261209，推測近日發布但未能核實，參加前請確認問卷仍開放。",
+        "activity": null,
+        "bounty": {
+          "organizer": "澳門城市大學大健康學院",
+          "funder": "",
+          "method": "網上問卷",
+          "eligibility": "年滿18歲、現居澳門並於澳門就業、已婚或與配偶／固定伴侶同居、育有至少一名子女之女性",
+          "reward": "澳門元50元",
+          "reward_type": "現金",
+          "guaranteed": true,
+          "duration": "約10至15分鐘",
+          "deadline": "",
+          "how_to_join": "直接填寫網上問卷；完成後另填獨立付款登記表領報酬",
+          "contact": "w25091200245@cityu.edu.mo",
+          "location": "網上",
+          "last_checked": "2026-12-11",
+          "caution": "領報酬需提供收款手機號碼（與問卷分開保存）；匿名提交後無法撤回。研究已經學院倫理審查委員會審核。"
+        }
+      }
+    },
+    {
+      "type": "family",
+      "page_date": "",
+      "evidence_quote": "Earn HK$450 or course credits",
+      "source": {
+        "url": "https://lcpan.psychology.hku.hk/join-the-lab",
+        "platform": "web",
+        "title": "Join the lab — Participate in our research studies",
+        "author_name": "香港大學心理學系實驗室（LCPan）",
+        "description": "港大 TMS 與恐懼記憶研究招募。"
+      },
+      "family": {
+        "kind": "bounty",
+        "title_zh": "港大心理學研究招募：TMS 與恐懼記憶研究（HK$450 或課程學分）",
+        "title_en": "HKU Psychology TMS and Fear Memory Study HK450",
+        "summary_zh": "香港大學心理學實驗室招募 18–40 歲參加者，共 4 次到訪：網上問卷及靜息態 fMRI、視聽刺激、TMS（經顱磁刺激）介入、再接受刺激測試。報酬 HK$450 或課程學分。",
+        "summary_en": "HKU psychology lab recruiting ages 18–40 for a 4-visit TMS and fear memory study including resting-state fMRI and TMS intervention; HK$450 or course credits.",
+        "ages": [],
+        "topic": "賞金獵人",
+        "region": "香港",
+        "tips": [
+          "共 4 次到訪，第三次為 TMS 介入（1.5 小時）",
+          "體內有金屬植入物、神經或精神疾病者不符合資格"
+        ],
+        "when_to_seek_help": "",
+        "source_type": "大學",
+        "posted_at": "",
+        "tags": [
+          "TMS",
+          "fMRI",
+          "恐懼記憶",
+          "港大心理學"
+        ],
+        "verify_needed": true,
+        "verify_reason": "原頁未列截止日期及地點詳情，參加前請電郵實驗室確認仍在招募。",
+        "activity": null,
+        "bounty": {
+          "organizer": "香港大學心理學系",
+          "funder": "",
+          "method": "實驗",
+          "eligibility": "18-40歲；視力正常或矯正至正常（隱形眼鏡）；無神經或精神疾病；體內無金屬植入物；未曾參與該實驗室創傷／恐懼記憶實驗；過去3個月未參與腦刺激研究",
+          "reward": "HK$450 或課程學分",
+          "reward_type": "現金",
+          "guaranteed": true,
+          "duration": "4次到訪（1小時＋30分鐘＋1.5小時＋30分鐘）",
+          "deadline": "",
+          "how_to_join": "電郵 cpanlab@hku.hk 或填原頁表格",
+          "contact": "cpanlab@hku.hk",
+          "location": "香港大學（原頁未列具體地點）",
+          "last_checked": "2026-12-11",
+          "caution": "涉及醫療程序（fMRI 及 TMS 腦刺激介入），參加前請與醫生商量並細閱知情同意書，向研究團隊查詢風險、篩選程序及退出安排。"
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.autismcentral.nhs.uk/events/digital-lives-online-communities-and-wellbeing-0",
+      "reason": "主要對象為家屬照顧者，家長／家屬培訓不收；當日舉行"
+    },
+    {
+      "url": "https://www.iefta.com/course",
+      "reason": "EFT-youth 已結束；2027-01 B階為香港實體，未見可全程線上"
+    },
+    {
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/lp-502-107.html",
+      "reason": "最新焦點新聞 2026-11-13，早於窗口"
+    },
+    {
+      "url": "https://tavistockandportman.ac.uk/articles/",
+      "reason": "最新文章 2026-11-18，早於窗口"
+    },
+    {
+      "url": "https://www.annafreud.org/news",
+      "reason": "2026-12-03 Milburn review 未能取得獨立原頁核實，不收"
+    },
+    {
+      "url": "https://www.hkps.org.hk",
+      "reason": "未見窗口內可核實日期的合資格新內容（HKPS/HKPS-DCP/台灣臨床/台灣諮商/澳門心理學會/澳大心理同）"
+    },
+    {
+      "url": "",
+      "reason": "2026澳門國際光影節、理大6-10歲語言研究、港大想像力問卷、港大認知脫離症候群研究：已收錄同事件"
+    },
+    {
+      "url": "",
+      "reason": "香港公共圖書館親子故事工作坊系列、澳門公共圖書館書香伴成長：系列已收錄／報名已截止"
+    },
+    {
+      "url": "",
+      "reason": "衞生署性教育親子工作坊 12/12 名額已滿；Child Mind/Raising Children 無窗口內可核實新文"
+    },
+    {
+      "url": "",
+      "reason": "會議已收錄無變動：New Imago Forum、Jungian 2026、BGCA 90周年、台灣多元文化諮商、阿茲海默神經心理、CEYou冬季"
+    },
+    {
+      "url": "",
+      "reason": "會議超出6週窗口：PESI OCD 2027-01-25、BACP CYPF 2027-03-06、ACAMH 2027-03-23、LONTAC27、UKCP Trainee 2027-01-29、ACA 2027-03、EFT World Summit 2027-05"
+    },
+    {
+      "url": "",
+      "reason": "掠奪性／聚合站點不收：WRFER、iistem、conferenceseries、CPBH 2027、Magnus/MI Conferences"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "週五組：C節港台澳、D節英國兒童心理、親子版E節、賞金獵人、F區會議。新收：專業4則（產品1、研究1、培訓2）、親子5則（文章1、活動2、賞金2）；會議新收2則（ACA成癮峰會2027-01-20線上、SSWR 2027年會2027-01-20至24實體）另存conference inbox並更新conferences.json。免費專業線上培訓0則，無代報名；榮格工作坊收費需匯款、Asia EFT未標免費且有先修，均不代報。澳門本地會議本輪未找到。"
+}
