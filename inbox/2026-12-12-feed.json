@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "run_at": "2026-12-12T13:21:00+00:00",
+  "source_note": "Feed 讀取工具在排程環境不可用（feed.unit_list Unknown tool），按既定後備改用公開搜尋，逐頁核實原頁。",
+  "items": [
+    {
+      "type": "case",
+      "slug": "pesi-understanding-needs-of-the-dying-feb-2027",
+      "title_zh": "免費線上培訓：理解臨終者的需要（David Kessler）",
+      "title_en": "Free Online Training: Understanding the Needs of the Dying (David Kessler)",
+      "summary_zh": "PESI 免費 4 小時線上直播培訓，2027 年 2 月 2 日美中時間 10:30–14:45（港澳 2 月 3 日 00:30–04:45），由 David Kessler 主講：臨終者核心需要、臨終覺知與死亡床幻象、預先指示、預期性哀傷、兒童哀傷者、文化差異及醫療協助死亡；報名後可看 3 日重播，CE 學分需另付費。",
+      "summary_en": "A free 4-hour live online PESI training on 2 February 2027, 10:30 AM–2:45 PM Central (3 February 00:30–04:45 Macau time), led by David Kessler, on the core needs of dying people, near-death awareness and deathbed visions, advance directives, anticipatory grief, child grievers, cultural differences and medical aid in dying; 3-day replay included, CE credits are a paid upgrade.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "培訓宣傳頁，非研究證據；內容源自講者臨床經驗與其著作。",
+      "evidence_quote": "This training is completely free.",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 2 月 2 日美中時間 10:30–14:45 線上直播（港澳 2 月 3 日 00:30–04:45），免費，報名後 3 日重播",
+        "內容：臨終者核心需要、安寧與紓緩模式、死亡床幻象、預先指示與 code status、預期性哀傷、兒童哀傷者",
+        "對象：輔導員、社工、心理學家、治療師、護士、安寧／紓緩專業等；最多 4 CE 需另付 $69.99"
+      ],
+      "caution": "免費座位不包 CE；升級 CE 為 $69.99（原價 $199.99），報名前確認是否需要。醫療協助死亡部分涉及美國法例，港澳適用性需自行判斷。",
+      "supervision_questions": [
+        "面對臨終個案時，我如何在「不給答案、留在房間」與臨床介入之間拿捏？",
+        "預期性哀傷與複雜性哀傷在我的個案中如何分辨？"
+      ],
+      "tags": [
+        "哀傷",
+        "臨終關懷",
+        "安寧療護",
+        "David Kessler"
+      ],
+      "population": [
+        "心理健康專業人員",
+        "安寧／紓緩專業人員"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無註明發佈日期",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://Vyne.com/sales/bh_s_151083_needsofthedying_sum96807_organic-2624752/",
+        "title": "FREE LIVE EVENT! | Understanding the Needs of the Dying",
+        "author_name": "PESI（講者 David Kessler, MA, RN, FACHE）",
+        "content": "PESI 免費線上培訓；理解臨終者的需要。"
+      },
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費（CE 升級 $69.99）",
+        "price_tier": "免費",
+        "ce_credits": "免費座位無；升級可獲最多 4 CE（另付費）",
+        "language": "英文",
+        "event_date": "2027-02-02",
+        "deadline": "",
+        "audience_level": "心理健康及安寧／紓緩專業人員",
+        "topic": "臨終需要、預期性哀傷、死亡床幻象、預先指示",
+        "signup_url": "https://Vyne.com/sales/bh_s_151083_needsofthedying_sum96807_organic-2624752/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "efst-parents-rct-psychotherapy-research-2026",
+      "title_zh": "研究：情緒聚焦家長技巧訓練（EFST）隨機對照試驗——兒童診斷緩解率 44% 對 26%",
+      "title_en": "Emotion-Focused Skills Training (EFST) for Parents: RCT on Child Diagnostic Remission",
+      "summary_zh": "挪威兒童青少年精神健康門診隨機對照試驗（72 名個案）：EFST 家長指導對比常規治療（整合式家庭介入），3 個月後診斷緩解率 EFST 組 44%（15/34）、常規組 26%（10/38）；症狀下降比例兩組相若。刊於 Psychotherapy Research 2026, 36(2), 372–383。",
+      "summary_en": "A Norwegian child and adolescent mental health outpatient RCT (72 clients) compared Emotion-Focused Skills Training (EFST) for parents with treatment as usual (integrative family-based care). At three months, diagnostic remission was 44% (15/34) with EFST versus 26% (10/38) with TAU; symptomatic decline was equivalent. Psychotherapy Research 2026, 36(2), 372–383.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "單一 RCT，樣本小（72 人），採貝葉斯分析連臨床先驗；症狀下降兩組無差異。",
+      "evidence_quote": "Forty-four percent (15 of 34 clients)",
+      "page_date": "",
+      "brief_zh": [
+        "設計：EFST 對常規治療，挪威公立兒童青少年門診，72 名個案隨機分配",
+        "主要結果：3 個月診斷緩解 44%（15/34）對 26%（10/38），以 K-SADS-PL 評估",
+        "次要結果：SDQ 症狀下降比例兩組相若；作者結論 EFST 不劣於或優於常規治療"
+      ],
+      "caution": "樣本小、單一挪威門診；貝葉斯分析用了臨床知情先驗，解讀優效宣稱要謹慎。對照是主動的整合式家庭介入，不是無治療對照。",
+      "supervision_questions": [
+        "EFST 的情緒教練元素，我現有的家長工作缺了哪一塊？",
+        "診斷緩解與症狀下降結果不一致時，我如何向家長解釋療效？"
+      ],
+      "tags": [
+        "EFT",
+        "情緒聚焦",
+        "家長指導",
+        "兒童心理健康",
+        "RCT"
+      ],
+      "population": [
+        "兒童青少年臨床工作者",
+        "家庭治療師"
+      ],
+      "verify_needed": true,
+      "verify_reason": "PsycNet 原頁無標示發佈日期，只見 2026 年卷期 36(2)",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://psycnet.apa.org/record/2026-14621-001",
+        "title": "Effectiveness of Emotion-Focused Skills Training (EFST) for parents: A randomized controlled trial",
+        "author_name": "Psychotherapy Research（Severinsen et al.）",
+        "content": "EFST 家長訓練 RCT；DOI 10.1080/10503307.2025.2491477。"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "emindyourheart-online-cbt-ihd-rct-2026",
+      "title_zh": "研究：eMindYourHeart——治療師輔助線上 CBT 改善缺血性心臟病患者抑鬱（RCT，n=198）",
+      "title_en": "eMindYourHeart Trial: Therapist-Assisted Online CBT for Depression in Ischaemic Heart Disease",
+      "summary_zh": "多中心隨機對照試驗：198 名合併焦慮或抑鬱的缺血性心臟病患者隨機分配至治療師輔助 CBT 線上介入加常規照護，或只接受常規照護。3 個月時 HADS-D 下降介入組 −4.30 分、對照組 −0.80 分，組間差 −3.50 分（95% CI −4.56 至 −2.45，p<0.0001），差異維持至 6 及 12 個月。European Heart Journal Open，2026 年 12 月 11 日刊出。",
+      "summary_en": "A multi-centre RCT randomised 198 patients with ischaemic heart disease and comorbid anxiety or depression to therapist-assisted CBT-based online intervention plus usual care, or usual care alone. At 3 months HADS-D fell by −4.30 versus −0.80 points (between-group difference −3.50, 95% CI −4.56 to −2.45, p<0.0001), sustained at 6 and 12 months. European Heart Journal Open, published 11 December 2026.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "多中心 RCT，n=198，非盲；接受稿件（advance article），未經校對排版。",
+      "evidence_quote": "198 patients were randomised 1:1",
+      "page_date": "2026-12-11",
+      "brief_zh": [
+        "設計：多中心、平行組、非盲隨機優效試驗，198 人 1:1 分配",
+        "主要結果：3 個月 HADS-D 組間差 −3.50 分（95% CI −4.56 至 −2.45，p<0.0001）",
+        "次要結果：焦慮、壓力、生活質素均較佳，差異維持至 12 個月；成本效益未明"
+      ],
+      "caution": "非盲設計、對照為常規照護（非主動心理對照），期望效應無法排除；丹麥醫療系統脈絡，港澳轉移性待評估。屬已接受稿件，數字以正式版為準。",
+      "supervision_questions": [
+        "心臟病共病抑鬱個案，我的服務有否系統性篩檢與轉介路徑？",
+        "治療師輔助線上 CBT 的劑量與我現行遙距服務有何可借鑑？"
+      ],
+      "tags": [
+        "線上心理治療",
+        "CBT",
+        "健康心理學",
+        "抑鬱",
+        "RCT"
+      ],
+      "population": [
+        "臨床心理學家",
+        "健康心理學工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://academic.oup.com/ehjopen/advance-article/doi/10.1093/ehjopen/oeag229/9220415?searchresult=1",
+        "title": "Efficacy of an online psychological intervention on depression and anxiety in patients with ischaemic heart disease patients: The randomised controlled eMindYourHeart trial",
+        "author_name": "European Heart Journal Open（Helmark et al.）",
+        "content": "eMindYourHeart RCT；DOI 10.1093/ehjopen/oeag229。"
+      }
+    }
+  ]
+}
