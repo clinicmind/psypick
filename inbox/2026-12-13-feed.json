@@ -1,0 +1,265 @@
+{
+ "version": 2,
+ "run_at": "2026-12-13T13:21:00+00:00",
+ "source_note": "Feed 讀取工具在排程環境不可用（feed 命名空間只有 unit_create，無 unit_list/search/unit_get），按既定後備改用公開搜尋，逐頁核實原頁。",
+ "items": [
+  {
+   "type": "case",
+   "slug": "ecare-treatment-plans-notes-workshop-jan-2027",
+   "title_zh": "免費線上培訓：治療計劃與個案紀錄工作坊（Dr. Patterson）",
+   "title_en": "Free Online Workshop: Treatment Plans & Notes — Measurable Goals & Clear Records (Dr. Patterson)",
+   "summary_zh": "eCare Behavioral Institute 免費 6 小時線上直播工作坊，2027 年 1 月 7 日美東時間 10:00–17:30（港澳 1 月 7 日 23:00 至 1 月 8 日 06:30），由 Dr. Patterson 主講：由評估入院摘要、治療計劃、進度紀錄到結案摘要，寫可量度目標與清晰紀錄，並處理保險審核與傳票等法律倫理議題；免費座位不包 CE 與錄影，Lifetime Pass 另付費。",
+   "summary_en": "A free 6-hour live online workshop from eCare Behavioral Institute on 7 January 2027, 10:00 AM–5:30 PM ET (7 January 23:00 to 8 January 06:30 Macau time), led by Dr. Patterson, covering every chart record from intake summary to discharge summary, measurable goals, and insurance audit and subpoena issues; CE credits and recording require the paid Lifetime Pass.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓宣傳頁，非研究證據；內容以美國保險／審核實務為主。",
+   "evidence_quote": "Registration is free",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 1 月 7 日美東 10:00–17:30 線上直播（港澳 1 月 7 日 23:00 至 1 月 8 日 06:30），6 小時教學，免費",
+    "內容：可量度目標、治療計劃核心組成、進度紀錄、審核與傳票的法律倫理面",
+    "對象：持牌精神健康專業人員；6 CE 只限付費 Lifetime Pass"
+   ],
+   "caution": "免費座位不包 CE 與錄影，兩者只限付費 Lifetime Pass；內容以美國保險付費方與審核要求為主，港澳紀錄規範不同，須自行判斷適用性。原頁明言不是法律意見。",
+   "supervision_questions": [
+    "我的治療計劃能否獨立站得住，不靠進度紀錄補充？",
+    "目標用個案自己的話寫，與可量度之間如何平衡？"
+   ],
+   "tags": [
+    "治療計劃",
+    "個案紀錄",
+    "臨床倫理",
+    "eCare"
+   ],
+   "population": [
+    "心理健康專業人員"
+   ],
+   "verify_needed": true,
+   "verify_reason": "活動頁無註明發佈日期",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://webinar.ecarebehavioralinstitute.com/january-7th-2027-webinar",
+    "title": "Free Treatment Plans & Notes Workshop for Therapists | Jan 7, 2027",
+    "author_name": "eCare Behavioral Institute（講者 Dr. Patterson）",
+    "content": "eCare 免費線上培訓；治療計劃與個案紀錄。"
+   },
+   "training": {
+    "provider": "eCare Behavioral Institute",
+    "format": "線上直播",
+    "price": "免費（CE 與錄影需付費 Lifetime Pass）",
+    "price_tier": "免費",
+    "ce_credits": "免費座位無；Lifetime Pass 可獲 6 CE（另付費）",
+    "language": "英文",
+    "event_date": "2027-01-07",
+    "deadline": "",
+    "audience_level": "持牌精神健康專業人員",
+    "topic": "治療計劃、可量度目標、個案紀錄、審核與傳票",
+    "signup_url": "https://webinar.ecarebehavioralinstitute.com/january-7th-2027-webinar"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "cttc-free-introduction-narm-jan-2027",
+   "title_zh": "免費線上介紹：NARM 神經情感關係模式與複雜創傷（CTTC）",
+   "title_en": "Free Online Introduction to NARM®: NeuroAffective Relational Model for Complex Trauma (CTTC)",
+   "summary_zh": "Complex Trauma Training Center 免費 2 小時線上直播介紹，2027 年 1 月 11 日太平洋時間 11:00–13:00（港澳 1 月 12 日 03:00–05:00）：NARM（神經情感關係模式）如何以非病理化、優勢取向處理複雜創傷，區分衝擊創傷與發展創傷，並簡介其關係與身體基礎；另有隨選版本。對象為持牌及準持牌精神健康專業人員。",
+   "summary_en": "A free 2-hour live online introduction from the Complex Trauma Training Center on 11 January 2027, 11:00 AM–1:00 PM Pacific (12 January 03:00–05:00 Macau time), on NARM (NeuroAffective Relational Model), a non-pathologizing, strengths-based approach to complex trauma distinguishing shock from developmental trauma; an on-demand version is also available. For licensed and pre-licensed mental health professionals.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓介紹頁，非研究證據；NARM 為主辦方自家培訓模式，療效證據須另查同儕審查文獻。",
+   "evidence_quote": "non-pathologizing, strengths-based",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 1 月 11 日太平洋時間 11:00–13:00 Zoom 直播（港澳 1 月 12 日 03:00–05:00），免費，另有隨選版本",
+    "內容：衝擊創傷與發展創傷之別、早期經驗如何塑造身份與關係、NARM 的關係與身體基礎",
+    "對象：持牌及準持牌精神健康專業人員；原頁未列 CE 學分"
+   ],
+   "caution": "屬主辦方自家模式的免費入門介紹，之後有付費培訓路徑；NARM 療效證據強度與主流創傷治療不同，報名前自行評估。原頁未列 CE 學分。",
+   "supervision_questions": [
+    "「你如何學會生存」與「你有什麼問題」兩種提問，在我的個案概念化中有何不同？",
+    "發展創傷與衝擊創傷的區分，會否改變我現有個案的治療次序？"
+   ],
+   "tags": [
+    "NARM",
+    "複雜創傷",
+    "發展創傷",
+    "CTTC"
+   ],
+   "population": [
+    "心理健康專業人員",
+    "創傷治療師"
+   ],
+   "verify_needed": true,
+   "verify_reason": "活動頁無註明發佈日期",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-narm-live-webinar/",
+    "title": "Free Introduction to NARM® (Live Webinar)",
+    "author_name": "Complex Trauma Training Center",
+    "content": "CTTC 免費線上介紹；NARM 與複雜創傷。"
+   },
+   "training": {
+    "provider": "Complex Trauma Training Center",
+    "format": "線上直播（Zoom，另有隨選版）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "",
+    "language": "英文",
+    "event_date": "2027-01-11",
+    "deadline": "",
+    "audience_level": "持牌及準持牌精神健康專業人員",
+    "topic": "NARM、複雜創傷、發展創傷",
+    "signup_url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-narm-live-webinar/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "cdp-pornography-gambling-military-feb-2027",
+   "title_zh": "免費線上培訓：色情使用問題、強迫性性行為與賭博障礙（CDP，Dr. Kraus）",
+   "title_en": "Free Online Training: Problematic Pornography Use, Compulsive Sexual Behavior and Gambling Disorder (CDP, Dr. Kraus)",
+   "summary_zh": "Consortium for Defense Psychology 免費 1.5 小時線上講座，2027 年 2 月 23 日美東時間 12:00–13:30（港澳 2 月 24 日 01:00–02:30），由 Dr. Kraus 主講：問題性色情使用、強迫性性行為障礙與賭博障礙的臨床表現、風險因素、共病與實證篩查評估，原文以美國軍人及退伍軍人為焦點；1.5 CE，名額有限，須開帳戶參加。",
+   "summary_en": "A free 1.5-hour online presentation from the Consortium for Defense Psychology on 23 February 2027, 12:00–1:30 PM Eastern (24 February 01:00–02:30 Macau time), led by Dr. Kraus, on problematic pornography use, compulsive sexual behavior disorder and gambling disorder — presentation, risk factors, comorbidities and evidence-informed screening — framed around US military-connected populations; 1.5 CE credits, limited places, account required.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓宣傳頁，非研究證據；內容以美國軍人／退伍軍人族群為焦點。",
+   "evidence_quote": "offers attendees 1.5 credit hours",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 2 月 23 日美東 12:00–13:30 Zoom（港澳 2 月 24 日 01:00–02:30），免費，1.5 CE",
+    "內容：分辨娛樂性參與與臨床問題、警號、實證篩查與評估、現行治療取向",
+    "對象：原文為服務軍人、退伍軍人及其家屬的行為健康／醫療提供者；名額有限，滿額即止"
+   ],
+   "caution": "原文對象限於美國軍人相關族群，港澳臨床適用性須自行判斷；參加須開 deploymentpsych.ce21.com 帳戶登入。CE 完成要求有 30 日限期。",
+   "supervision_questions": [
+    "我如何分辨個案的色情使用是價值衝突還是強迫性行為？",
+    "賭博與色情問題在我現有的篩查流程中是否被系統性漏問？"
+   ],
+   "tags": [
+    "賭博障礙",
+    "強迫性性行為",
+    "成癮",
+    "CDP"
+   ],
+   "population": [
+    "心理健康專業人員",
+    "成癮輔導員"
+   ],
+   "verify_needed": true,
+   "verify_reason": "活動頁無註明發佈日期",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://cdp.usuhs.edu/training/cdp-presents-23-february-2027",
+    "title": "CDP Presents: Beyond Substance Use - Understanding and Treating Pornography-Related Problems and Gambling Disorder in Military Populations via Zoom, 23 February 2027",
+    "author_name": "Consortium for Defense Psychology（講者 Dr. Kraus）",
+    "content": "CDP 免費線上培訓；色情使用、強迫性性行為與賭博障礙。"
+   },
+   "training": {
+    "provider": "Consortium for Defense Psychology (CDP)",
+    "format": "線上直播（Zoom）",
+    "price": "免費（$0）",
+    "price_tier": "免費",
+    "ce_credits": "1.5 CE",
+    "language": "英文",
+    "event_date": "2027-02-23",
+    "deadline": "2027-02-23（滿額提前截止）",
+    "audience_level": "行為健康／醫療提供者（原文以服務軍人及退伍軍人者為對象）",
+    "topic": "問題性色情使用、強迫性性行為障礙、賭博障礙",
+    "signup_url": "https://cdp.usuhs.edu/training/cdp-presents-23-february-2027"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "dbt-bulimia-symptom-networks-ijed-2026",
+   "title_zh": "研究：DBT 技巧訓練期間神經性暴食症症狀網絡的時間動態（n=134）",
+   "title_en": "Temporal Dynamics of Symptom Networks in Bulimia Nervosa During DBT Skills Training (n=134)",
+   "summary_zh": "上海精神衛生中心團隊追蹤 134 名女性神經性暴食症患者接受 3 個月團體 DBT 技巧訓練及跟進期的症狀網絡：抑鬱與暴食頻率的改變傾向先於其他症狀，情緒調節策略不足的改善則較後出現。刊於 International Journal of Eating Disorders，2026 年 12 月 6 日首刊；作者明言屬產生假設性質。",
+   "summary_en": "A Shanghai Mental Health Center team tracked symptom networks in 134 female patients with bulimia nervosa through 3 months of group DBT skills training and follow-up: changes in depression and binge eating frequency tended to precede other symptoms, while improvement in emotion regulation strategies came later. International Journal of Eating Disorders, first published 6 December 2026; the authors describe the implications as hypothesis-generating.",
+   "category": "研究與證據",
+   "kind": "research",
+   "evidence_hint": "前導或質性研究",
+   "evidence_note": "單組縱貫網絡分析，無對照組；不能推論 DBT 療效，作者明言假設產生性質。",
+   "evidence_quote": "134 female patients with BN",
+   "page_date": "2026-12-06",
+   "brief_zh": [
+    "設計：134 名女性暴食症患者（平均 25.3 歲），3 個月團體 DBT 技巧訓練，六個時間點評估至治療後 3 個月跟進",
+    "結果：抑鬱與暴食頻率出強度最高，改變先行；策略不足入強度最高，改善較後；進食關注居中",
+    "作者建議：抑鬱與暴食行為或為早期介入目標，情緒調節策略較屬後期目標"
+   ],
+   "caution": "無對照組、單一中心、全女性樣本；網絡先後關係不是因果證據。作者申報無利益衝突；數據不公開，須向通訊作者索取。",
+   "supervision_questions": [
+    "治療早期先處理抑鬱與暴食頻率，與我現時的個案次序是否一致？",
+    "情緒調節策略改善較後出現，對我設定中期目標有何啟示？"
+   ],
+   "tags": [
+    "DBT",
+    "神經性暴食症",
+    "症狀網絡",
+    "情緒調節"
+   ],
+   "population": [
+    "臨床心理學家",
+    "進食障礙治療師"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/eat.70292",
+    "title": "Temporal Dynamics of Symptom Networks in Bulimia Nervosa During Dialectical Behavior Therapy Skills Training Group: A Dynamic Time Warp Approach",
+    "author_name": "International Journal of Eating Disorders（Wu et al.）",
+    "content": "DBT 暴食症症狀網絡研究；DOI 10.1002/eat.70292。"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "dbt-suicidal-youth-mechanisms-jccp-2026",
+   "title_zh": "研究：DBT 治療自殺自傷青少年——情緒調節與活下去理由的機制分析（n=173）",
+   "title_en": "DBT for Suicidal Self-Harming Youth: Emotion Regulation and Reasons for Living as Mechanisms (n=173)",
+   "summary_zh": "Journal of Consulting and Clinical Psychology 2026 年研究，二次分析 DBT 青少年隨機對照試驗（173 名 12–18 歲自殺青少年）：兩組自傷與自殺意念下降均與情緒調節改善同步；「活下去的理由」增加只在 DBT 組與自傷及意念下降同步，提示共同與獨有機制並存。",
+   "summary_en": "A 2026 Journal of Consulting and Clinical Psychology secondary analysis of a DBT randomized trial with 173 suicidal youth aged 12–18: in both treatment groups, reductions in self-harm and suicidal ideation covaried with improved emotion regulation, while increased reasons for living covaried with reductions only within DBT, suggesting common and unique mechanisms.",
+   "category": "研究與證據",
+   "kind": "research",
+   "evidence_hint": "對照試驗",
+   "evidence_note": "RCT 數據的二次機制分析；同步變化不等於中介因果證明。",
+   "evidence_quote": "secondary data analysis",
+   "page_date": "",
+   "brief_zh": [
+    "設計：二次分析 DBT 青少年 RCT，173 名 12–18 歲自殺青少年，多層次模型看個人變化率同步性",
+    "共同機制：兩組自傷與自殺意念下降均隨情緒調節改善而下降",
+    "DBT 獨有：活下去理由增加只在 DBT 組與自傷及意念下降同步"
+   ],
+   "caution": "二次分析，變化同步不能證明因果中介；原 RCT 樣本與情境的適用性須回看 McCauley et al. 2018。原頁只見 2026 年卷期 94(2)，無標示發佈日期。",
+   "supervision_questions": [
+    "我與自傷青少年的工作中，「活下去的理由」有否被系統性地建立與追蹤？",
+    "情緒調節作為共同機制，對我選擇治療模式有何含意？"
+   ],
+   "tags": [
+    "DBT",
+    "青少年自殺",
+    "自傷",
+    "治療機制"
+   ],
+   "population": [
+    "兒童青少年臨床工作者",
+    "臨床心理學家"
+   ],
+   "verify_needed": true,
+   "verify_reason": "PsycNet 原頁無標示發佈日期，只見 2026 年卷期 94(2), 63–73",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://psycnet.apa.org/doi/10.1037/ccp0000986",
+    "title": "Covariation of symptomatic and mechanistic change during dialectical behavior therapy for suicidal self-harming youth",
+    "author_name": "Journal of Consulting and Clinical Psychology（Bedics et al.）",
+    "content": "DBT 青少年機制研究；DOI 10.1037/ccp0000986。"
+   }
+  }
+ ]
+}
