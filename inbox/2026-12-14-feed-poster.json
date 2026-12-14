@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "run_at": "2026-12-14T00:21:00+00:00",
+  "note": "Feed 海報公開搜尋後備；轉換器 VALIDATION PASSED；推送 e3be5218ffbfb990e1910dc8b5cef754d44e724e；version.json index=474 已核實。原 inbox 全文因服務重啟清 /tmp 而遺失，此為重建紀錄。",
+  "items": [
+    {
+      "type": "case",
+      "slug": "ca-start-finding-my-own-pace-idd-dec-2026",
+      "title_zh": "免費混合式培訓：找回自己的步伐——腦手術後的身份與獨立（CA-START）",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_quote": "There is no registration or CE fee.",
+      "source": {
+        "url": "https://www.eventbrite.com/e/hybrid-finding-my-own-pace-identity-and-independence-after-brain-surgery-tickets-2005928157116",
+        "title": "(HYBRID) Finding My Own Pace: Identity and Independence After Brain Surgery",
+        "author_name": "CA-START San Diego (Exodus Recovery San Diego)"
+      },
+      "training": {
+        "provider": "CA-START San Diego",
+        "format": "線上直播（Zoom，混合式可全程線上）",
+        "price": "免費",
+        "event_date": "2026-12-22",
+        "signup_url": "https://forms.cloud.microsoft/r/PvNm6jrNNn?origin=lprLink"
+      }
+    }
+  ]
+}
