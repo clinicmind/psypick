@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "run_at": "2026-12-14T13:21:00+00:00",
+ "source_note": "Feed 讀取工具在排程環境不可用（feed 命名空間只有 unit_create，無 unit_list/search/unit_get），按既定後備改用公開搜尋，逐頁核實原頁。",
+ "items": [
+  {
+   "type": "case",
+   "slug": "dartmouth-ai-talks-to-patients-jacobson-jan-2027",
+   "title_zh": "免費線上講座：與病人對話的 AI——由治療機械人到症狀收集（Nicholas Jacobson）",
+   "title_en": "Free Webinar: AI That Talks to Patients — From Therapy Bots to Symptom Collection (Nicholas Jacobson)",
+   "summary_zh": "Dartmouth Health 免費 1 小時線上講座，2027 年 1 月 7 日美東時間 12:00–13:00（港澳 1 月 8 日 01:00–02:00），由 Nicholas Jacobson 主講：以 Therabot 為案例，講對話式 AI 的設計、微調、隨機對照試驗與安全監測，並討論治療關係形成、自殺意念偵測與責任等安全、倫理及監管挑戰；無需預先報名，頁面附 Webinar 連結。",
+   "summary_en": "A free 1-hour Dartmouth Health webinar on 7 January 2027, 12:00–1:00 PM ET (8 January 01:00–02:00 Macau time), led by Nicholas Jacobson, using Therabot as a case study of conversational AI design, fine-tuning, trial evidence and safety monitoring, plus ethical and regulatory challenges; no pre-registration required.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓／講座宣傳頁，非研究證據；講者為 Therabot 開發者及 Therabot Labs 共同創辦人，利益關係已在頁面申報。",
+   "evidence_quote": "no fee for attending this Webinar",
+   "page_date": "",
+   "brief_zh": [
+    "2027 年 1 月 7 日美東 12:00–13:00 線上舉行（港澳 1 月 8 日 01:00–02:00），免費，無需預先報名",
+    "內容：Therabot 設計與試驗、安全監測、治療關係、自殺意念偵測、責任與監管",
+    "學分：1.00 小時（AMA／ANCC／ASWB 等，本地認可須自行查證）"
+   ],
+   "caution": "講者是 Therabot 開發者及 Therabot Labs, LLC 共同創辦人（頁面已申報），解讀療效宣稱時須留意利益關係；CE 學分本地認可須自行查證。無需報名，毋須代報。",
+   "supervision_questions": [
+    "個案使用治療機械人時，治療師如何評估治療關係依附與危機偵測的盲點？",
+    "引用廠商相關試驗證據時，督導中如何區分療效證據與推廣敘事？"
+   ],
+   "tags": [
+    "AI 與倫理",
+    "治療機械人",
+    "Therabot",
+    "對話式 AI"
+   ],
+   "population": [
+    "臨床心理學家",
+    "心理治療師",
+    "輔導員",
+    "精神健康專業人員"
+   ],
+   "verify_needed": true,
+   "verify_reason": "來源頁無標示發佈日期；活動日期、免費、線上形式及無需報名已核實",
+   "ethics_flags": [
+    "利益衝突：講者屬開發公司"
+   ],
+   "model_names": [
+    "Therabot"
+   ],
+   "source": {
+    "url": "https://dh.cloud-cme.com/course/courseoverview?P=0&EID=160583",
+    "title": "AI in Medicine: AI That Talks to Patients: From Therapy Bots to Symptom Collection",
+    "author_name": "Dartmouth Health / Geisel Academy of Educators and Scholars",
+    "content": "免費 1 小時線上講座，講對話式 AI 治療機械人的試驗證據與倫理監管。"
+   },
+   "training": {
+    "provider": "Dartmouth Health",
+    "format": "線上直播（Webinar）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "1.00 小時（AMA PRA／ANCC／ASWB 等）",
+    "language": "英文",
+    "event_date": "2027-01-07",
+    "deadline": "",
+    "audience_level": "醫療及精神健康專業人員",
+    "topic": "對話式 AI、治療機械人、安全與倫理監管",
+    "signup_url": "https://dh.cloud-cme.com/course/courseoverview?P=0&EID=160583"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "cmhis-shadow-artificial-third-ai-chatbot-jan-2027",
+   "title_zh": "免費線上講座：影子人工第三方——AI 聊天機械人在精神健康的風險框架（Marlynn Wei）",
+   "title_en": "Free Webinar: The Shadow Artificial Third — A Risk Framework for AI Chatbot Use in Mental Health (Marlynn Wei)",
+   "summary_zh": "Center for Mental Health Implementation Support（CMHIS）免費 1 小時線上講座，2027 年 1 月 13 日美西時間 9:00–10:00（港澳 1 月 14 日 01:00–02:00），由精神科醫生 Marlynn Wei 主講：提出「影子人工第三方」概念與四範疇風險框架（情緒依賴、現實檢驗受損、危機安全、系統與倫理議題），討論個案在治療師不知情下使用通用 AI 聊天機械人尋求情緒支援的臨床含意。",
+   "summary_en": "A free 1-hour CMHIS webinar on 13 January 2027, 9:00–10:00 AM PT (14 January 01:00–02:00 Macau time), led by Marlynn Wei, MD, JD, introducing the shadow artificial third and a four-domain risk framework for AI chatbot use in mental health.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓／講座宣傳頁，非研究證據；框架屬講者提出的臨床倫理分析。",
+   "evidence_quote": "six free, stand-alone sessions",
+   "page_date": "2026-11-11",
+   "brief_zh": [
+    "2027 年 1 月 13 日美西 9:00–10:00 線上舉行（港澳 1 月 14 日 01:00–02:00），免費",
+    "四範疇風險框架：情緒依賴、現實檢驗受損、危機安全、系統與倫理議題",
+    "對象：臨床人員、系統領袖、政策制定者及社區伙伴；原頁未列 CE 學分"
+   ],
+   "caution": "原頁未列 CE 學分；框架屬概念性分析，臨床應用須結合個案評估。已按 Gu 常設指示嘗試以姓名加電郵代報 Zoom 表格，結果見回報。",
+   "supervision_questions": [
+    "如何不帶羞恥地詢問個案的 AI 聊天機械人使用，並評估依賴與現實檢驗風險？",
+    "個案私隱與保密在通用聊天機械人情境下，知情同意應如何更新？"
+   ],
+   "tags": [
+    "AI 與倫理",
+    "聊天機械人",
+    "風險框架",
+    "情緒依賴"
+   ],
+   "population": [
+    "臨床心理學家",
+    "心理治療師",
+    "輔導員",
+    "督導"
+   ],
+   "verify_needed": false,
+   "verify_reason": "",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://www.cmhisupport.org/news/navigating-the-now-national-learning-events-from-january-june-2027/",
+    "title": "Navigating the Now: National Learning Events from January-June 2027",
+    "author_name": "Center for Mental Health Implementation Support (CMHIS)",
+    "content": "免費 1 小時線上講座，提出 AI 聊天機械人精神健康風險框架。"
+   },
+   "training": {
+    "provider": "Center for Mental Health Implementation Support (CMHIS)",
+    "format": "線上直播（Zoom）",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2027-01-13",
+    "deadline": "",
+    "audience_level": "臨床人員、系統領袖、政策制定者及社區伙伴",
+    "topic": "AI 聊天機械人風險框架與臨床倫理",
+    "signup_url": "https://utexas.zoom.us/meeting/register/h4RwS22aSv-A-DpfyVBwGA"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "daseinanalysis-ethics-first-philosophy-seminars-2027",
+   "title_zh": "免費線上研討系列：倫理作為第一哲學——存在分析與存在治療（2027 年 1–6 月）",
+   "title_en": "Free Online Seminar Series: Ethics as First Philosophy in Daseinanalysis and Existential Therapy (Jan–Jun 2027)",
+   "summary_zh": "Daseinanalysis 免費國際線上研討系列，2027 年 1 至 6 月每月一個星期一中歐時間 19:00–21:00（港澳翌日 02:00–04:00），由 Rafi Miętkiewicz 與 Alfred Denker 主持：並讀 Levinas 與 Heidegger，由 Masud Khan 事件出發，探討十五個涉及責任、保密、治療界限、剝削、督導與機構倫理的臨床個案；首場 2027 年 1 月 18 日，報名以電郵聯絡主辦方。",
+   "summary_en": "A free international online seminar series from Daseinanalysis, one Monday each month from January to June 2027, 19:00–21:00 CET/CEST (02:00–04:00 Macau time next day), hosted by Rafi Miętkiewicz and Alfred Denker, reading Levinas and Heidegger alongside fifteen clinical cases on responsibility, confidentiality, boundaries and supervision; first seminar 18 January 2027, registration by email.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "研討系列宣傳頁，非研究證據；屬哲學與臨床倫理反思。",
+   "evidence_quote": "Participation: Free and open to all",
+   "page_date": "2026-11-25",
+   "brief_zh": [
+    "2027 年 1–6 月每月一個星期一中歐 19:00–21:00 Zoom 線上舉行（港澳翌日 02:00–04:00），首場 1 月 18 日",
+    "免費，公開參加；自願捐獻 €5／場，完全自願",
+    "報名：電郵 rafi@daseinanalysis.com，登記後獲 Zoom 連結；原頁未列 CE 學分"
+   ],
+   "caution": "公開參加、非專業限定；無 CE 學分資料。報名須以電郵聯絡主辦方，留待 Gu 處理（未代寄電郵）。",
+   "supervision_questions": [
+    "「為另一個人負責」在督導關係中如何具體化，而不淪為控制或拯救？",
+    "保密與界限的倫理判斷，存在主義框架提供了甚麼不同於守則條文的視角？"
+   ],
+   "tags": [
+    "存在主義心理學",
+    "存在分析",
+    "臨床倫理",
+    "督導"
+   ],
+   "population": [
+    "心理治療師",
+    "輔導員",
+    "臨床心理學家",
+    "督導"
+   ],
+   "verify_needed": false,
+   "verify_reason": "page_date 為原頁標示的更新日期（Updated: 2026-11-25）",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://www.daseinanalysis.com/daseinanalysis-seminars/",
+    "title": "Ethics as First Philosophy – Six International Seminars (2027)",
+    "author_name": "Daseinanalysis (Rafi Miętkiewicz & Alfred Denker)",
+    "content": "免費六場線上研討系列，存在分析與存在治療的倫理反思。"
+   },
+   "training": {
+    "provider": "Daseinanalysis",
+    "format": "線上直播（Zoom）",
+    "price": "免費（自願捐獻 €5／場）",
+    "price_tier": "免費",
+    "ce_credits": "未列明",
+    "language": "英文",
+    "event_date": "2027-01-18",
+    "deadline": "",
+    "audience_level": "公開參加，適合心理治療師及督導",
+    "topic": "存在分析、存在治療與臨床倫理",
+    "signup_url": "https://www.daseinanalysis.com/daseinanalysis-seminars/"
+   }
+  }
+ ]
+}
