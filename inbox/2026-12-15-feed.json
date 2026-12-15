@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "run_at": "2026-12-15T13:21:00+00:00",
+  "source_note": "Feed 讀取工具在排程環境不可用（feed 命名空間只有 unit_create，無 unit_list/search/unit_get），按既定後備改用公開搜尋，逐頁核實原頁。",
+  "items": [
+    {
+      "type": "case",
+      "slug": "waverley-abbey-trauma-explained-counsellors-jan-2027",
+      "title_zh": "免費線上講座：為輔導員講解創傷（Trauma explained for counsellors）",
+      "title_en": "Free Webinar: Trauma Explained for Counsellors (Waverley Abbey College)",
+      "summary_zh": "Waverley Abbey College 免費 1 小時線上講座，2027 年 1 月 21 日英國時間 19:00–20:00（港澳 1 月 22 日 03:00–04:00），主要對象為合資格輔導員：重溫創傷類型與心理影響、創傷對腦部／身體／行為的影響、創傷知情實務原則、支援有創傷經歷個案的實務考慮，以及自我照顧與替代性創傷。主辦方明言此為入門介紹，不屬專科創傷培訓。",
+      "summary_en": "A free 1-hour Waverley Abbey College webinar on 21 January 2027, 19:00-20:00 UK time (22 January 03:00-04:00 Macau time), designed primarily for qualified counsellors: types of trauma and their psychological impact, effects on brain, body and behaviour, trauma-informed practice principles, practical considerations, and self-care and vicarious trauma. An introduction, not specialist trauma training.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方活動頁介紹；入門講座，無成效證據宣稱。",
+      "evidence_quote": "Reserve your free place today.",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 1 月 21 日 19:00–20:00（英國時間）線上舉行，免費",
+        "對象：合資格輔導員，亦適合精神健康專業人員",
+        "內容：創傷影響、創傷知情原則、自我照顧與替代性創傷",
+        "主辦方定位為入門介紹，不屬專科創傷培訓"
+      ],
+      "caution": "主辦方以基督教信仰與輔導理論對話為取向（頁面已說明，服務各信仰人士）；無 CE 學分資料。報名表格形式未能由公開頁確認為只需姓名加電郵，留待 Gu 處理。",
+      "supervision_questions": [
+        "入門級創傷講座對已有創傷個案經驗的輔導員，邊部分最值得重溫？",
+        "替代性創傷的自我監察，現行督導安排有冇覆蓋？"
+      ],
+      "tags": [
+        "創傷",
+        "創傷知情",
+        "輔導員培訓",
+        "免費講座"
+      ],
+      "population": [
+        "輔導員",
+        "精神健康專業人員"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無註明發佈日期",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.waverleyabbeycollege.ac.uk/event/free-webinar-trauma-explained-for-counsellors-2/",
+        "title": "FREE WEBINAR - Trauma explained for counsellors",
+        "author_name": "Waverley Abbey College",
+        "content": "免費 1 小時線上講座，為輔導員重溫創傷基礎與創傷知情實務。"
+      },
+      "training": {
+        "provider": "Waverley Abbey College",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2027-01-21",
+        "deadline": "",
+        "audience_level": "合資格輔導員、精神健康專業人員",
+        "topic": "創傷基礎與創傷知情輔導實務",
+        "signup_url": "https://www.waverleyabbeycollege.ac.uk/event/free-webinar-trauma-explained-for-counsellors-2/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "act-children-adolescents-meta-analysis-pediatrics-2026",
+      "title_zh": "研究：接納與承諾治療（ACT）用於兒童及青少年——統合分析（16 項 RCT，N=1,257）",
+      "title_en": "Research: Acceptance and Commitment Therapy for Children and Adolescents — A Meta-Analysis (16 RCTs, N=1,257)",
+      "summary_zh": "《Pediatrics》2026 年 12 月 10 日刊出統合分析，納入 16 項隨機對照試驗（3–18 歲，N=1,257）。有焦慮或抑鬱的青少年中，ACT 對照對照組輕微減低抑鬱症狀（SMD −0.36；95% CI −0.77 至 −0.02；2 項 RCT；證據強度低），並改善生活質素（SMD 0.90；95% CI 0.37–1.29；2 項 RCT；證據強度低）；焦慮效果不精確。一般青少年族群的抑鬱與焦慮效果為零。與 CBT 比較及慢性身體狀況方面的證據不足；一半試驗偏倚風險高、跟進期短、傷害鮮有報告。",
+      "summary_en": "A Pediatrics meta-analysis (10 December 2026) of 16 RCTs (ages 3-18, N=1,257). In youth with anxiety or depression, ACT vs controls slightly reduced depressive symptoms (SMD -0.36; 95% CI -0.77 to -0.02; 2 RCTs; low strength of evidence) and improved quality of life (SMD 0.90; 95% CI 0.37-1.29; 2 RCTs; low SOE); anxiety effects were imprecise. Effects in general adolescents were null. Evidence vs CBT and in chronic physical conditions was insufficient; half the trials were at high risk of bias, follow-up was short, and harms were rarely reported.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "統合分析 16 項 RCT；但每個結果只有少數試驗，證據強度評為低，一半試驗偏倚風險高。",
+      "evidence_quote": "Sixteen RCTs (N = 1257) were included.",
+      "page_date": "2026-12-10",
+      "brief_zh": [
+        "16 項 RCT，3–18 歲，N=1,257",
+        "焦慮／抑鬱青少年：抑鬱 SMD −0.36、生活質素 SMD 0.90（各 2 項 RCT，證據強度低）",
+        "一般青少年族群效果為零；與 CBT 比較證據不足",
+        "一半試驗偏倚風險高，跟進期短，傷害鮮有報告"
+      ],
+      "caution": "每個主要結果僅來自 2 項 RCT，證據強度低；不應據此改變治療選擇。出版商頁面取用受阻（403），摘要經 PubMed 記錄與索引核對。",
+      "supervision_questions": [
+        "對焦慮／抑鬱青少年，ACT 與 CBT 之間目前有冇足夠比較證據支持選擇？",
+        "傷害鮮有報告之下，臨床使用 ACT 時應如何監察不良反應？"
+      ],
+      "tags": [
+        "ACT",
+        "兒童青少年",
+        "統合分析",
+        "焦慮",
+        "抑鬱"
+      ],
+      "population": [
+        "兒童",
+        "青少年",
+        "臨床心理學家",
+        "輔導員"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://doi.org/10.1542/peds.2026-077819",
+        "title": "Acceptance and Commitment Therapy for Children and Adolescents: A Meta-Analysis",
+        "author_name": "Pediatrics (Ivlev et al.)",
+        "content": "16 項 RCT 統合分析：ACT 對焦慮／抑鬱青少年或有輕微益處，證據強度低。"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "depression-prevention-young-adults-meta-analysis-2026",
+      "title_zh": "研究：青年成人抑鬱預防介入——系統性回顧與統合分析（58 項 RCT，N=11,333）",
+      "title_en": "Research: Preventive Interventions for Depression in Young Adults — Systematic Review and Meta-Analysis (58 RCTs, N=11,333)",
+      "summary_zh": "《Journal of Affective Disorders》2026 年 12 月 1 日刊出（2026 年 7 月 20 日網上先行）系統性回顧與統合分析，納入 58 項 RCT 共 65 項介入（18–25 歲，N=11,333；平均年齡 20.4；61.6% 女性），92.8% 評為高偏倚風險。介入後抑鬱症狀較對照組減低（k=65；g=−0.52；95% CI −0.70 至 −0.33；I²=93.0%）；針對性、有人指導、面對面介入優於普及、選擇性、自助及線上介入。6 個月（k=8）與 12 個月（k=4）跟進效果不顯著。4 項 RCT 評估重度抑鬱發病，合併結果顯示發病風險或減低（RR=0.77；95% CI 0.61–0.97），但偏倚風險高、樣本高度選擇性。",
+      "summary_en": "A Journal of Affective Disorders systematic review and meta-analysis (1 December 2026; Epub 20 July 2026) of 65 interventions from 58 RCTs (ages 18-25, N=11,333; mean age 20.4; 61.6% female), with 92.8% rated high risk of bias. Post-test depressive symptoms were reduced vs controls (k=65; g=-0.52; 95% CI -0.70 to -0.33; I2=93.0%); indicated, guided and face-to-face interventions outperformed universal, selective, self-guided and online ones. Effects were non-significant at 6- (k=8) and 12-month (k=4) follow-up. Four RCTs on MDD onset suggested reduced risk (RR=0.77; 95% CI 0.61-0.97) with high bias risk and highly selective samples.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "PRISMA 系統性回顧與統合分析（PROSPERO: CRD42024625481）；但 92.8% 研究高偏倚風險，異質性 I²=93.0%。",
+      "evidence_quote": "with 92.8% rated high risk of bias",
+      "page_date": "2026-12-01",
+      "brief_zh": [
+        "58 項 RCT、65 項介入，18–25 歲，N=11,333",
+        "介入後症狀 g=−0.52，但 I²=93.0%、92.8% 高偏倚風險",
+        "針對性／有人指導／面對面優於普及／自助／線上",
+        "6 及 12 個月跟進效果不顯著；發病 RR=0.77（4 項 RCT）"
+      ],
+      "caution": "92.8% 納入研究高偏倚風險，異質性極高，長期效果證據稀少；發病結果來自高度選擇性樣本。線上自助介入表現較弱，推行數碼預防方案時須留意。",
+      "supervision_questions": [
+        "預防介入效果在 6 個月後不顯著，服務設計應如何安排加強劑量或跟進？",
+        "線上自助形式效果較弱，對本地青年服務的投放有何含意？"
+      ],
+      "tags": [
+        "抑鬱預防",
+        "青年成人",
+        "統合分析",
+        "心理社會介入"
+      ],
+      "population": [
+        "青年成人",
+        "臨床心理學家",
+        "輔導員"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42476343/",
+        "title": "Targeting depression before it starts: An updated systematic review and meta-analysis of preventive interventions in young adults from randomized controlled trials",
+        "author_name": "Journal of Affective Disorders (Aymerich et al.)",
+        "content": "青年成人抑鬱預防統合分析：短期症狀有效，長期與發病證據有限。"
+      }
+    }
+  ]
+}
