@@ -1,0 +1,250 @@
+{
+  "version": 2,
+  "run_at": "2026-12-15T09:00:00+08:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "jmir-generative-ai-chatbot-suicide-self-harm-review",
+      "title_zh": "研究：生成式 AI 聊天機械人回應自殺與自傷披露——能共情，但少做風險評估（系統性綜述，29 項研究）",
+      "title_en": "Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review (JMIR)",
+      "summary_zh": "UC Davis 團隊在 JMIR 發表系統性綜述，納入 2020–2025 年 29 項研究（16 篇已刊、13 篇預印本），檢視 ChatGPT、Claude、Gemini 等生成式 AI 聊天機械人如何回應自殺與自傷披露。聊天機械人普遍能表達支持與肯定情緒，但很少主動評估意圖、計劃、致命手段或即時危險，面對含糊或中度風險時表現最差；轉介危機資源常不一致或延遲，拒絕提供自傷方法的防護亦可被「越獄」繞過。沒有研究量度使用聊天機械人會否改變自傷或求助行為。",
+      "summary_en": "A JMIR systematic review of 29 studies (2020-2025) found generative AI chatbots generally offer empathy and validation but rarely assess suicide risk, perform worst with ambiguous or moderate risk disclosure, refer inconsistently to crisis resources, and can be jailbroken; no study measured effects on self-harm or help-seeking.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "JMIR 系統性綜述（PRISMA 2020、OSF 預註冊），納入 29 項研究，其中 13 項為預印本，多為模擬單輪對話審計。",
+      "evidence_quote": "found that chatbots can offer empathy",
+      "page_date": "2026-12-14",
+      "brief_zh": [
+        "29 項研究中 23 項用單輪互動，幾乎全部用模擬對話",
+        "專有模型（如 ChatGPT、Claude）回應質素傾向高於開源權重模型與陪伴型產品",
+        "聊天機械人很少主動問意圖、計劃、致命手段與即時危險",
+        "作者建議臨床人員主動與個案討論聊天機械人使用及其限制"
+      ],
+      "caution": "綜述納入預印本且研究質素參差、模型版本更新快；結論只反映模擬情境下的回應表現，不能推論對真實自傷率或求助行為的影響。期刊原文 2026-11-26 刊出，本條以 UC Davis 2026-12-14 新聞稿為來源日期。",
+      "supervision_questions": [
+        "督導時如何與受督導者討論個案使用 AI 聊天機械人談自殺念頭的情況？",
+        "若個案表示只願向聊天機械人披露風險，治療師的跟進與安全計劃應如何調整？"
+      ],
+      "tags": [
+        "AI 聊天機械人",
+        "自殺風險評估",
+        "危機介入",
+        "系統性綜述",
+        "MIT Media Lab 相關"
+      ],
+      "population": [
+        "臨床工作者",
+        "成人",
+        "兒童青少年"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "危機安全",
+        "AI 依賴"
+      ],
+      "model_names": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Llama",
+        "DeepSeek",
+        "Replika",
+        "Character.AI"
+      ],
+      "source": {
+        "url": "https://health.ucdavis.edu/news/headlines/the-promise-and-limitations-of-ai-chatbots-for-mental-health/2026/12",
+        "title": "The promise and limitations of AI chatbots for mental health",
+        "author_name": "UC Davis Health",
+        "content": "UC Davis 官方新聞稿，報道 JMIR 綜述（doi:10.2196/103517，2026-11-26 刊出）。"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "beyond-medical-model-collaborative-pluralism",
+      "title_zh": "超越醫療模式：心理健康「協作多元主義」六階段框架（存在主義／人本心理學）",
+      "title_en": "Beyond the Medical Model: A Six-Stage Framework for Collaborative Pluralism in Mental Health",
+      "summary_zh": "Roe、Yanos 與 Speyer 在 Journal of Humanistic Psychology 提出六階段「協作多元主義」框架，回應人本與存在主義心理學對醫療模式化約主義的批評。框架同時容納生物、存在與社會文化等未必相容的理解方式，以當事人建構意義與選擇路向的權威為中心，在每個階段明示詮釋選擇、價值判斷與權力動態，目標是組織層面的多元對話，而非強行整合不同觀點。",
+      "summary_en": "Roe, Yanos and Speyer propose a six-stage collaborative pluralism framework in the Journal of Humanistic Psychology, honouring biological, existential and sociocultural understandings while centring the person's authority in meaning-making and choice.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "理論框架文章（非實證研究），建基於人本／存在主義心理學文獻與復元導向實踐。",
+      "evidence_quote": "presents a six-stage framework",
+      "page_date": "2026-12-14",
+      "brief_zh": [
+        "批評醫療模式遮蔽痛苦的關係性、脈絡性與意義面向",
+        "六階段由初步確認到介入選擇與期望對齊",
+        "每階段明示詮釋選擇、價值判斷與權力動態",
+        "主張組織多元主義與認知謙遜，而非整合所有觀點"
+      ],
+      "caution": "屬概念框架，未經實證檢驗；來源為 Crossref 書目紀錄與摘要，期刊全文或需訂閱。",
+      "supervision_questions": [
+        "在個案概念化中，如何同時容納生物、存在與社會文化解釋而不急於定論？",
+        "督導如何檢視治療師在詮釋選擇中的價值判斷與權力位置？"
+      ],
+      "tags": [
+        "存在主義心理學",
+        "人本心理學",
+        "醫療模式",
+        "復元導向",
+        "個案概念化"
+      ],
+      "population": [
+        "臨床工作者",
+        "成人"
+      ],
+      "verify_needed": true,
+      "verify_reason": "僅核對 Crossref 紀錄與摘要，未能開啟 SAGE 期刊全文頁核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://doi.org/10.1177/00221678261513617",
+        "title": "Beyond the Medical Model: A Six-Stage Framework for Collaborative Pluralism in Mental Health",
+        "author_name": "Journal of Humanistic Psychology (Roe, Yanos & Speyer)",
+        "content": "Crossref 紀錄顯示 2026-12-14 線上刊出。"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "pesi-shame-specialist-certification-jan-2027",
+      "title_zh": "免費線上培訓：羞恥專科認證兩日課程——依附創傷、身份傷口與「我不夠好」敘事（Patti Ashley）",
+      "title_en": "Free 2-Day Shame Specialist Certification Training (Patti Ashley)",
+      "summary_zh": "PESI 免費兩日線上直播培訓，2027 年 1 月 11–12 日美中時間 9:00–17:00（港澳 1 月 11 日 23:00 至 1 月 13 日 07:00），由 Patti Ashley 主講，涵蓋羞恥作為跨診斷臨床歷程、依附創傷與內化羞恥圖式、神經系統與情緒調節，以及敘事、身體取向、 parts work 與椅子工作等介入。免費報名包 3 日錄影重溫；CE 學分、認證申請與書籍屬付費升級（US$99.99），可跳過。",
+      "summary_en": "Free two-day PESI live online training on 11-12 January 2027, 9am-5pm CT, led by Patti Ashley, on shame as a transdiagnostic process, attachment trauma, and narrative, somatic and parts-work interventions. Free registration includes 3-day replay; CE and certification are paid upgrades.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方培訓頁，內容屬臨床培訓介紹，非療效研究宣稱。",
+      "evidence_quote": "January 11 and 12, 2027",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 1 月 11–12 日美中時間 9:00–17:00 線上直播，港澳深夜時段",
+        "免費報名包 3 日錄影重溫",
+        "主題：羞恥與內疚之別、依附創傷、多元迷走神經理論、敘事與身體取向介入",
+        "CE 學分（最高 12.5 小時）與認證屬付費升級"
+      ],
+      "caution": "免費座位不包 CE 與認證；「認證專科」屬 Evergreen Certifications（PESI 旗下）資格，港澳專業認可程度未明。活動頁無標示發佈日期。",
+      "supervision_questions": [
+        "羞恥議題在治療關係中被重演時，治療師如何修復破裂？",
+        "如何分辨個案的羞恥與內疚，並據此選擇介入？"
+      ],
+      "tags": [
+        "羞恥",
+        "依附創傷",
+        "身體取向治療",
+        "PESI",
+        "免費培訓"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://thetherapytap.com/shame-specialist-certification/",
+        "title": "2-Day Shame Specialist Certification Training",
+        "author_name": "PESI / The Therapy Tap",
+        "content": "PESI 合作推廣頁，報名經該頁 REGISTER 按鈕。"
+      },
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費（CE／認證升級 US$99.99）",
+        "price_tier": "免費",
+        "ce_credits": "最高 12.5 CE 小時（付費升級）",
+        "language": "英文",
+        "event_date": "2027-01-11",
+        "deadline": "",
+        "audience_level": "心理治療師、輔導員及其他精神健康專業人員",
+        "topic": "羞恥知情治療、依附創傷與身份傷口",
+        "signup_url": "https://thetherapytap.com/shame-specialist-certification/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "pesi-dbt-certification-training-feb-2027",
+      "title_zh": "免費線上培訓：DBT 認證三日課程（Lane Pederson，2027 年 2 月 8–10 日）",
+      "title_en": "Free 3-Day Dialectical Behavior Therapy Certification Training (Lane Pederson)",
+      "summary_zh": "PESI 免費三日線上直播 DBT 培訓，2027 年 2 月 8–10 日美中時間 8:00–16:40（港澳 22:00 至翌日 06:40），由 Lane Pederson 主講，涵蓋 DBT 基礎模式、四個技巧模組、不同族群的調適、治療干擾行為、羞恥與自傷行為的介入及日記卡使用。免費報名包 3 日錄影重溫；CE 學分（最高 21 小時）與 C-DBT 認證屬付費升級（US$99.99），可跳過。PESI 聲明與 Marsha Linehan 及其機構無關聯。",
+      "summary_en": "Free three-day PESI live online DBT training on 8-10 February 2027, 8:00am-4:40pm CT, led by Lane Pederson, covering DBT foundations, skills modules, adaptation across populations, therapy-interfering behaviours and diary cards. Free registration includes 3-day replay; CE and C-DBT certification are paid upgrades.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方培訓頁，內容屬臨床培訓介紹，非療效研究宣稱。",
+      "evidence_quote": "February 8–10, 2027",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 2 月 8–10 日美中時間 8:00–16:40 線上直播，港澳深夜時段",
+        "免費報名包 3 日錄影重溫",
+        "對象：輔導員、社工、心理學家、成癮輔導員、婚姻家庭治療師等",
+        "CE 學分（最高 21 小時）與 C-DBT 認證屬付費升級"
+      ],
+      "caution": "免費座位不包 CE 與認證；PESI 聲明與 Marsha Linehan 及其機構無關聯，C-DBT 為 Evergreen Certifications 資格。活動頁無標示發佈日期。",
+      "supervision_questions": [
+        "DBT 技巧融入既有治療取向時，如何保持模式的辯證平衡？",
+        "處理治療干擾行為時，驗證與改變策略如何並行？"
+      ],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "PESI",
+        "免費培訓",
+        "自傷"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及報名連結已核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.pesi.com/sales/bh_s_056220_dbtfreebie_sum97348_freeeventad-2977455/",
+        "title": "FREE LIVE EVENT! | 3-Day Dialectical Behavior Therapy Certification Training",
+        "author_name": "PESI",
+        "content": "PESI 官方活動頁，報名只需姓名加電郵。"
+      },
+      "training": {
+        "provider": "PESI",
+        "format": "線上直播",
+        "price": "免費（CE／認證升級 US$99.99）",
+        "price_tier": "免費",
+        "ce_credits": "最高 21 CE 小時（付費升級）",
+        "language": "英文",
+        "event_date": "2027-02-08",
+        "deadline": "",
+        "audience_level": "輔導員、社工、心理學家、成癮輔導員、婚姻家庭治療師及其他精神健康專業人員",
+        "topic": "DBT 基礎、技巧模組與臨床應用",
+        "signup_url": "https://www.pesi.com/sales/bh_s_056220_dbtfreebie_sum97348_freeeventad-2977455/"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.centerforbehavioralscience.ai/apa-brings-psychological-science-to-the-decisions-shaping-ai",
+      "reason": "已收錄（apa-center-behavioral-science-ai）"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1983932/full",
+      "reason": "已收錄（nimhans-mental-health-chatbot-apps-safety）"
+    },
+    {
+      "url": "https://thetherapytap.com/family-estrangement-workshop/",
+      "reason": "已收錄（pesi-family-estrangement-workshop-jan-2027）"
+    },
+    {
+      "url": "https://clinicalevents.org/events/dbt-training-for-therapists/",
+      "reason": "主辦方與線上形式未能核實，頁面疑似 SEO 生成內容"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1780192",
+      "reason": "2026-02-11 刊出，超出 15 天範圍"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "週二組（A 期刊、B、C 專業組織、D 研究機構、E AI 公司、新聞、電子報、美國心理師、K 培訓）；近 15 天（2026-11-30 起）。"
+}
