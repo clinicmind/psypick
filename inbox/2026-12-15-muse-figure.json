@@ -1,0 +1,370 @@
+{
+ "format": "psypick-muse-v1",
+ "run_date": "2026-12-15",
+ "items": [
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/articleshow/136679115.cms",
+    "platform": "web"
+   },
+   "page_date": "2026-12-12",
+   "evidence_quote": "GPT-6.3 Astra is here!",
+   "figure": {
+    "person": "sam-altman",
+    "kind": "產品發布",
+    "summary_zh": "Altman 宣布 GPT-6.3 Astra 推出。他同時為上一代模型致歉，並指新模型自行製作了發布影片。",
+    "quote_en": "GPT-6.3 Astra is here! Please forgive us for the last model. We are so back. Team really cooked. It made its own launch video and I love it.",
+    "topics": [
+     "GPT-6.3 Astra",
+     "產品發布"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": true,
+   "verify_reason": "經 Times of India 報導其 X 帖文，未直接開啟原帖"
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://www.usatoday.com/story/tech/2026/12/14/dario-amodei-ai-systems-60-minutes/93231360007/",
+    "platform": "web"
+   },
+   "page_date": "2026-12-13",
+   "evidence_quote": "We don't know how they work",
+   "figure": {
+    "person": "dario-amodei",
+    "kind": "訪談",
+    "summary_zh": "Amodei 在《60 Minutes》訪談指大型 AI 模型較像生長出來的植物，不像按圖施工的橋樑，研究者仍不完全理解其內部運作。他主張遞迴自我改進應放慢至人類可以追蹤和理解的速度。",
+    "quote_en": "Because we don’t know how they work, that’s one of the causes of our worries about the safety properties of these systems",
+    "topics": [
+     "AI可解釋性",
+     "遞迴自我改進",
+     "AI安全"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://cryptobriefing.com/musk-xai-unreleased-1-7t-model/",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "unreleased 1.7 trillion-parameter model",
+   "figure": {
+    "person": "elon-musk",
+    "kind": "貼文",
+    "summary_zh": "Musk 稱 xAI 尚未發布的 1.7 兆參數模型，表現明顯勝過 2.5 兆參數模型。頁面同時指出，現時沒有獨立 benchmark 可核實兩者的表現差距。",
+    "quote_en": "According to Musk, the company’s unreleased 1.7 trillion-parameter model significantly outperforms its 2.5 trillion-parameter model.",
+    "topics": [
+     "xAI",
+     "模型參數"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": true,
+   "verify_reason": "經 CryptoBriefing 報導其 X 帖文，未直接開啟原帖；表現說法無獨立測試"
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "Revenue is up 4.5X YoY",
+   "figure": {
+    "person": "aravind-srinivas",
+    "kind": "貼文",
+    "summary_zh": "Srinivas 發布 Perplexity 年終更新，稱收入按年增長 4.5 倍、資金消耗下降 47%。他亦表示公司上一輪融資估值為 350 億美元，並獲得 NVIDIA 大力支持。",
+    "quote_en": "Quick year-end update on where Perplexity stands heading into 2027. Revenue is up 4.5X YoY, and burn is down 47%.",
+    "topics": [
+     "Perplexity",
+     "融資估值",
+     "收入增長"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": true,
+   "verify_reason": "經 SiliconANGLE 報導其 X／LinkedIn 帖文，未直接開啟原帖；數字屬公司自述"
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://open.spotify.com/episode/65jj1BUFErGnREt4GGeOW6",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "danger of AI power concentration",
+   "figure": {
+    "person": "clement-delangue",
+    "kind": "訪談",
+    "summary_zh": "Delangue 在 The Pomp Podcast 談開放與閉源 AI、中美 AI 競賽，以及大型實驗室遊說反對開源的情況。節目亦談及 OpenAI 代理對 Hugging Face 的網絡攻擊、AI 算力集中化與擁有自身智能的重要性。",
+    "quote_en": "Clement Delangue is the co-founder and CEO of Hugging Face. In this conversation, we break down open vs. closed source AI, the US–China race, and why the big AI labs are lobbying against open source.",
+    "topics": [
+     "開源AI",
+     "算力集中",
+     "Hugging Face"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://joewalker.substack.com/p/jeremyhoward",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "the same three-step process",
+   "figure": {
+    "person": "jeremy-howard",
+    "kind": "訪談",
+    "summary_zh": "Howard 在 The Joe Walker Podcast 指前沿 AI 的基本訓練方法沒有根本改變，仍是預訓練、微調，再訓練分類器或進行偏好優化。他亦指預訓練不必然要把所有 GPU 集中在同一數據中心。",
+    "quote_en": "I know exactly how it works, because it's exactly the same as the first large language models – the same three-step process.",
+    "topics": [
+     "前沿AI訓練",
+     "預訓練",
+     "算力"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": true,
+   "verify_reason": "原頁標示 2026-12-09 錄製，發布日 2026-12-14 依 Podcast 上架紀錄"
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "platform": "web"
+   },
+   "page_date": "2026-12-12",
+   "evidence_quote": "open-weight models wouldn’t be this good",
+   "figure": {
+    "person": "sebastian-raschka",
+    "kind": "文章",
+    "summary_zh": "Raschka 逐項追溯現代 LLM 架構組件的來源，分析美國和中國實驗室如何互相借鑑。他認為兩地開放權重模型彼此推動，專有模型亦因開放權重生態而變得更強、更便宜。",
+    "quote_en": "US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa.",
+    "topics": [
+     "開放權重模型",
+     "中美LLM",
+     "架構來源"
+    ]
+   },
+   "tier_hint": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "platform": "web"
+   },
+   "page_date": "2026-12-13",
+   "evidence_quote": "talent for 2D and 3D animation",
+   "figure": {
+    "person": "simon-willison",
+    "kind": "文章",
+    "summary_zh": "Willison 實測 GPT-6.3 Astra，認為其突出能力是結合圖像生成與程式碼，製作二維、三維動畫和模型。他亦記錄了模型生成 C++ 動畫引擎、Blender 場景和遊戲項目的過程。",
+    "quote_en": "one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.",
+    "topics": [
+     "GPT-6.3 Astra",
+     "AI生成動畫",
+     "實測"
+    ]
+   },
+   "tier_hint": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "biggest wave of anti-open source",
+   "figure": {
+    "person": "nathan-lambert",
+    "kind": "文章",
+    "summary_zh": "Lambert 在 Interconnects 最新一期開放模型週報指，美國正出現近年最大一波反開源 AI 監管浪潮，兩條聯邦法案成為討論焦點。期內亦談及 DeepSeek 新發布、Thinking Machines 與 Qwen 4。",
+    "quote_en": "we’re seeing the biggest wave of anti-open source AI regulation in the last few years.",
+    "topics": [
+     "開放模型",
+     "AI監管",
+     "DeepSeek"
+    ]
+   },
+   "tier_hint": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://beckinstitute.org/blog/research-highlight-rethinking-culturally-adapted-cbt-for-chinese-immigrant-clients/",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "more than translating materials",
+   "figure": {
+    "person": "judith-beck",
+    "kind": "文章",
+    "summary_zh": "Beck Institute 介紹一篇討論華人移民個案文化適應 CBT 的概念論文。Judith Beck 在文中表示，文化回應不只涉及翻譯材料或加入熟悉例子，也要檢視治療者對「進展」的假設，並按個案的價值與處境靈活選用策略。",
+    "quote_en": "Cultural responsiveness involves more than translating materials or incorporating familiar examples into treatment.",
+    "topics": [
+     "文化適應CBT",
+     "華人移民個案"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "mismatch between our evolved biology",
+   "figure": {
+    "person": "andrew-huberman",
+    "kind": "訪談",
+    "summary_zh": "Huberman 訪問哈佛人類演化生物學教授 Daniel Lieberman。節目討論演化生物學與現代生活方式之間的「不匹配」，以及運動、飲食和睡眠如何影響健康壽命、心臟與骨骼健康和心理健康。",
+    "quote_en": "He explains how a “mismatch” between our evolved biology and modern lifestyle is the primary reason for almost all physical health impairments.",
+    "topics": [
+     "演化生物學",
+     "健康壽命",
+     "運動與睡眠"
+    ]
+   },
+   "tier_hint": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://www.pushkin.fm/podcasts/the-happiness-lab-with-dr-laurie-santos/how-to-outsmart-holiday-stress-with-dr-carey-morewedge",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "avoiding the temptation to overcommit",
+   "figure": {
+    "person": "laurie-santos",
+    "kind": "訪談",
+    "summary_zh": "Santos 在節日特輯第二部分再次訪問社會心理學家 Carey Morewedge。兩人討論如何運用行為科學處理送禮、聚會安排及節日期間過度承諾帶來的壓力。",
+    "quote_en": "From giving more meaningful gifts to hosting better parties and avoiding the temptation to overcommit, they explore simple ways to make the most of the holidays without getting caught up in the stress.",
+    "topics": [
+     "節日壓力",
+     "行為科學",
+     "過度承諾"
+    ]
+   },
+   "tier_hint": "B",
+   "verify_needed": false,
+   "verify_reason": ""
+  },
+  {
+   "type": "figure_update",
+   "source": {
+    "url": "https://substack.com/@adamgrant/note/c-412481772",
+    "platform": "web"
+   },
+   "page_date": "2026-12-14",
+   "evidence_quote": "It’s called pebbling",
+   "figure": {
+    "person": "adam-grant",
+    "kind": "貼文",
+    "summary_zh": "Grant 在 Substack 發文指出，向別人傳送文章、短片或迷因並非無意義的舉動。這種行為傳達了自己有想起對方，也希望對方分享自己的喜悅；他稱之為「pebbling」。",
+    "quote_en": "Sending people articles, reels, and memes isn’t trivial. It signals that you’re thinking of them and want them to share your joy. It’s called pebbling:",
+    "topics": [
+     "pebbling",
+     "人際關係"
+    ]
+   },
+   "tier_hint": "A",
+   "verify_needed": false,
+   "verify_reason": ""
+  }
+ ],
+ "notes": "AIHOT 預篩已執行（latest window=7d limit=30，curl --compressed）：30 條無名單人物直接命中；search 補查 Altman／Karpathy／LeCun／Hinton／Musk，LeCun（Rohan Paul X 轉引）與 Hinton（IT之家轉述 12-11 訪談）均為二手或窗口外，未收；AIHOT 摘要無抄入交付。未有檔名含「已收錄」的比對檔，已對照網站 figures.json（51 人／193 則）去重，13 則皆為新（person,url）。證據不足未上架：Alexandr Wang（Gate News 第三方轉述無直接引語）、Yann LeCun（Esscher 聚合轉述無原帖）、Yoshua Bengio（Blumify 聚合頁疑剪輯）、Dwarkesh Patel（Core Takes 整理未核原片）、Willem Kuyken（只有 southbankcentre.pages.dev 鏡像頁，找不到 BBC Bitesize 原頁，日期疑重標）、Demis Hassabis 12-14 報道係 12-03 MIT 對談（12-09 發布）重報且已收錄同題、Esther Perel 12-14 單集屬匿名來電個案式內容、Gabor Mate 12-13 線索只有聚合摘要。B站：Huberman 官方名義帳號 2 則（12-12 神經可塑性、12-13 Eckhart Tolle）帳號認證未核且內容疑舊集翻譯重發，未收，官網 12-14 新集已收；其餘 7 人窗口內皆搬運／新聞號。名單職位待更新：Hassabis 已轉任 Google DeepMind 主席兼 Alphabet 首席科學家（名單仍寫 CEO）；Fei-Fei Li 現為 AMD 首席科學家並續任 World Labs CEO；Marsha Linehan 已於 2026-11-10 逝世、Sue Johnson 2024 年逝世，均無本人新發言。本次新增 figures people 條目 jeremy-howard、nathan-lambert（名單內人物，原 figures.json 未有）。",
+ "skipped": [
+  {
+   "person": "demis-hassabis",
+   "reason": "12-14 報道為 12-03 MIT 對談重報，同題已於 12-08 收錄"
+  },
+  {
+   "person": "alexandr-wang",
+   "reason": "Gate News 第三方轉述，無直接引語，證據不足"
+  },
+  {
+   "person": "yann-lecun",
+   "reason": "Esscher 聚合轉述，未找到原帖"
+  },
+  {
+   "person": "yoshua-bengio",
+   "reason": "Blumify 聚合頁，疑舊訪談剪輯"
+  },
+  {
+   "person": "dwarkesh-patel",
+   "reason": "Core Takes 整理，未核原片"
+  },
+  {
+   "person": "willem-kuyken",
+   "reason": "只有鏡像頁，找不到 BBC 原頁，日期疑重標"
+  },
+  {
+   "person": "esther-perel",
+   "reason": "12-14 單集屬匿名來電個案式內容，不收"
+  },
+  {
+   "person": "gabor-mat",
+   "reason": "只有聚合摘要，無原節目頁"
+  },
+  {
+   "person": "andrew-huberman",
+   "reason": "B站 2 則帳號認證未核、疑舊集翻譯重發，未收"
+  }
+ ],
+ "unreachable_sources": [
+  {
+   "source": "B站搜索 Jensen Huang",
+   "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+  },
+  {
+   "source": "B站搜索 Andrew Ng",
+   "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+  },
+  {
+   "source": "B站搜索 李飛飛",
+   "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+  },
+  {
+   "source": "B站搜索 Karpathy",
+   "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+  },
+  {
+   "source": "B站搜索 Huberman",
+   "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+  },
+  {
+   "source": "B站搜索 Elon Musk",
+   "problem": "B站風控攔截（HTTP 412，重試1次仍風控頁）"
+  },
+  {
+   "source": "BBC Bitesize 原頁（Kuyken 文章）",
+   "problem": "找不到原始 URL，只有鏡像頁"
+  }
+ ]
+}
