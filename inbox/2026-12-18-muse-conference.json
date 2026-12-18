@@ -1,0 +1,222 @@
+{
+ "version": 2,
+ "run_at": "2026-12-18T01:00:00+00:00",
+ "items": [
+  {
+   "type": "case",
+   "slug": "icgp-byc-2027-evidence-based-psychotherapy",
+   "title_zh": "全球實證心理治療實務國際會議 2027（ICGP.BYC）",
+   "title_en": "International Conference on Global Practices in Evidence-based Psychotherapy 2027",
+   "summary_zh": "2027 年 1 月 12 至 14 日於印度 Bangalore Christ University Yeshwanthpur Campus 實體舉行三日會議，主題涵蓋跨診斷與歷程為本治療、整合治療、數碼與 AI 輔助心理治療倫理、督導、創傷與文化回應治療。摘要截稿延至 2026 年 12 月 25 日。",
+   "summary_en": "Three-day conference 12-14 Jan 2027 in Bangalore on evidence-based psychotherapy practices.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "會議官方頁。",
+   "evidence_quote": "12-14 January 2027",
+   "page_date": "",
+   "brief_zh": [
+    "實體三日，Bangalore"
+   ],
+   "caution": "費用表為圖片未能核實金額；RCI CRE 分數待批准。",
+   "supervision_questions": [
+    "實證與臨床判斷如何平衡？"
+   ],
+   "tags": [
+    "會議",
+    "心理治療",
+    "實證"
+   ],
+   "population": [
+    "臨床工作者"
+   ],
+   "verify_needed": true,
+   "verify_reason": "官方頁無發布日期；費用金額在圖片內未讀到，報名截止未標示。",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://icgp.christuniversity.in/",
+    "title": "ICGP.BYC'2027",
+    "author_name": "CHRIST (Deemed to be University) School of Psychological Sciences"
+   },
+   "training": {
+    "provider": "CHRIST (Deemed to be University) School of Psychological Sciences",
+    "format": "實體",
+    "price": "",
+    "price_tier": "其他",
+    "ce_credits": "RCI CRE points 待批准",
+    "language": "",
+    "event_date": "2027-01-12",
+    "deadline": "",
+    "audience_level": "專業人士／研究者／受訓者",
+    "topic": "證據為本心理治療",
+    "signup_url": "https://icgp.christuniversity.in/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "bacp-working-with-workplace-counselling-2027",
+   "title_zh": "BACP 職場輔導實務研討 2027",
+   "title_en": "BACP Working With Workplace Counselling in the Real World 2027",
+   "summary_zh": "2027 年 1 月 13 日上午 9 時半至下午 1 時半線上舉行，探討職場輔導個案複雜度與風險、EAP 與職業健康倫理、多元與工作福祉。約三小時 CPD，附證書與錄影回看至 2027 年 4 月 13 日。",
+   "summary_en": "BACP online event 13 Jan 2027 on workplace counselling complexity, boundaries and sustainable working lives; about three hours CPD.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "BACP 官方活動頁。",
+   "evidence_quote": "online on Wednesday 13 January 2027",
+   "page_date": "",
+   "brief_zh": [
+    "線上半日，約三小時 CPD"
+   ],
+   "caution": "票價未在頁面文字顯示。",
+   "supervision_questions": [
+    "職場輔導的保密界線如何與僱主期望平衡？"
+   ],
+   "tags": [
+    "會議",
+    "BACP",
+    "職場輔導",
+    "線上",
+    "CPD"
+   ],
+   "population": [
+    "臨床工作者"
+   ],
+   "verify_needed": true,
+   "verify_reason": "官方頁無發布日期；票價未顯示。",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://www.bacp.co.uk/events/www130127-working-with-working-with-workplace-counselling-in-the-real-world-navigating-complexity-boundaries-and-sustainable-working-lives/",
+    "title": "Working With Workplace Counselling in the Real World",
+    "author_name": "BACP"
+   },
+   "training": {
+    "provider": "BACP",
+    "format": "線上",
+    "price": "",
+    "price_tier": "其他",
+    "ce_credits": "approximately three hours of CPD",
+    "language": "English",
+    "event_date": "2027-01-13",
+    "deadline": "",
+    "audience_level": "輔導員／心理治療師",
+    "topic": "職場輔導",
+    "signup_url": "https://www.bacp.co.uk/events/www130127-working-with-working-with-workplace-counselling-in-the-real-world-navigating-complexity-boundaries-and-sustainable-working-lives/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "bacp-working-with-self-harm-2027",
+   "title_zh": "BACP 自傷輔導研討 2027",
+   "title_en": "BACP Working with Self-Harm From Understanding to Intervention 2027",
+   "summary_zh": "2027 年 1 月 26 日上午 9 時半至下午 1 時線上三場演講：自傷的理解與迷思、治療關係與披露回應、風險下倫理決策與安全計劃。約三小時 CPD，錄影回看至 2027 年 4 月 26 日。",
+   "summary_en": "BACP online event 26 Jan 2027 on working with self-harm, ethical decision-making and safety planning; about three hours CPD.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "BACP 官方活動頁。",
+   "evidence_quote": "online on Tuesday 26 January 2027",
+   "page_date": "",
+   "brief_zh": [
+    "線上半日，約三小時 CPD",
+    "自傷不必然代表自殺意圖"
+   ],
+   "caution": "票價未顯示；內容涉及自傷，參加者宜留意自身狀態。",
+   "supervision_questions": [
+    "披露自傷時如何回應而不驚慌或批判？"
+   ],
+   "tags": [
+    "會議",
+    "BACP",
+    "自傷",
+    "線上",
+    "CPD"
+   ],
+   "population": [
+    "臨床工作者"
+   ],
+   "verify_needed": true,
+   "verify_reason": "官方頁無發布日期；票價未顯示。",
+   "ethics_flags": [
+    "自傷"
+   ],
+   "model_names": [],
+   "source": {
+    "url": "https://www.bacp.co.uk/events/wwsh260127-working-with-self-harm-from-understanding-to-intervention/",
+    "title": "Working with Self-Harm: from understanding to intervention",
+    "author_name": "BACP"
+   },
+   "training": {
+    "provider": "BACP",
+    "format": "線上",
+    "price": "",
+    "price_tier": "其他",
+    "ce_credits": "approximately three hours of CPD",
+    "language": "English",
+    "event_date": "2027-01-26",
+    "deadline": "",
+    "audience_level": "輔導員／心理治療師",
+    "topic": "自傷／風險倫理",
+    "signup_url": "https://www.bacp.co.uk/events/wwsh260127-working-with-self-harm-from-understanding-to-intervention/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "ukcp-trainee-symposium-2027",
+   "title_zh": "UKCP 受訓者研討會 2027：由受訓到執業",
+   "title_en": "UKCP Trainee Symposium 2027 From Training to Practice",
+   "summary_zh": "UKCP 首屆受訓者研討會，2027 年 1 月 29 日上午 9 時半至下午 1 時 Zoom 線上，對象為受訓心理治療師與新近合資格者，議程包括私人執業、研究出版、督導保險合約等實務。票價 UKCP 學生／受訓會員 £30、非會員受訓者 £45。",
+   "summary_en": "UKCP first trainee symposium online 29 Jan 2027 on moving from training to practice; £30 members, £45 non-member trainees.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "UKCP 官方活動頁。",
+   "evidence_quote": "Date: FRIDAY, 29 JANUARY 2027",
+   "page_date": "",
+   "brief_zh": [
+    "Zoom 線上半日",
+    "票價 £30／£45"
+   ],
+   "caution": "非 UKCP 受訓者須交受訓證明。",
+   "supervision_questions": [
+    "由受訓到執業，專業身份如何建立？"
+   ],
+   "tags": [
+    "會議",
+    "UKCP",
+    "受訓者",
+    "線上"
+   ],
+   "population": [
+    "臨床工作者"
+   ],
+   "verify_needed": true,
+   "verify_reason": "官方頁無發布日期。",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://www.psychotherapy.org.uk/events/ukcp-trainee-symposium-2027-from-training-to-practice-developing-professional-growth-identity-and-sustainability/",
+    "title": "UKCP trainee symposium 2027: from training to practice",
+    "author_name": "UKCP"
+   },
+   "training": {
+    "provider": "UKCP",
+    "format": "線上",
+    "price": "£30（UKCP student/trainee member）／£45（Non-UKCP student/trainee）",
+    "price_tier": "其他",
+    "ce_credits": "",
+    "language": "English",
+    "event_date": "2027-01-29",
+    "deadline": "",
+    "audience_level": "受訓者／新近合資格者",
+    "topic": "專業身份／私人執業",
+    "signup_url": "https://www.psychotherapy.org.uk/events/ukcp-trainee-symposium-2027-from-training-to-practice-developing-professional-growth-identity-and-sustainability/"
+   }
+  }
+ ],
+ "skipped": [],
+ "unreachable_sources": [],
+ "notes": "F 區會議：窗內 2026-12-18 至 2027-01-29 新會議 4 則；佛法輔導博覽主辦不明不收。"
+}
