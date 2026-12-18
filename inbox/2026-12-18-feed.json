@@ -1,0 +1,167 @@
+{
+  "version": 2,
+  "run_at": "2026-12-18T13:21:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "ecare-when-therapy-isnt-working-jan-2027",
+      "title_zh": "免費線上工作坊：治療無進展時怎麼辦——投入、監測與臨床疑難排解（Diane Bigler）",
+      "title_en": "Free Online Workshop: When Therapy Isn't Working — Building Engagement, Monitoring Progress, and Troubleshooting Clinical Challenges (Diane Bigler)",
+      "summary_zh": "eCare Behavioral Institute 免費 3 小時線上直播工作坊，2027 年 1 月 6 日美東時間 10:00–13:00（港澳 23:00–翌日 02:00），由 Diane Bigler 主持。內容包括判斷個案停滯原因的 4 個步驟、運用個案回饋、不必推翻原有取向而調整治療計劃，並設現場個案諮詢。全程直播參加可獲 3 CE；無免費回放，錄影與點播 CE 只限付費 Premium Pass。",
+      "summary_en": "A free 3-hour live online workshop from eCare Behavioral Institute on 6 January 2027, 10:00 AM–1:00 PM ET (23:00–02:00 Macau time), led by Diane Bigler. It covers four steps for working out why a case has stalled, using client feedback, and adjusting the treatment plan without abandoning one's approach, plus live case consultation. Attending live earns 3 CEs; there is no free replay, and the recording and on-demand CEs require the paid Premium Pass.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方培訓頁，屬專業培訓資訊，非療效研究證據。",
+      "evidence_quote": "Free to attend LIVE on Zoom, 3 hours",
+      "page_date": "",
+      "brief_zh": [
+        "2027-01-06 美東 10:00–13:00 Zoom 直播，免費",
+        "中階工作坊：停滯個案的 4 步排解＋現場個案諮詢",
+        "全程直播 3 CE；無免費回放，錄影需付費 Premium Pass"
+      ],
+      "caution": "無免費回放；錄影與點播 CE 為付費加購。CE 認可須按執照類別與州份在原頁核對。",
+      "supervision_questions": [
+        "個案說治療有幫助但進展停滯時，你如何安全地邀請他表達不同意？",
+        "你用什麼指標區分「取向不合」與「計劃需調整」？"
+      ],
+      "tags": [
+        "治療停滯",
+        "個案回饋",
+        "進展監測",
+        "個案諮詢"
+      ],
+      "population": [
+        "心理治療師",
+        "輔導員",
+        "臨床心理學家"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無註明發佈日期",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://webinar.ecarebehavioralinstitute.com/january-6th-2027-webinar",
+        "title": "When Therapy Isn't Working: Building Engagement, Monitoring Progress, and Troubleshooting Clinical Challenges",
+        "author_name": "eCare Behavioral Institute",
+        "content": "免費 3 小時線上工作坊，講治療停滯的排解與個案回饋運用。"
+      },
+      "training": {
+        "provider": "eCare Behavioral Institute",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "3 CE（全程直播參加）",
+        "language": "英文",
+        "event_date": "2027-01-06",
+        "deadline": "",
+        "audience_level": "中階臨床人員",
+        "topic": "治療停滯、個案投入與進展監測",
+        "signup_url": "https://webinar.ecarebehavioralinstitute.com/january-6th-2027-webinar"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "pceft-working-with-exits-jan-2027",
+      "title_zh": "免費線上工作坊：處理「退出」——協助伴侶停留在內在經驗中（PCEFT）",
+      "title_en": "Free Online Workshop: Working With Exits — Helping Couples Stay With Their Internal Experience (PCEFT)",
+      "summary_zh": "Portland Community for Emotionally Focused Therapy（PCEFT）免費 1 小時 Zoom 工作坊，2027 年 1 月 11 日 9:00–10:00（原頁未註明時區），由 Laurel Marshall 與 Paige Thompson 主持。內容包括辨識常見「退出」方式（過度解釋、轉話題、停留在內容層、淡化、用幽默迴避），以及溫和打斷退出、協助個案重新連結情緒經驗的策略，並設小組練習。",
+      "summary_en": "A free 1-hour Zoom workshop from the Portland Community for Emotionally Focused Therapy (PCEFT) on 11 January 2027, 9:00–10:00 AM (time zone not stated on the page), led by Laurel Marshall and Paige Thompson. It covers recognizing common exits — overexplaining, changing the topic, staying in content, minimizing, using humor — and practical ways to gently interrupt exits and help clients reconnect with emotional experience, with group practice.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方培訓頁，屬 EFT 專業培訓資訊，非療效研究證據。",
+      "evidence_quote": "Join us for a free Zoom workshop",
+      "page_date": "",
+      "brief_zh": [
+        "2027-01-11 9:00–10:00 Zoom，免費，名額有限（原頁未註明時區）",
+        "辨識過度解釋、轉話題、淡化、幽默迴避等「退出」",
+        "練習溫和打斷退出、帶個案回到情緒經驗"
+      ],
+      "caution": "原頁未註明時區與發佈日期，報名前請在報名頁確認時間。無學分資訊。",
+      "supervision_questions": [
+        "你的個案最常用哪一種「退出」？你在會談中如何察覺？",
+        "打斷退出與尊重個案調節節奏之間，你如何拿捏？"
+      ],
+      "tags": [
+        "EFT",
+        "情緒聚焦治療",
+        "伴侶治療",
+        "退出"
+      ],
+      "population": [
+        "伴侶治療師",
+        "心理治療師",
+        "輔導員"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無註明發佈日期與時區",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://pceft.com/event/free-workshop-working-with-exits-helping-couples-stay-with-their-internal-experience/",
+        "title": "Free Workshop – Working With Exits: Helping Couples Stay With Their Internal Experience",
+        "author_name": "Portland Community for Emotionally Focused Therapy",
+        "content": "免費 1 小時 EFT 線上工作坊，講處理個案迴避情緒經驗的「退出」。"
+      },
+      "training": {
+        "provider": "Portland Community for Emotionally Focused Therapy",
+        "format": "線上直播（Zoom）",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2027-01-11",
+        "deadline": "",
+        "audience_level": "EFT／伴侶治療專業人員",
+        "topic": "EFT 中處理個案的情緒退出",
+        "signup_url": "https://pceft.com/event/free-workshop-working-with-exits-helping-couples-stay-with-their-internal-experience/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "genai-vs-group-intervention-young-adults-rct",
+      "title_zh": "研究：生成式 AI 與傳統團體介入緩解年輕成人情緒困擾——三臂隨機對照試驗（n=68）",
+      "title_en": "RCT: Generative AI vs Traditional Group Intervention for Emotional Distress in Young Adults (n=68)",
+      "summary_zh": "Psychiatry Research 2026 年 12 月 9 日刊出的三臂隨機對照試驗，68 名年輕成人比較生成式 AI 介入、傳統團體介入與等候名單。兩種主動介入直接比較下，團體介入在抑鬱、廣泛性焦慮與孤獨感的改善較大；生成式 AI 在社交焦慮與失眠的改善較大，並在部分時間點較能提升自我概念清晰度。孤獨感顯著中介團體介入對抑鬱與廣泛性焦慮的效果；自我概念清晰度對生成式 AI 抑鬱效果的中介不顯著。作者之一隸屬 Lingxin AI，須留意利益關係。",
+      "summary_en": "A three-arm randomized controlled trial published in Psychiatry Research on 9 December 2026 compared a generative AI intervention, a traditional group intervention, and a waitlist in 68 young adults. In direct comparison, group intervention produced greater reductions in depressive symptoms, generalized anxiety, and loneliness, whereas Gen-AI produced greater reductions in social anxiety and insomnia and greater improvements in self-concept clarity at selected time points. Loneliness significantly mediated group effects; self-concept clarity did not significantly mediate the Gen-AI effect on depression. One author is affiliated with Lingxin AI.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "三臂隨機對照試驗，n=68，樣本小；作者之一隸屬 AI 公司 Lingxin AI。",
+      "evidence_quote": "involving 68 young adults",
+      "page_date": "2026-12-09",
+      "brief_zh": [
+        "三臂 RCT：生成式 AI vs 團體介入 vs 等候名單，n=68 年輕成人",
+        "團體較勝：抑鬱、廣泛性焦慮、孤獨感；AI 較勝：社交焦慮、失眠",
+        "孤獨感中介團體效果；自我概念清晰度中介不顯著"
+      ],
+      "caution": "樣本僅 68 人，屬初步證據；作者之一（Xiyao Xiao）隸屬 Lingxin AI，存在潛在利益衝突。摘要未報告效應量與不良事件，不宜推論 AI 可取代團體或真人治療。",
+      "supervision_questions": [
+        "個案以 AI 工具處理社交焦慮時，你如何評估孤獨感有否被掩蓋？",
+        "引用此研究向個案說明 AI 工具時，你會如何交代利益衝突與樣本限制？"
+      ],
+      "tags": [
+        "生成式AI",
+        "團體介入",
+        "年輕成人",
+        "隨機對照試驗"
+      ],
+      "population": [
+        "年輕成人"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "利益衝突：作者隸屬AI公司"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43172011/",
+        "title": "Effectiveness comparison of generative AI and traditional group intervention in alleviating emotional distress among young adults: A randomized controlled trial",
+        "author_name": "Psychiatry Research",
+        "content": "三臂 RCT 比較生成式 AI 與團體介入對年輕成人情緒困擾的效果。"
+      }
+    }
+  ]
+}
