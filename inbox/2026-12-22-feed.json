@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "run_at": "2026-12-22T13:21:00+00:00",
+ "items": [
+  {
+   "type": "case",
+   "slug": "feeling-good-inner-critic-burns-jan-2027",
+   "title_zh": "免費線上研討會：安撫內在批判者——TEAM-CBT 自我批判工作（David Burns、Jill Levitt）",
+   "title_en": "Free Webinar: Silence Your Inner Critic and Discover a Hidden Source of Joy (David Burns & Jill Levitt)",
+   "summary_zh": "Feeling Good Institute 免費 2 小時互動線上研討會，2027 年 1 月 14 日美西時間 9:00–11:00（港澳 1 月 15 日 01:00–03:00），由 David Burns 與 Jill Levitt 主持。用 TEAM-CBT 技巧處理自我批判與完美主義，包括 Positive Reframing、辨識認知扭曲、Paradoxical Double Standard 與 Acceptance Paradox，附練習與現場示範。治療師可獲 2 CE（須全程直播參加並完成課後問卷）；報名者可獲錄影。",
+   "summary_en": "A free 2-hour interactive webinar from the Feeling Good Institute on 14 January 2027, 9:00–11:00 AM PT (15 January 01:00–03:00 Macau time), led by David Burns and Jill Levitt. It applies TEAM-CBT techniques to self-criticism and perfectionism, including Positive Reframing, identifying cognitive distortions, the Paradoxical Double Standard Technique and the Acceptance Paradox, with exercises and live demonstrations. Therapists can earn 2 CEs by attending live and completing the post-event survey; registrants receive the recording.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "主辦方培訓頁，屬專業培訓資訊，非療效研究證據。頁面對 Feeling Great app 的成效宣稱為主辦方宣稱，未在此核實。",
+   "evidence_quote": "2 Continuing Education Units (CEs)",
+   "page_date": "",
+   "brief_zh": [
+    "2027-01-14 美西 9:00–11:00 線上直播，免費；港澳 1 月 15 日 01:00–03:00",
+    "TEAM-CBT 處理自我批判：Positive Reframing、認知扭曲、Acceptance Paradox",
+    "2 CE 只限全程直播＋完成問卷；報名可獲錄影"
+   ],
+   "caution": "對象同時開放公眾，深度按入門至中階理解。CE 認可須按執照類別在原頁核對。頁面含主辦方產品成效宣稱，不宜當研究證據引用。",
+   "supervision_questions": [
+    "個案的自我批判背後常藏着甚麼正向價值？你如何用 Positive Reframing 揭示而不淡化痛苦？",
+    "當個案認為放下自我批判等於放棄卓越時，你如何處理這個兩難？"
+   ],
+   "tags": [
+    "自我批判",
+    "TEAM-CBT",
+    "完美主義",
+    "David Burns"
+   ],
+   "population": [
+    "心理治療師",
+    "輔導員",
+    "精神健康專業人員"
+   ],
+   "verify_needed": true,
+   "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式、CE 及錄影安排已核實",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://feelinggoodinstitute.com/for-cbt-therapists/live-webinar/silence-your-inner-critic-and-discover-a-hidden-source-of-joy--a-free-interactive-webinar-for-therapists-2-ces-and-the-general-public",
+    "title": "Silence Your Inner Critic and Discover a Hidden Source of Joy - A FREE Interactive Webinar for Therapists (2 CEs) and the General Public",
+    "author_name": "Feeling Good Institute",
+    "content": "主辦方官方培訓頁。"
+   },
+   "training": {
+    "provider": "Feeling Good Institute",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "2 CE（全程直播＋完成課後問卷）",
+    "language": "英文",
+    "event_date": "2027-01-14",
+    "deadline": "",
+    "audience_level": "治療師、精神健康專業人員（亦開放公眾）",
+    "topic": "TEAM-CBT 與自我批判",
+    "signup_url": "https://feelinggoodinstitute.com/for-cbt-therapists/live-webinar/silence-your-inner-critic-and-discover-a-hidden-source-of-joy--a-free-interactive-webinar-for-therapists-2-ces-and-the-general-public"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "icanotes-ai-therapy-room-jan-2027",
+   "title_zh": "免費線上研討會：治療室中的 AI——文件、同意與責任（October Boyles）",
+   "title_en": "Free Webinar: AI in the Therapy Room — Documentation, Consent, and Liability (October Boyles)",
+   "summary_zh": "ICANotes 免費 60 分鐘線上直播研討會，2027 年 1 月 6 日美東時間 13:00（港澳 1 月 7 日 02:00），由 October Boyles 主講。內容包括審閱與簽署 AI 輔助紀錄、AI 錄音與轉錄的知情同意（包括個案拒絕時如何處理）、查核 AI 供應商的資料保留與模型訓練政策，以及臨床責任歸屬。報名者可獲錄影。",
+   "summary_en": "A free 60-minute live webinar from ICANotes on 6 January 2027, 1:00 PM ET (7 January 02:00 Macau time), led by October Boyles. It covers reviewing and signing AI-assisted notes, informed consent for AI recording and transcription (including when clients decline), vetting AI vendors on data retention and model training, and where clinical liability sits. Registrants receive the recording.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "主辦方為電子病歷供應商，屬廠商主辦的專業培訓資訊；內容以美國 HIPAA 與州法為框架，非研究證據，利益關係須留意。",
+   "evidence_quote": "Free live webinar",
+   "page_date": "",
+   "brief_zh": [
+    "2027-01-06 美東 13:00 線上直播 60 分鐘，免費；港澳 1 月 7 日 02:00",
+    "AI 紀錄審閱簽署、知情同意、供應商查核、責任歸屬",
+    "報名可獲錄影；無標示 CE"
+   ],
+   "caution": "主辦方 ICANotes 為電子病歷供應商，內容可能帶產品推廣角度。法律框架為美國 HIPAA 與州法，港澳執業須另按本地私隱與專業守則判斷。",
+   "supervision_questions": [
+    "個案拒絕 AI 錄音時，你的同意流程如何保障其選擇不受影響？",
+    "你查核 AI 供應商時，資料保留與模型訓練兩項會問甚麼具體問題？"
+   ],
+   "tags": [
+    "AI 倫理",
+    "AI 紀錄",
+    "知情同意",
+    "臨床責任"
+   ],
+   "population": [
+    "心理治療師",
+    "輔導員",
+    "臨床督導",
+    "精神健康專業人員"
+   ],
+   "verify_needed": true,
+   "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及錄影安排已核實",
+   "ethics_flags": [
+    "廠商主辦"
+   ],
+   "model_names": [],
+   "source": {
+    "url": "https://www.icanotes.com/ai-in-the-therapy-room-webinar/",
+    "title": "AI in the Therapy Room: What Clinicians Need to Know About Documentation, Consent, and Liability",
+    "author_name": "ICANotes",
+    "content": "主辦方（電子病歷供應商）官方活動頁。"
+   },
+   "training": {
+    "provider": "ICANotes",
+    "format": "線上直播",
+    "price": "免費",
+    "price_tier": "免費",
+    "ce_credits": "無標示",
+    "language": "英文",
+    "event_date": "2027-01-06",
+    "deadline": "",
+    "audience_level": "治療師、輔導員、臨床督導及實務負責人",
+    "topic": "AI 文件、同意與臨床責任",
+    "signup_url": "https://www.icanotes.com/ai-in-the-therapy-room-webinar/"
+   }
+  },
+  {
+   "type": "case",
+   "slug": "sentio-eft-deliberate-practice-goldman-vaz",
+   "title_zh": "免費錄播培訓：情緒聚焦治療的刻意練習（Rhonda Goldman、Alexandre Vaz）",
+   "title_en": "Free On-Demand Training: Emotion-Focused Therapy Deliberate Practice (Rhonda N. Goldman & Alexandre Vaz)",
+   "summary_zh": "Sentio University 免費隨選錄播培訓，由資深 EFT 培訓師 Rhonda N. Goldman 與 Alexandre Vaz 主講，配合 APA 出版的《Deliberate Practice in Emotion-Focused Therapy》。示範把 EFT 核心技巧拆成可反覆練習的單位：即時分辨原發與繼發情緒、辨識椅子工作標記、空椅對話處理未了結感受、雙椅對話處理自我批判分裂，以及高情感時刻的同理肯定與同理推測。對象為持牌臨床人員、博士後、實習生與進階受訓者；全片免費觀看與分享，配套書籍另售。",
+   "summary_en": "A free on-demand training from Sentio University led by senior EFT trainer Rhonda N. Goldman with Alexandre Vaz, accompanying the APA book Deliberate Practice in Emotion-Focused Therapy. It demonstrates core EFT skills broken into rehearsable units: tracking primary versus secondary emotion in real time, identifying chair-work markers, empty-chair dialogue for unresolved feelings, two-chair dialogue for self-critical splits, and empathic affirmation and conjecture at high-affect moments. Designed for licensed clinicians, postdocs, interns and advanced trainees; the full webinar is free to watch and share, and the companion book is sold separately.",
+   "category": "進修培訓",
+   "kind": "training",
+   "evidence_hint": "個人經驗或評論",
+   "evidence_note": "培訓機構官方頁，屬專業培訓資訊；刻意練習為訓練方法宣稱，非療效研究證據。配套書籍與督導課程為付費產品。",
+   "evidence_quote": "The full webinar is free to watch",
+   "page_date": "",
+   "brief_zh": [
+    "隨選錄播，免費觀看與分享，可用於督導小組",
+    "EFT 技巧拆解練習：原發／繼發情緒、椅子工作標記、空椅與雙椅對話",
+    "對象：持牌臨床人員、實習生、進階受訓者與督導；配套書另售"
+   ],
+   "caution": "免費部分為示範錄播，完整練習在付費配套書內。刻意練習屬技巧訓練方法，不取代完整 EFT 培訓與督導。",
+   "supervision_questions": [
+    "你目前最不穩定的 EFT 技巧是哪一項？如何把它拆成可反覆練習的單位？",
+    "在督導小組用刻意練習時，如何給回饋而不變成表現評核？"
+   ],
+   "tags": [
+    "情緒聚焦治療",
+    "EFT",
+    "刻意練習",
+    "椅子工作",
+    "督導"
+   ],
+   "population": [
+    "心理治療師",
+    "輔導員",
+    "實習生",
+    "臨床督導"
+   ],
+   "verify_needed": true,
+   "verify_reason": "頁面無標示發佈日期；免費、隨選形式與對象已核實",
+   "ethics_flags": [],
+   "model_names": [],
+   "source": {
+    "url": "https://sentio.org/free-therapist-training/emotion-focused-therapy-deliberate-practice",
+    "title": "Emotion-Focused Therapy Deliberate Practice: Free Training",
+    "author_name": "Sentio University",
+    "content": "主辦方官方培訓頁。"
+   },
+   "training": {
+    "provider": "Sentio University",
+    "format": "線上錄播（隨選）",
+    "price": "免費（配套書另售）",
+    "price_tier": "免費",
+    "ce_credits": "無標示",
+    "language": "英文",
+    "event_date": "隨選",
+    "deadline": "",
+    "audience_level": "持牌臨床人員、博士後、實習生、進階受訓者與督導",
+    "topic": "EFT 刻意練習",
+    "signup_url": "https://sentio.org/free-therapist-training/emotion-focused-therapy-deliberate-practice"
+   }
+  }
+ ],
+ "run_note": "Feed 讀取工具在排程環境不可用（只有 feed.unit_create），按後備規則改用公開搜尋，逐頁核實原頁。Lemon Tree ACT 研討會因頁面無標價、無法核實費用而跳過；NOCD、CTTC NARM/SPACE 今日巡查已上架，去重跳過。 BMC DBT 青少年計劃今日巡查已上架（taiwan-transdiagnostic-dbt-adolescents-parents-protocol-2026），去重移除。"
+}
