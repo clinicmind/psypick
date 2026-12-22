@@ -1,0 +1,294 @@
+{
+  "version": 2,
+  "run_at": "2026-12-22T09:00:00+07:00",
+  "items": [
+    {
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "AI 規管不足",
+        "資料私隱"
+      ],
+      "model_names": [],
+      "slug": "apa-2026-practitioner-pulse-survey-ai-chatbots",
+      "title_zh": "APA 2026 執業調查：七成心理師推薦數碼工具，只有 4% 推薦 AI 聊天機械人",
+      "title_en": "APA 2026 Licensed Practitioner Pulse Survey: Psychologists Wary of AI Chatbots",
+      "summary_zh": "APA 2026 年執業心理師脈搏調查（2026 年 9 月，n=1,083）顯示，70% 受訪者過去 12 個月曾向個案推薦數碼心理健康工具，最常見是正念或冥想應用程式（57%），但只有 4% 推薦 AI 聊天機械人。最大憂慮是 AI 缺乏足夠規管（72%）與敏感資料外洩（71%）。同時 43% 心理師至少每月在工作中使用 AI，主要用於寫作協助與文章或數據摘要。",
+      "summary_en": "APA's 2026 Licensed Practitioner Pulse Survey (September 2026, n=1,083) found 70% of licensed psychologists had recommended digital mental health tools in the past 12 months, most commonly mindfulness or meditation apps (57%), but only 4% had recommended AI-powered chatbots. Leading concerns were lack of AI regulation (72%) and sensitive data breaches (71%), while 43% used AI at least monthly in their own work.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "APA 官方年度執業調查，機率抽樣但完成率 5.1%，屬描述性調查而非療效證據",
+      "evidence_quote": "only 4% chose AI-powered chatbots",
+      "page_date": "2026-12-16",
+      "brief_zh": [
+        "70% 推薦數碼工具，僅 4% 推薦 AI 聊天機械人",
+        "憂慮首位：缺乏規管 72%、資料外洩 71%",
+        "43% 至少每月在工作中使用 AI",
+        "完成率 5.1%，解讀須留意無回應偏差"
+      ],
+      "caution": "美國持牌心理師樣本，不能直接推論港澳台執業者態度；調查量度的是推薦行為與態度，不是聊天機械人的療效或安全性。",
+      "supervision_questions": [
+        "你向個案推薦數碼工具時，用甚麼準則區分有界工具與生成式聊天機械人？",
+        "個案已在使用 AI 聊天機械人時，你如何在治療中討論其用途與風險？"
+      ],
+      "tags": [
+        "AI 與倫理",
+        "APA",
+        "聊天機械人",
+        "數碼心理健康",
+        "執業調查"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "source": {
+        "url": "https://www.apa.org/news/press/releases/2026/12/psychologists-wary-chatbots",
+        "title": "Licensed psychologists embrace technology in mental health care, remain wary of AI chatbots",
+        "author_name": "American Psychological Association",
+        "content": "APA 官方新聞稿，附調查方法與完成率。"
+      }
+    },
+    {
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "slug": "eft-training-helping-professionals-self-care-2026",
+      "title_zh": "誰照顧照顧者？情緒聚焦培訓如何改變助人專業人員的界線",
+      "title_en": "Who Cares for the Carers: Emotion-Focused Training for Helping Professionals",
+      "summary_zh": "一項縱貫質性研究分析 917 名助人專業人員參加 14 日線上情緒聚焦培訓前、後及兩個月跟進的 3,170 則開放式回應。參加者由抽象地期望內心平靜與設立界線，逐步走向主動學習技能，跟進時界線設立（尤其專業範疇）進一步鞏固；培訓所教的具體練習在培訓後上升，之後大致維持在同一水平。",
+      "summary_en": "A longitudinal qualitative study analysed 3,170 open-ended responses from 917 helping professionals before, after and two months following a 14-day online emotion-focused training. Participants moved from abstract hopes for inner peace and boundaries toward active skill use, with boundary-setting consolidating further at follow-up, while use of taught practices plateaued after the programme.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "縱貫質性研究，嵌套於混合方法評估，無對照組，不能證明因果療效",
+      "evidence_quote": "3170 open-ended responses",
+      "page_date": "2026-12-17",
+      "brief_zh": [
+        "917 名助人專業人員，3,170 則開放式回應",
+        "14 日線上情緒聚焦培訓，三個時間點",
+        "界線設立在跟進期繼續鞏固",
+        "具體練習使用量培訓後趨平"
+      ],
+      "caution": "質性自我報告研究，沒有對照組；結果反映參加者經驗軌跡，不等於倦怠或同情疲勞的量化改善。屬 Greenberg 系情緒聚焦取向的培訓應用。",
+      "supervision_questions": [
+        "你的自我照顧計劃中，界線設立與具體練習哪一項較難維持？",
+        "督導如何把治療師福祉目標轉化為可觀察的行為改變？"
+      ],
+      "tags": [
+        "情緒取向治療",
+        "助人專業人員",
+        "倦怠",
+        "自我照顧",
+        "質性研究"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208732/",
+        "title": "Who Cares for the Carers? Why Helping Professionals Struggle to Care for Themselves",
+        "author_name": "Nursing Research and Practice",
+        "content": "PubMed 摘要頁，作者包括 EFT Institute Slovakia 成員。"
+      }
+    },
+    {
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "slug": "culturally-adapted-dbt-single-session-black-women-2026",
+      "title_zh": "文化調適 DBT 單次介入：為黑人女性發展情緒調節技能方案",
+      "title_en": "Culturally Adapted DBT-Informed Single-Session Intervention for Black Women",
+      "summary_zh": "研究團隊結合 DBT 情緒調節技能、單次介入形式與社區參與方法，發展首個為黑人女性而設的文化調適 DBT 情緒技能單次介入。方案經文獻回顧、專家諮詢及兩組焦點小組（n=9）迭代而成，最終為 60 分鐘、線上、由臨床人員帶領，涵蓋生物社會模式與身份相關種族壓力、情緒信念、身體與情緒脆弱性及行動計劃；參加者認為方案高度可接受且具文化相關性。",
+      "summary_en": "Researchers combined DBT emotion regulation skills, a single-session format and community-based participatory methods to develop the first culturally adapted DBT emotion skills single-session intervention for Black women. Built through literature review, expert consultation and two focus groups (n=9), the final 60-minute virtual clinician-led session was rated highly acceptable and culturally relevant.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "介入發展與可接受性研究，焦點小組 n=9，未有療效試驗結果",
+      "evidence_quote": "First published: 19 December 2026",
+      "page_date": "2026-12-19",
+      "brief_zh": [
+        "60 分鐘線上單次介入，臨床人員帶領",
+        "兩組焦點小組 n=9 參與迭代發展",
+        "四個模組加技能練習行動計劃",
+        "參加者評為高度可接受、具文化相關性"
+      ],
+      "caution": "這是方案發展研究，不是療效證據；文化調適內容針對美國黑人女性的種族壓力經驗，移植到其他族群須重新調適與驗證。",
+      "supervision_questions": [
+        "你使用的 DBT 技能教材，有否檢視其文化假設與個案的生活處境？",
+        "單次介入的行動計劃如何與後續治療銜接？"
+      ],
+      "tags": [
+        "DBT",
+        "單次介入",
+        "文化調適",
+        "情緒調節"
+      ],
+      "population": [
+        "成人",
+        "臨床工作者"
+      ],
+      "source": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jclp.70256",
+        "title": "The Development of a Culturally-Adapted Dialectical Behavioral Therapy-Informed Single-Session Intervention: Encouraging Flexible Control",
+        "author_name": "Journal of Clinical Psychology",
+        "content": "Wiley 期刊原文頁，附治療師材料補充檔說明。"
+      }
+    },
+    {
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "slug": "taiwan-transdiagnostic-dbt-adolescents-parents-protocol-2026",
+      "title_zh": "台灣跨診斷 DBT 技能訓練試驗方案：青少年與家長，15 週對照薩提爾團體",
+      "title_en": "Transdiagnostic DBT Skills Training for Adolescents and Parents: Taiwan Trial Protocol",
+      "summary_zh": "馬偕紀念醫院團隊發表試驗方案：12–18 歲有抑鬱、焦慮或 ADHD 相關情緒障礙的青少年，將分配到文化調適的 DBT 技能訓練團體或薩提爾取向團體，兩組均為 15 次每週 120 分鐘封閉團體，並有照顧者參與。研究為三年、單中心、評估者盲法、部分隨機病人偏好試驗，計劃招募 160 人，主要結果為盲法評估的抑鬱與焦慮嚴重程度。作者指這將是首個評估華語青少年文化調適跨診斷 DBT 技能團體的對照試驗。",
+      "summary_en": "A Mackay Memorial Hospital team published a protocol allocating adolescents aged 12-18 with depressive, anxiety or ADHD-related emotional disorders to culturally adapted DBT skills training or a Satir-based group, each 15 weekly 120-minute closed sessions with caregiver participation. The three-year, single-centre, assessor-blinded, partially randomized patient preference trial plans to enrol 160 participants.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "試驗方案論文，尚無結果；部分隨機偏好設計有其方法學取捨",
+      "evidence_quote": "Published: 15 December 2026",
+      "page_date": "2026-12-15",
+      "brief_zh": [
+        "12–18 歲青少年，計劃招募 160 人",
+        "DBT 技能團體對照薩提爾團體，各 15 週",
+        "照顧者參與，評估者盲法",
+        "試驗註冊 NCT06566235"
+      ],
+      "caution": "這是研究方案而非結果報告，療效未明；部分隨機、部分按偏好分配的設計有助招募，但解讀結果時須留意選擇偏差。",
+      "supervision_questions": [
+        "青少年 DBT 團體加入照顧者參與，對團體動力與保密有何影響？",
+        "偏好分配設計在你的服務場景是否可行，代價是甚麼？"
+      ],
+      "tags": [
+        "DBT",
+        "兒童心理",
+        "青少年",
+        "台灣",
+        "試驗方案"
+      ],
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "source": {
+        "url": "https://link.springer.com/article/10.1186/s40359-026-06122-9",
+        "title": "Transdiagnostic dialectical behavior therapy skills training for adolescents and parents: protocol for a partially randomized patient preference trial comparing with an active control",
+        "author_name": "BMC Psychology",
+        "content": "開放取用方案論文，團隊來自台北馬偕紀念醫院。"
+      }
+    },
+    {
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "利益衝突已披露"
+      ],
+      "model_names": [],
+      "slug": "group-ipt-depression-uganda-pilot-cluster-rct-2026",
+      "title_zh": "烏干達六週團體人際心理治療先導試驗：抑鬱分數大降，評估條件亦影響結果",
+      "title_en": "Group Interpersonal Psychotherapy for Depression in Uganda: Pilot Cluster Randomized Trial",
+      "summary_zh": "烏干達 Mayuge 的先導群組隨機試驗將村莊分配至六週團體人際心理治療（IPT-G）或加強常規治療，共 292 名 PHQ-9 分數達 10 或以上的女性參加者隨機分配。三個月時 IPT-G 組平均 PHQ-9 為 3.19，常規治療組為 10.97，調整後差異 −7.78 分。研究同時測試評估條件：強調保密與如實作答的隨機提示令差異收窄但未消除，作者建議日後以標準化、獨立的結果評估作進一步驗證。",
+      "summary_en": "A pilot cluster randomized trial in Mayuge, Uganda randomized villages to six-week group interpersonal psychotherapy or enhanced treatment as usual, enrolling 292 female participants with PHQ-9 scores of 10 or above. At three months mean PHQ-9 was 3.19 versus 10.97 (adjusted difference -7.78); a randomized confidentiality prompt attenuated but did not eliminate the difference.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "先導群組隨機試驗，追溯註冊，自我報告結果受評估條件影響，效應量異常大須謹慎",
+      "evidence_quote": "Published: December 10, 2026",
+      "page_date": "2026-12-10",
+      "brief_zh": [
+        "292 人隨機分配，263 人有三個月數據",
+        "三個月 PHQ-9：3.19 對 10.97",
+        "保密提示令組間差異收窄",
+        "追溯註冊 PACTR202606549854263"
+      ],
+      "caution": "先導試驗且追溯註冊，效應量異常大；多名作者受僱於推行該模式的機構 StrongMinds（已披露）。結果不宜直接推論其他文化與服務系統。",
+      "supervision_questions": [
+        "你的服務如何確保結果評估獨立於治療提供者？",
+        "自我報告量表在團體治療中受社會期許影響時，你如何解讀分數變化？"
+      ],
+      "tags": [
+        "心理治療",
+        "人際心理治療",
+        "抑鬱",
+        "隨機試驗",
+        "任務分擔"
+      ],
+      "population": [
+        "成人",
+        "臨床工作者"
+      ],
+      "source": {
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0353831",
+        "title": "Group interpersonal psychotherapy for depression in Mayuge, Uganda: Treatment effects and outcome assessment conditions in a pilot cluster randomized trial",
+        "author_name": "PLOS ONE",
+        "content": "開放取用原文，附利益衝突與資助披露。"
+      }
+    },
+    {
+      "type": "case",
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "slug": "deep-brain-reorienting-ptsd-rct-nature-mental-health-2026",
+      "title_zh": "Deep Brain Reorienting 治療 PTSD 隨機試驗：八節後症狀降 42%，對照為等候名單",
+      "title_en": "Deep Brain Reorienting for PTSD: Randomized Controlled Trial in Nature Mental Health",
+      "summary_zh": "Nature Mental Health 發表 Deep Brain Reorienting（DBR）治療 PTSD 的隨機對照試驗：124 名成人隨機分配至八節每週視像 DBR 或等候名單。DBR 組 CAPS-5 總分治療後下降 42%、三個月跟進下降 49%，等候組分別下降 12% 與 16%，組間效應量 d=1.10 與 1.26。74 名 PTSD 參加者的 7-T fMRI 顯示，治療後小腦與腦幹等低層腦區與高層腦區的連接有所逆轉。",
+      "summary_en": "Nature Mental Health published a randomized trial of Deep Brain Reorienting for PTSD: 124 adults were randomized to eight weekly videoconference DBR sessions or waitlist. CAPS-5 scores fell 42% post-treatment and 49% at three months in the DBR group versus 12% and 16% on waitlist (d=1.10 and 1.26), with 7-T fMRI in 74 participants showing reversed cerebrocerebellar connectivity.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "隨機對照試驗但對照為等候名單而非既有療法，單一試驗須複製",
+      "evidence_quote": "Published: 11 December 2026",
+      "page_date": "2026-12-11",
+      "brief_zh": [
+        "124 人隨機分配，113 人完成前後評估",
+        "CAPS-5 降幅 42% 對等候組 12%",
+        "三個月跟進效應量 d=1.26",
+        "對照是等候名單，不是既有 PTSD 療法"
+      ],
+      "caution": "等候名單對照不能證明 DBR 優於 CBT、EMDR 等既有療法；樣本多為女性且不少有複雜解離共病，屬身體取向新療法，臨床採用前應等候複製與直接比較試驗。",
+      "supervision_questions": [
+        "新療法只有等候名單對照證據時，你如何向個案交代證據強度？",
+        "身體取向介入處理早期威脅反應時，督導應監察哪些風險？"
+      ],
+      "tags": [
+        "心理治療",
+        "PTSD",
+        "身體取向治療",
+        "隨機試驗"
+      ],
+      "population": [
+        "成人",
+        "臨床工作者"
+      ],
+      "source": {
+        "url": "https://www.nature.com/articles/s44220-026-00756-9",
+        "title": "Reversal of cerebrocerebellar and brainstem network alterations following Deep Brain Reorienting therapy in PTSD: a randomized controlled trial using 7-T fMRI",
+        "author_name": "Nature Mental Health",
+        "content": "期刊原文，Kearney 等，Western University 團隊。"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.pesi.com/sales/bh_s_001917_youthmentalhealth_organic-787235/",
+      "reason": "活動頁日期為 2 月 27 日至 3 月 1 日但無年份，2 月 29 日顯示非 2027 年，年份未能核實，不收"
+    },
+    {
+      "reason": "ENHANCE、PESI CBT 焦慮、NOCD 暴露治療、NARM、SPACE、PESI DBT 等培訓與研究已收錄，去重略過"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "週二組 A-E 區、新聞、電子報、美國心理師、K 區培訓；近 15 日窗口 2026-12-07 至 12-22。AIHOT 預篩無心理健康命中。新培訓候選多已收錄或年份未能核實，本次無新培訓、無報名。"
+}
