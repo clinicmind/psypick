@@ -1,0 +1,157 @@
+{
+  "version": 2,
+  "run_at": "2026-12-25T13:30:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "icanotes-differential-diagnosis-jan-2027",
+      "title_zh": "免費線上研討會：鑑別診斷的藝術——重疊症狀與診斷遮蔽（Diane Bigler）",
+      "title_en": "Free Webinar: The Art of Differential Diagnosis (Diane Bigler)",
+      "summary_zh": "ICANotes 免費 1 小時線上研討會，2027 年 1 月 28 日美東時間 12:00（港澳 1 月 29 日 01:00），由 Diane Bigler 主講：以個案為本，用 DSM-5-TR 準則、針對性訪談與評估結果分辨常見混淆的臨床表現，及早識別診斷遮蔽（diagnostic overshadowing），並把評估結果轉化為可辯護的治療計劃。未能直播參加者登記後會收到完整錄影。",
+      "summary_en": "A free 1-hour ICANotes live webinar on 28 January 2027, 12:00 PM ET (29 January 01:00 Macau time), led by Diane Bigler: a case-based framework using DSM-5-TR criteria, targeted interviewing and assessment findings to separate commonly confused presentations, spot diagnostic overshadowing, and turn assessment findings into defensible treatment plans. Registrants who cannot attend live receive the full recording.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方活動頁；講者臨床經驗宣稱，未經獨立核實。",
+      "evidence_quote": "Free live webinar",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 1 月 28 日美東 12:00–13:00 線上直播（港澳 1 月 29 日 01:00–02:00），免費，登記後有錄影",
+        "內容：DSM-5-TR 鑑別常見混淆表現、診斷遮蔽、評估轉治療計劃",
+        "對象：治療師、輔導員、臨床社工、心理學家、督導及受訓臨床人員"
+      ],
+      "caution": "ICANotes 為電子病歷軟件公司，活動帶產品推廣性質；頁面無標示 CE 學分，亦無發佈日期。",
+      "supervision_questions": [
+        "診斷遮蔽在你手上個案中如何出現？你用甚麼程序定期覆核既有診斷？"
+      ],
+      "tags": [
+        "鑑別診斷",
+        "DSM-5-TR",
+        "評估",
+        "診斷遮蔽"
+      ],
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "治療師",
+        "督導",
+        "實習生"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無標示發佈日期；活動日期、免費、線上形式及錄影安排已核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.icanotes.com/the-art-of-differential-diagnosis-webinar/",
+        "title": "The Art of Differential Diagnosis Webinar",
+        "author_name": "ICANotes",
+        "content": "免費線上研討會，鑑別診斷與診斷遮蔽。"
+      },
+      "training": {
+        "provider": "ICANotes",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "",
+        "language": "英文",
+        "event_date": "2027-01-28",
+        "deadline": "",
+        "audience_level": "治療師、輔導員、臨床社工、心理學家、督導及受訓臨床人員",
+        "topic": "鑑別診斷、DSM-5-TR、診斷遮蔽",
+        "signup_url": "https://www.icanotes.com/the-art-of-differential-diagnosis-webinar/"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "dbt-a-egyptian-adolescent-mother-dyads-2026",
+      "title_zh": "研究：埃及少女與母親配對的 DBT-A 六個月介入——情緒調節與母親育兒壓力（2026）",
+      "title_en": "DBT for Adolescents in Egyptian Female Adolescent-Mother Dyads: Emotion Dysregulation Outcomes (2026)",
+      "summary_zh": "Middle East Current Psychiatry 2026 年 12 月 21 日發表：單臂前瞻介入研究（無對照），埃及開羅 Ain Shams 大學青少年門診招募 22 對少女—母親配對，21 對完成六個月 DBT-A 課程（每週個人治療約 50–60 分鐘＋每週兩小時多家庭技巧訓練）。完成後少女與母親的情緒調節、人際功能與正念均有顯著改善，母親育兒壓力顯著下降；治療前母親情緒失調與育兒壓力正相關，少女與母親情緒失調之間則無顯著關聯。無對照組，改善不能歸因於介入本身。",
+      "summary_en": "Published in Middle East Current Psychiatry on 21 December 2026: a single-arm prospective uncontrolled study at Ain Shams University adolescent outpatient clinics in Cairo enrolled 22 adolescent-mother dyads, of whom 21 completed the six-month DBT-A program (weekly 50-60 minute individual therapy plus weekly two-hour multifamily skills training). Emotion regulation, interpersonal functioning and mindfulness improved significantly in both adolescents and mothers, and maternal parenting stress fell significantly; before treatment maternal emotion dysregulation correlated positively with parenting stress, while adolescent and maternal dysregulation were not significantly associated. Without a control group, improvement cannot be attributed to the intervention itself.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "單臂無對照研究，21 對完成；前後比較，屬初步證據。",
+      "evidence_quote": "21 completed the six-month",
+      "page_date": "2026-12-21",
+      "brief_zh": [
+        "22 對少女—母親配對入組，21 對完成六個月 DBT-A（個人治療＋多家庭技巧訓練）",
+        "少女與母親情緒調節、人際功能、正念均顯著改善；母親育兒壓力顯著下降",
+        "治療前母親情緒失調與育兒壓力相關；母女情緒失調彼此無顯著關聯"
+      ],
+      "caution": "單臂無對照設計、樣本小（21 對）、單一中心、無長期跟進；時間效應與同期藥物（61.9% 少女有服精神科藥物）均可解釋部分改善，不可作療效結論。",
+      "supervision_questions": [
+        "在青少年 DBT 中同時量度母親結果，會如何改變你對家庭參與的安排？"
+      ],
+      "tags": [
+        "DBT-A",
+        "青少年",
+        "多家庭技巧訓練",
+        "育兒壓力"
+      ],
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "治療師",
+        "青少年工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://link.springer.com/article/10.1186/s43045-026-00709-z",
+        "title": "Dialectical Behavior Therapy in the management of emotion dysregulation in a sample of Egyptian female adolescents/mothers dyad: an interventional study",
+        "author_name": "Middle East Current Psychiatry",
+        "content": "DBT-A 單臂研究，21 對少女—母親完成六個月課程。"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "sbu-dbt-autism-emotion-regulation-2026",
+      "title_zh": "官方證據簡報：DBT 與自閉症兒童青少年情緒調節——瑞典 SBU 系統檢索（2026）",
+      "title_en": "SBU Evidence Brief: DBT-Based Interventions and Emotion Regulation in Autistic Youth (2026)",
+      "summary_zh": "瑞典醫療科技評估機構 SBU 2026 年 12 月 16 日發表證據簡報：系統檢索 Medline、Scopus 與 PsycInfo，問心理治療對 ADHD、自閉症或臨界智力功能兒童、青少年及年輕成人（0–25 歲）情緒不穩定症狀的效果。只找到一項中等偏倚風險的系統性回顧可報告（Fan 等 2026，DBT 類介入與自閉症）：相關 3 項 RCT、n = 127，DBT 組情緒調節能力改善顯著優於常規治療或心理教育支持（SMD = -0.89，95% CI -1.67 至 -0.10）；另一項高偏倚風險回顧不予報告。原回顧作者提醒異質性高，須更嚴謹方法學審視。",
+      "summary_en": "Sweden's SBU published this evidence brief on 16 December 2026: a systematic search of Medline, Scopus and PsycInfo on psychological treatment for emotional instability in children, adolescents and young adults (aged 0-25) with ADHD, autism or borderline intellectual functioning. Only one systematic review at moderate risk of bias was reportable (Fan et al. 2026, DBT-based interventions in autism): 3 relevant RCTs, n = 127, with DBT associated with significantly greater improvement in emotion regulation capacity than treatment as usual or psychoeducation support (SMD = -0.89, 95% CI -1.67 to -0.10); a second review at high risk of bias was not reported. The review authors caution that heterogeneity requires further methodological scrutiny.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "系統性回顧或統合分析",
+      "evidence_note": "官方機構系統檢索簡報，轉述一項中等偏倚風險系統性回顧（3 RCT，n = 127）；證據基礎薄弱。",
+      "evidence_quote": "One relevant systematic review",
+      "page_date": "2026-12-16",
+      "brief_zh": [
+        "SBU 系統檢索三個資料庫，只有一項中等偏倚風險回顧可報告，另一項高偏倚不報告",
+        "DBT 類介入（3 RCT，n = 127）情緒調節改善 SMD = -0.89（95% CI -1.67 至 -0.10）",
+        "原作者提醒異質性高，結論須謹慎"
+      ],
+      "caution": "簡報為二手轉述而非原始統合分析；相關 RCT 只有 3 項、總樣本 127 人，信賴區間寬，異質性高；問題涵蓋 ADHD 與臨界智力功能，但可報告證據只涉自閉症群體。",
+      "supervision_questions": [
+        "面對 n = 127 的證據基礎，你會如何向家長說明 DBT 對自閉症青少年情緒調節的確定程度？"
+      ],
+      "tags": [
+        "DBT",
+        "自閉症",
+        "情緒調節",
+        "系統性回顧",
+        "SBU"
+      ],
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "SEN 專業人員",
+        "青少年工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.sbu.se/en/publications/responses-from-the-sbu-enquiry-service/treatment-of-emotional-instability-in-children-adolescents-and-young-adults-with-adhd-autism-and-borderline-intellectual-functioning/",
+        "title": "Treatment of emotional instability in children, adolescents, and young adults with ADHD, autism, and borderline intellectual functioning",
+        "author_name": "SBU (Swedish Agency for Health Technology Assessment and Assessment of Social Services)",
+        "content": "官方證據簡報：DBT 與自閉症青少年情緒調節，3 RCT n = 127。"
+      }
+    }
+  ],
+  "run_note": "Feed 讀取工具在排程環境不可用（只有 unit_create），按既定後備以公開搜尋篩選；今日較早已上架 Terry Real 與 UNL 兩則培訓，本輪不重複。 Ramadurai DBT 單次介入一則已上架（culturally-adapted-dbt-single-session-black-women-2026），本輪略過。"
+}
