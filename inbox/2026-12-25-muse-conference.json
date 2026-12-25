@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "run_at": "2026-12-25T02:00:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "title_zh": "英國心理創傷學會 2027 年會：打破循環——憤怒、暴力與創傷",
+      "title_en": "UKPTS Annual Conference 2027: Breaking the Cycle: Anger, Violence and Trauma",
+      "summary_zh": "英國心理創傷學會 2027 年會，2027 年 1 月 25 日於倫敦 King's College London Strand Campus 實體舉行。主題探討憤怒、暴力與創傷在不同人群中的呈現、研究理解及介入治療，設專家演講、分組環節與學術海報，並有驗屍官法庭專題工作坊。對象包括健康、心理健康、社會工作、刑事司法、心理學等研究與實務人員。",
+      "summary_en": "UKPTS Annual Conference 2027, 25 Jan 2027, London, on anger, violence and trauma.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "會議公告，官方頁只有講者簡介，日期地點經第三方簡報 corroborate。",
+      "evidence_quote": "Dr Rachel Paskell (Conference Chair)",
+      "page_date": "",
+      "brief_zh": [
+        "2027-01-25 倫敦實體",
+        "主題：憤怒、暴力與創傷"
+      ],
+      "caution": "費用與報名連結官方頁未列，報名前核實。",
+      "supervision_questions": [
+        "憤怒與暴力在創傷個案中如何評估與介入？"
+      ],
+      "tags": [
+        "會議",
+        "心理創傷"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "官方頁擷取文字只有講者簡介，未顯示日期、地點、主題、費用及報名連結；日期、地點及主題由 VAMHN 2026 年 11 月簡報與會議主席 LinkedIn 帖互相 corroborate，報名前請回官方頁核實費用與報名連結。",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://ukpts.org/conference2027/",
+        "title": "UKPTS 2027",
+        "author_name": "UK Psychological Trauma Society (UKPTS)"
+      },
+      "training": {
+        "provider": "UK Psychological Trauma Society (UKPTS)",
+        "format": "實體",
+        "price": "",
+        "price_tier": "其他",
+        "ce_credits": "",
+        "language": "英語",
+        "event_date": "2027-01-25",
+        "deadline": "",
+        "audience_level": "專業人員",
+        "topic": "心理創傷",
+        "signup_url": "https://ukpts.org/conference2027/"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.bps.org.uk/event/division-educational-and-child-psychology-annual-conference-2027",
+      "reason": "BPS DECP 2027 報名截止 2026-12-14 已過"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "F區會議新收1項，入 conferences.json 整檔維護，不經轉換器上架（實體培訓 validate 閘會擋 case）。"
+}
