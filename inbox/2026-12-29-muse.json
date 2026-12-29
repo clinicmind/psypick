@@ -1,0 +1,278 @@
+{
+  "version": 2,
+  "run_at": "2026-12-29T09:00:00+08:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "dbt-culturally-adapted-single-session-black-women-2026",
+      "title_zh": "研究：為黑人女性文化調適的 DBT 單次介入——鼓勵彈性控制（焦點小組 n=9）",
+      "title_en": "Culturally adapted DBT-informed single-session intervention for Black women: encouraging flexible control",
+      "summary_zh": "《Journal of Clinical Psychology》2026 年 12 月 19 日刊出發展研究：團隊結合 DBT 情緒調節技巧、單次介入形式與社區參與方法，透過兩次焦點小組（n=9，18–65 歲）發展首個為黑人女性文化調適的 DBT 情緒技巧單次介入。最終版為 60 分鐘線上、治療師帶領，涵蓋生物社會模式與身份型種族壓力、強者信念與辯證思考、身體與情緒脆弱性、改變情緒經驗的行動計劃。參加者認為介入高度可接受且具文化相關性；這是發展與可接受性研究，未證明療效。",
+      "summary_en": "Published 19 December 2026 in the Journal of Clinical Psychology, this development study combined DBT emotion-regulation skills, a single-session format and community-based participatory methods, using two focus groups (n=9, ages 18-65) to build the first culturally adapted DBT emotion-skills single-session intervention for Black women. The final 60-minute virtual clinician-led session covers the biosocial model and identity-based racial stress, emotion beliefs about strength and dialectical thinking, the body and emotional vulnerability, and an action plan. Participants found it highly acceptable and culturally relevant; efficacy was not tested.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "介入發展研究：文獻回顧、專家諮詢與兩次焦點小組（n=9），報告可接受性，未做療效試驗。",
+      "evidence_quote": "First published: 19 December 2026",
+      "page_date": "2026-12-19",
+      "brief_zh": [
+        "60 分鐘線上、治療師帶領的單次介入，附治療師材料補充檔",
+        "文化調適重點：肯定環境壓力，同時鼓勵因應方式的彈性",
+        "參加者認為高度可接受、具文化相關性；療效未驗證"
+      ],
+      "caution": "樣本小（n=9）且只做發展與可接受性；不可推論為有效治療，文化調適內容亦不可直接套用到其他族群。",
+      "supervision_questions": [
+        "個案的情緒調節方式，有多少是對真實環境壓力的適應，而非個人缺陷？",
+        "單次介入中，怎樣同時肯定壓力來源又邀請彈性，而不令個案覺得被否定？"
+      ],
+      "tags": [
+        "DBT",
+        "單次介入",
+        "文化調適",
+        "情緒調節"
+      ],
+      "population": [
+        "成人",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "文化敏感"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jclp.70256",
+        "title": "The Development of a Culturally-Adapted Dialectical Behavioral Therapy-Informed Single-Session Intervention: Encouraging Flexible Control",
+        "author_name": "Journal of Clinical Psychology (Ramadurai & Nelson)"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "dbt-skills-adolescents-parents-taiwan-trial-protocol-2026",
+      "title_zh": "研究計劃：台灣青少年與家長跨診斷 DBT 技巧訓練——部分隨機偏好試驗（預計 160 人）",
+      "title_en": "Transdiagnostic DBT skills training for adolescents and parents in Taiwan: partially randomized preference trial protocol",
+      "summary_zh": "《BMC Psychology》2026 年 12 月 15 日刊出台灣馬偕紀念醫院團隊的試驗計劃：12–18 歲有抑鬱、焦慮或 ADHD 相關情緒障礙的青少年，分配至文化調適 DBT 技巧訓練組或薩提爾取向小組，兩組均為 15 次每週 120 分鐘封閉小組並有照顧者參與。能配合兩個時段者隨機分配（1:1），不能者按偏好分配；預計招募 160 人，主要結果為盲評的抑鬱與焦慮嚴重程度。作者稱這將是首個評估華語青少年文化調適跨診斷 DBT 技巧小組的對照試驗；目前只有計劃，尚無結果。",
+      "summary_en": "Published 15 December 2026 in BMC Psychology, this protocol from Mackay Memorial Hospital in Taiwan will allocate adolescents aged 12-18 with depressive, anxiety or ADHD-related emotional disorders to culturally adapted DBT skills training or a Satir-based group, both 15 weekly 120-minute closed groups with caregiver participation. Those able to attend either schedule are randomized 1:1; others join by preference. Planned enrolment is 160, with blinded depression and anxiety severity as primary outcomes. No results yet.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "試驗計劃（protocol），已註冊 NCT06566235；尚無療效結果。",
+      "evidence_quote": "Published: 15 December 2026",
+      "page_date": "2026-12-15",
+      "brief_zh": [
+        "15 次每週 120 分鐘封閉小組，照顧者一同參與",
+        "部分隨機偏好設計：配合到兩個時段才隨機，其餘按偏好",
+        "對照組為薩提爾取向小組，非等候名單；預計 160 人"
+      ],
+      "caution": "只有研究計劃、未有結果；偏好分配部分可能引入選擇偏差，解讀日後結果時要留意。",
+      "supervision_questions": [
+        "青少年 DBT 小組加入照顧者參與，怎樣平衡青少年自主與家長投入？",
+        "用偏好分配換取招募可行性，對證據強度有何代價？"
+      ],
+      "tags": [
+        "DBT",
+        "青少年",
+        "跨診斷",
+        "台灣",
+        "試驗計劃"
+      ],
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "http://link.springer.com/article/10.1186/s40359-026-06122-9",
+        "title": "Transdiagnostic dialectical behavior therapy skills training for adolescents and parents: protocol for a partially randomized patient preference trial comparing with an active control",
+        "author_name": "BMC Psychology (Shen et al., Mackay Memorial Hospital)"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "apa-div29-ai-psychotherapy-recommendations-2026",
+      "title_zh": "指引：APA 第 29 分會 AI 與心理治療工作組建議——先推理、後問模型",
+      "title_en": "APA Division 29 work group recommendations on AI and psychotherapy: reason first, then consult the model",
+      "summary_zh": "ABPP 2026 年 12 月 16 日轉載 APA 第 29 分會（心理治療促進學會）2026 年 AI 與心理治療工作組報告的反思與建議濃縮版。報告橫跨實務、督導、教育培訓與研究四個範疇，提出三個評估準則：對治療聯盟的影響、是否保留臨床人員問責、是否尊重個案敘事完整性。實務建議包括先獨立推理再諮詢模型、把 AI 產出當批判對象而非草稿、嚴格去識別化、直接詢問個案使用通用 AI 的情況；主要風險為自動化偏差、技能退化、文化偏差與私隱威脅。",
+      "summary_en": "On 16 December 2026 ABPP reprinted a condensed adaptation of the APA Division 29 (Society for the Advancement of Psychotherapy) 2026 work group report on AI and psychotherapy, spanning practice, supervision, education and research. It proposes three evaluation criteria: effect on the therapeutic alliance, preservation of clinician accountability, and respect for the patient's narrative integrity. Practice guidance includes reasoning independently before consulting a model, treating AI output as an object of critique, rigorous de-identification, and asking patients directly about their own AI use.",
+      "category": "AI 與倫理",
+      "kind": "practice",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "專業學會工作組報告的濃縮轉載，屬專家共識與指引，非實證研究。",
+      "evidence_quote": "Date created: December 16, 2026",
+      "page_date": "2026-12-16",
+      "brief_zh": [
+        "三準則：治療聯盟、臨床問責、個案敘事完整性",
+        "先推理後問模型，避免 AI 產出成為錨點",
+        "直接問個案有否用通用 AI 處理心理健康問題"
+      ],
+      "caution": "屬美國專業組織指引，港澳法規與機構政策可能不同；完整報告 2026 年 9 月 7 日已發布，今次是濃縮轉載。",
+      "supervision_questions": [
+        "督導中怎樣示範對 AI 產出的批判修訂，而非只展示成品？",
+        "哪些個案資料即使去識別化，仍豐富到有再識別風險？"
+      ],
+      "tags": [
+        "AI 倫理",
+        "心理治療",
+        "督導",
+        "APA"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "私隱",
+        "問責",
+        "自動化偏差"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://abpp.org/newsletter-post/reflections-and-recommendations-on-the-2026-report-of-the-society-for-the-advancement-of-psychotherapy-work-group-on-ai-and-psychotherapy/",
+        "title": "Reflections and Recommendations on the 2026 Report of the Society for the Advancement of Psychotherapy Work Group on AI and Psychotherapy",
+        "author_name": "ABPP (Gavazzi & Cooper)"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "jmir-ai-personalized-peak-experience-schemas-2026",
+      "title_zh": "研究：AI 個人化「巔峰體驗」音頻即時降低負面基模（n=182，MIT Media Lab）",
+      "title_en": "AI-generated personalized peak experiences reduce state-level negativity schema (n=182, JMIR AI)",
+      "summary_zh": "《JMIR AI》2026 年 12 月 22 日刊出隨機盲法研究（作者包括 MIT Media Lab 的 Pattie Maes）：182 名一般成人聆聽卓別靈《大獨裁者》演說原版、中性 AI 複製版，或針對負面／悲觀基模改寫的 AI 複製版。針對基模的版本即時降低負面基模的幅度約為中性版兩倍，調整基線後仍顯著；三版都提升情緒喚起，寒顫（aesthetic chills）帶來普遍好處但不解釋針對版的優勢。效果只量度即時反應、樣本非臨床個案，作者明言屬初步結果。",
+      "summary_en": "Published 22 December 2026 in JMIR AI, this randomized blinded study (including MIT Media Lab's Pattie Maes) gave 182 general-population adults Chaplin's Great Dictator speech, a neutral AI clone, or an AI clone rewritten to target the negativity/pessimism schema. The schema-specific clone reduced state negativity roughly twice as much as the neutral clone, remaining significant after baseline adjustment; all versions raised arousal, and chills conferred a general benefit but did not explain the targeted advantage. Effects were immediate only, in a non-clinical sample.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "對照試驗",
+      "evidence_note": "隨機盲法三臂研究（n=182），只量度單次聆聽後即時狀態，非臨床樣本、無跟進。",
+      "evidence_quote": "published 22.Dec.2026",
+      "page_date": "2026-12-22",
+      "brief_zh": [
+        "針對基模改寫的 AI 音頻，負面基模即時降幅約為中性版兩倍",
+        "寒顫有普遍好處，但不中介針對版的優勢",
+        "作者含商業利益：研究團隊成員共同創辦相關公司（見原文披露）"
+      ],
+      "caution": "即時狀態改變不等於基模或症狀的持久改變；一般成人樣本不可推論到臨床個案，AI 複製聲音亦涉及同意與披露問題。",
+      "supervision_questions": [
+        "用 AI 生成針對個案基模的內容，知情同意要交代甚麼？",
+        "即時情緒提升與治療改變之間，督導上怎樣避免混淆？"
+      ],
+      "tags": [
+        "AI",
+        "基模治療",
+        "MIT Media Lab",
+        "情緒"
+      ],
+      "population": [
+        "成人",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "利益衝突披露",
+        "AI 生成內容披露"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://ai.jmir.org/2026/1/e57317",
+        "title": "Targeting Early Maladaptive Schemas With AI-Generated Personalized Peak Experiences: Randomized, Blinded Study of State-Level Negativity Reduction in a General-Population Sample",
+        "author_name": "JMIR AI (Schoeller et al.)"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "nocd-childhood-ocd-symptoms-assessment-jan-2027",
+      "title_zh": "免費線上培訓：兒童強迫症的症狀與評估（Sara Conley）",
+      "title_en": "Free Live Webinar: Childhood OCD — Symptoms and Assessment (Sara Conley)",
+      "summary_zh": "NOCD Academy 免費 2 小時線上直播，2027 年 1 月 26 日美西時間 8:00–10:00（港澳 1 月 27 日凌晨 0:00–2:00），由兒童青少年服務總監 Sara Conley 博士主講：兒童強迫症診斷準則與標示（specifiers）、當代研究、臨床晤談與實證評估工具。入門程度，對象為心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員；2 CE 學分。報名需開 NOCD Academy 帳戶，活動開始前 30 分鐘截止；全程直播參加者其後可看錄影。",
+      "summary_en": "A free 2-hour live webinar from NOCD Academy on 26 January 2027, 8:00-10:00am PT (27 January 00:00-02:00 Macau time), led by Sara Conley, PhD, Director of Child and Adolescent Services: diagnostic criteria and specifiers for childhood OCD, contemporary research, clinical interviewing and evidence-based assessment tools. Introductory level for psychologists, social workers, counselors, marriage and family therapists and other mental health professionals; 2 CE credits. Registration requires a NOCD Academy account and closes 30 minutes before the event.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "產品宣稱",
+      "evidence_note": "主辦方課程頁列明日期、免費、CE 與對象；頁面無發布日期。",
+      "evidence_quote": "January 26, 2027",
+      "page_date": "",
+      "brief_zh": [
+        "2027 年 1 月 26 日美西 8:00–10:00 直播（港澳 1 月 27 日凌晨 0:00–2:00），免費，2 CE",
+        "主題：兒童 OCD 診斷準則、標示與實證評估工具",
+        "報名需開帳戶，開始前 30 分鐘截止"
+      ],
+      "caution": "入門課程不構成 OCD 專長認證；CE 認可視乎執照司法管轄區，港澳專業人員要自行確認。",
+      "supervision_questions": [
+        "兒童 OCD 評估中，怎樣區分發展常態儀式與臨床強迫症狀？"
+      ],
+      "tags": [
+        "兒童心理",
+        "強迫症",
+        "評估",
+        "免費培訓"
+      ],
+      "population": [
+        "臨床工作者",
+        "兒童青少年"
+      ],
+      "verify_needed": true,
+      "verify_reason": "活動頁無註明發佈日期；活動日期、免費、線上形式及截止安排已核實",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.nocdacademy.com/courses/childhood-ocd-symptoms-and-assessment-january",
+        "title": "Childhood OCD: Symptoms and Assessment",
+        "author_name": "NOCD Academy"
+      },
+      "training": {
+        "provider": "NOCD Academy",
+        "format": "線上直播",
+        "price": "免費",
+        "price_tier": "免費",
+        "ce_credits": "2 CE 學分",
+        "language": "英文",
+        "event_date": "2027-01-26",
+        "deadline": "",
+        "audience_level": "心理學家、社工、輔導員、婚姻家庭治療師及其他精神健康專業人員（入門）",
+        "topic": "兒童強迫症的症狀與評估",
+        "signup_url": "https://www.nocdacademy.com/courses/childhood-ocd-symptoms-and-assessment-january"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42935019/",
+      "reason": "已收錄（EFT schism）"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208732/",
+      "reason": "已收錄（Who Cares for the Carers）"
+    },
+    {
+      "url": "https://www.apa.org/news/press/releases/2026/12/psychologists-wary-chatbots",
+      "reason": "已收錄（APA 執業調查）"
+    },
+    {
+      "url": "https://psycnet.apa.org/doi/10.1037/ser0001106",
+      "reason": "Online First 2026-12-10，超出近 15 日範圍"
+    },
+    {
+      "url": "https://www.nocdacademy.com/courses/fundamentals-of-exposure-based-therapy-for-ocd-and-anxiety-disorders",
+      "reason": "已收錄"
+    },
+    {
+      "url": "https://www.nocdacademy.com/courses/recognizing-and-treating-generalized-anxiety-disorder-jan",
+      "reason": "已收錄"
+    },
+    {
+      "url": "https://complextraumatrainingcenter.com/calendar/free-introduction-to-space-2027-01-29/",
+      "reason": "已收錄"
+    },
+    {
+      "url": "https://thetherapytap.com/bringing-movement-into-trauma-treatment/",
+      "reason": "已收錄（PESI 創傷敏感運動）"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "週二組（A-E 區、新聞媒體、電子報、美國心理師、K 區培訓），近 15 日（2026-12-14 起）。聖誕期間新內容少，多數候選已由 Feed 線收錄。NOCD 兒童 OCD 培訓報名需開帳戶，未代報，留 Gu 處理。"
+}
