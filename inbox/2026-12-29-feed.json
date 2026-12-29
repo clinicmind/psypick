@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "run_at": "2026-12-29T13:21:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "burden-of-autonomy-genai-therapeutic-users-ethics-2026",
+      "title_zh": "研究：用生成式 AI 做情緒支援的人擔心甚麼——「自主的負擔」與責任轉移（2026）",
+      "title_en": "The Burden of Autonomy: Ethical Concerns Among Active Therapeutic Users of Generative AI (2026)",
+      "summary_zh": "《Psychological Services》2026 年 12 月 14 日先行刊登研究：270 名來自 29 個國家、反覆用 ChatGPT 做情緒與心理健康支援的使用者（59.6% 女性、27.0% 有已診斷心理健康狀況），經主題分析歸納出四類倫理憂慮——資訊準確性、能力與責任、 不公平影響、數據保護。作者指出，AI 缺乏主觀情感經驗與同理能力，令責任轉移到使用者身上，單靠個人 AI 素養承擔不了，須有制度層面的政策與倫理指引。",
+      "summary_en": "Psychological Services (ahead of print, 14 Dec 2026): 270 repeat ChatGPT users from 29 countries who used it for emotional and mental health support (59.6% female; 27.0% with diagnosed mental health conditions) raised four ethical concern themes — information accuracy, competency and liability, unfair influences, and data protection. The authors argue that AI's lack of subjective emotional experience shifts liability onto users, a burden individual AI literacy alone cannot carry; system-level policy is needed.",
+      "category": "AI 與倫理",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "同儕審查期刊先行刊登；270 名活躍使用者的主題分析，屬質性研究，無對照組，不能推論因果或盛行率。",
+      "evidence_quote": "shifts liability to users",
+      "page_date": "2026-12-14",
+      "brief_zh": [
+        "樣本 270 人、29 個國家；59.6% 女性、40.7% Black、27.0% 有已診斷心理健康狀況",
+        "四類憂慮：資訊準確性；能力、情感覺察與責任；不公平影響（強化負面基模、過度依賴）；數據保護",
+        "與 APA 倫理守則對照後，獨有憂慮包括「自主的負擔」、責任轉移、欠缺主觀情感經驗與同理"
+      ],
+      "caution": "質性主題分析，只反映自願參與的活躍使用者觀點；研究對象是通用生成式 AI（ChatGPT），不是受監管的臨床工具。作者未申報廠商資助資料於摘要頁，利益衝突待查證。",
+      "supervision_questions": [
+        "個案用通用 AI 做情緒支援時，你會怎樣同佢討論責任界線——邊啲判斷唔可以交畀 AI？",
+        "當個案對 AI 產生依賴或負面基模被強化，你有甚麼臨床訊號可以及早察覺？"
+      ],
+      "tags": [
+        "生成式AI",
+        "AI倫理",
+        "ChatGPT",
+        "使用者觀點",
+        "責任界線"
+      ],
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "心理治療師",
+        "督導"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "AI依賴",
+        "責任轉移",
+        "私隱"
+      ],
+      "model_names": [
+        "ChatGPT"
+      ],
+      "source": {
+        "url": "https://www.ovid.com/journals/psyser/fulltext/10.1037/ser0001106~the-burden-of-autonomy-ethical-concerns-among-active",
+        "title": "The Burden of Autonomy: Ethical Concerns Among Active Therapeutic Users of Generative Artificial Intelligence for Emotional and Mental Health Support",
+        "author_name": "Psychological Services (Besada et al.)",
+        "content": "DOI: 10.1037/ser0001106，2026-12-14 先行刊登。"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "online-dbt-skills-training-chinese-university-students-protocol-2026",
+      "title_zh": "研究方案：全線上 DBT 技巧訓練對中國大學生情緒失調——隨機對照試驗方案（2026）",
+      "title_en": "Online DBT Skills Training vs Psychoeducation for Chinese University Students: RCT Protocol (2026)",
+      "summary_zh": "《Frontiers in Psychiatry》2026 年 12 月 18 日刊登研究方案（尚無結果）：四川大學華西醫院團隊計劃招募 100 名 18–25 歲、情緒失調（DERS ≥ 80）的中國大學生，隨機分派至 8 週全線上完整四模組 DBT 技巧訓練組，或頻率、時長、形式配對的心理教育對照組（每週一次、90 分鐘）。主要結果為第 8 週 DERS 總分變化，另跟進至介入後 24 週。試驗註冊 ChiCTR2600123868。",
+      "summary_en": "Frontiers in Psychiatry (18 Dec 2026) study protocol, no results yet: West China Hospital, Sichuan University plans to recruit 100 Chinese university students aged 18–25 with emotion dysregulation (DERS ≥ 80), randomised 1:1 to an 8-week fully online complete four-module DBT skills training group or a matched psychoeducation control (weekly, 90 minutes). Primary outcome is DERS total change at week 8, with follow-up to 24 weeks post-intervention. Registered as ChiCTR2600123868.",
+      "category": "研究與證據",
+      "kind": "research",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "同儕審查期刊刊登的研究方案，只有設計、未有結果；證據等級按前導處理，成效未證實。",
+      "evidence_quote": "A total of 100 university students",
+      "page_date": "2026-12-18",
+      "brief_zh": [
+        "計劃招募 100 名 18–25 歲大學生，DERS ≥ 80，1:1 隨機分派",
+        "8 週全線上完整四模組 DBT 技巧訓練 vs 配對心理教育（每週一次、90 分鐘）",
+        "主要結果第 8 週 DERS 變化；跟進至介入後 12 週及 24 週；註冊 ChiCTR2600123868"
+      ],
+      "caution": "這是研究方案，不是結果報告：目前不能說線上 DBT 技巧訓練有效。參加者與帶領者無法盲法，結果全屬自評；單中心、非臨床大學生樣本，推論至臨床個案須謹慎。",
+      "supervision_questions": [
+        "大學輔導服務資源有限時，全線上完整四模組 DBT 技巧訓練同心理教育，邊樣值得先投放？需要甚麼證據先決定？",
+        "非臨床學生樣本的結果，點樣先可以謹慎咁借用到臨床個案？"
+      ],
+      "tags": [
+        "DBT",
+        "辯證行為治療",
+        "技巧訓練",
+        "大學生",
+        "情緒失調",
+        "研究方案",
+        "線上介入"
+      ],
+      "population": [
+        "臨床心理學家",
+        "輔導員",
+        "心理治療師",
+        "督導"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1990074/pdf",
+        "title": "Online dialectical behavior therapy skills training versus psychoeducation for improving emotion dysregulation in Chinese university students: a study protocol for a randomized controlled trial",
+        "author_name": "Frontiers in Psychiatry (Wang et al.)",
+        "content": "DOI: 10.3389/fpsyt.2026.1990074，2026-12-18 刊登。"
+      }
+    }
+  ],
+  "run_note": "Feed 讀取工具在排程環境不可用（只有 unit_create），按既定後備以公開搜尋篩選；已上架項目（NOCD 暴露治療、DBT+EMDR 可行性試驗、台灣跨診斷 DBT 方案、JMIR AI 基模研究）已去重跳過；PAI 指引只有聚合站轉載、未找到官方頁，跳過。今次無培訓，無報名事項。 助人專業人員情緒聚焦訓練質性研究已上架（eft-training-helping-professionals-self-care-2026），去重移除。"
+}
