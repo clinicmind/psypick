@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "run_at": "2027-01-01T01:00:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "bacp-working-ethically-with-risk-2027",
+      "title_zh": "BACP 線上研討 2027：輔導中合乎倫理地處理風險（自殺意念與自傷）",
+      "title_en": "BACP Online PDD 2027: Working Ethically with Risk in Counselling",
+      "summary_zh": "BACP 2027 年 1 月 21 日上午 9:30 至下午 1:30 線上舉辦專業發展日（PDD），由 Katherine Caffrey 主持，面向處理自殺意念或自傷個案的治療師。內容包括風險評估提問、打破保密的時機與方法、安全計劃的利弊，以及治療師自我照顧；含三小時 CPD、證書及至 2027 年 2 月 18 日的錄影回看。",
+      "summary_en": "BACP online professional development day on 21 January 2027 with Katherine Caffrey on ethical risk work with suicidal ideation and self-harm, including confidentiality, safety planning and therapist self-care; three CPD hours with on-demand access to 18 February 2027.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方活動頁，日期與內容照原頁；費用未在擷取文字顯示。",
+      "evidence_quote": "This event will take place online",
+      "page_date": "",
+      "brief_zh": [
+        "1 月 21 日線上，英國時間 9:30am–1:30pm",
+        "主題：風險評估、保密、安全計劃、治療師自我照顧",
+        "三小時 CPD，錄影回看至 2 月 18 日"
+      ],
+      "caution": "費用未在擷取文字顯示，報名前回官方頁核實；英國法律與保密框架與港澳不同，應用時須對照本地守則。",
+      "supervision_questions": [
+        "何時打破保密才合乎比例與本地守則？",
+        "安全計劃如何避免變成形式化文件？"
+      ],
+      "tags": [
+        "會議",
+        "BACP",
+        "風險",
+        "自傷",
+        "倫理"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁擷取文字未顯示費用及發布日期。",
+      "ethics_flags": [
+        "自殺風險"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://www.bacp.co.uk/events/opdd210127-online-pdd-210127-working-ethically-with-risk-in-counselling/",
+        "title": "Working Ethically with Risk in Counselling",
+        "author_name": "British Association for Counselling & Psychotherapy (BACP)",
+        "content": "主辦方官方活動頁。"
+      },
+      "training": {
+        "provider": "British Association for Counselling & Psychotherapy (BACP)",
+        "format": "線上",
+        "price": "",
+        "price_tier": "其他",
+        "ce_credits": "三小時 CPD",
+        "language": "英語",
+        "event_date": "2027-01-21",
+        "deadline": "",
+        "audience_level": "處理自殺意念或自傷個案的治療師",
+        "topic": "輔導中的風險倫理",
+        "signup_url": "https://www.bacp.co.uk/events/opdd210127-online-pdd-210127-working-ethically-with-risk-in-counselling/"
+      },
+      "conference": {
+        "slug": "bacp-working-ethically-with-risk-2027",
+        "name_zh": "BACP 線上研討 2027：輔導中合乎倫理地處理風險",
+        "name_en": "BACP Online PDD 2027: Working Ethically with Risk in Counselling",
+        "start": "2027-01-21",
+        "end": "2027-01-21",
+        "city": "",
+        "country": "英國",
+        "region": "歐洲",
+        "format": "線上",
+        "language": "英語",
+        "organizer": "British Association for Counselling & Psychotherapy (BACP)",
+        "fee_text": "",
+        "url": "https://www.bacp.co.uk/events/opdd210127-online-pdd-210127-working-ethically-with-risk-in-counselling/",
+        "register_url": "https://www.bacp.co.uk/events/opdd210127-online-pdd-210127-working-ethically-with-risk-in-counselling/",
+        "venue": "線上",
+        "summary_zh": "2027 年 1 月 21 日英國時間上午 9:30 至下午 1:30 線上，Katherine Caffrey 主持，面向處理自殺意念或自傷個案的治療師：風險評估、打破保密、安全計劃與治療師自我照顧。三小時 CPD，錄影回看至 2027 年 2 月 18 日。",
+        "themes": [
+          "風險倫理",
+          "自傷",
+          "保密",
+          "安全計劃"
+        ],
+        "interest_zh": "風險工作線上 CPD，適合處理自殺意念與自傷個案的輔導員；費用待核。",
+        "domains": [
+          "臨床心理"
+        ],
+        "verify_needed": true,
+        "verify_notes": "官方頁擷取文字未顯示費用，報名前請回官方頁核實。",
+        "speakers": [
+          {
+            "name": "Katherine Caffrey"
+          }
+        ],
+        "deadline": "",
+        "last_checked": "2027-01-01"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "rehabilitation-psychology-conference-2027",
+      "title_zh": "第 29 屆復康心理學年會 RP2027（2027 年 2 月 4 至 7 日，美國 Plano）",
+      "title_en": "29th Annual Rehabilitation Psychology Conference RP2027",
+      "summary_zh": "第 29 屆復康心理學年會（RP2027）2027 年 2 月 4 至 7 日在美國德州 Plano 的 Hilton Dallas/Plano Granite Park 實體舉行，主題「New Frontiers in Rehabilitation Psychology」，由 Academy of Rehabilitation Psychology 與 APA 第 22 分會主導。只設實體、無虛擬選項；早鳥報名至 2027 年 1 月 18 日，預計提供 APA CE 學分。",
+      "summary_en": "The 29th Rehabilitation Psychology Conference runs 4-7 February 2027 in Plano, Texas, in person only, led by the Academy of Rehabilitation Psychology and APA Division 22; early registration to 18 January 2027.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "會議官方頁，日期、地點、形式照原頁；報名費分級未在擷取文字顯示。",
+      "evidence_quote": "February 4–7, 2027",
+      "page_date": "",
+      "brief_zh": [
+        "2 月 4 至 7 日，美國 Plano 實體舉行，無虛擬選項",
+        "主題：復康心理學新前沿",
+        "早鳥報名至 1 月 18 日"
+      ],
+      "caution": "實體會議需赴美；報名費按類別與會員身分分級，擷取文字未列金額，報名前回官方頁核實。",
+      "supervision_questions": [
+        "復康心理學的跨專業模式對本地服務有何可借鑑之處？"
+      ],
+      "tags": [
+        "會議",
+        "復康心理學",
+        "APA Division 22"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁擷取文字未列報名費金額及發布日期。",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://rehabpsychconference.org/",
+        "title": "Rehabilitation Psychology Mid-Winter Conference – February 4-7, 2027",
+        "author_name": "Academy of Rehabilitation Psychology / APA Division 22",
+        "content": "會議官方頁。"
+      },
+      "training": {
+        "provider": "Academy of Rehabilitation Psychology / APA Division 22",
+        "format": "實體",
+        "price": "",
+        "price_tier": "其他",
+        "ce_credits": "APA CE（預計提供，數目待公布）",
+        "language": "英語",
+        "event_date": "2027-02-04",
+        "deadline": "2027-01-18",
+        "audience_level": "心理學家、受訓者及跨專業復康人員",
+        "topic": "復康心理學",
+        "signup_url": "https://rehabpsychconference.org/"
+      },
+      "conference": {
+        "slug": "rehabilitation-psychology-conference-2027",
+        "name_zh": "第 29 屆復康心理學年會 RP2027",
+        "name_en": "29th Annual Rehabilitation Psychology Conference (RP2027)",
+        "start": "2027-02-04",
+        "end": "2027-02-07",
+        "city": "Plano",
+        "country": "美國",
+        "region": "北美",
+        "format": "實體",
+        "language": "英語",
+        "organizer": "Academy of Rehabilitation Psychology / APA Division 22",
+        "fee_text": "",
+        "url": "https://rehabpsychconference.org/",
+        "register_url": "https://rehabpsychconference.org/",
+        "venue": "Hilton Dallas/Plano Granite Park",
+        "summary_zh": "2027 年 2 月 4 至 7 日於美國德州 Plano 實體舉行，主題「New Frontiers in Rehabilitation Psychology」，無虛擬選項。早鳥報名至 2027 年 1 月 18 日，預計提供 APA CE 學分。",
+        "themes": [
+          "復康心理學",
+          "跨專業復康",
+          "健康公平"
+        ],
+        "interest_zh": "復康心理學專科年會，實體於美國，費用分級待核。",
+        "domains": [
+          "臨床心理"
+        ],
+        "verify_needed": true,
+        "verify_notes": "官方頁擷取文字未列報名費金額，報名前請回官方頁核實。",
+        "speakers": [],
+        "deadline": "2027-01-18",
+        "last_checked": "2027-01-01"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.pesi.co.uk/sales/uk_s_002436_mindfulnesscon_organic-2555618/",
+      "reason": "2027年2月24日，超出未來6週"
+    },
+    {
+      "reason": "Masterson 會議 2027年2月13至14日，超出未來6週（至2月12日）"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "F區會議新收2項，入 conferences.json 整檔維護，不經轉換器上架。"
+}

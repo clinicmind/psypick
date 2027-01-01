@@ -1,0 +1,394 @@
+{
+  "version": 2,
+  "run_at": "2027-01-01T01:00:00+00:00",
+  "items": [
+    {
+      "type": "case",
+      "slug": "taiwan-mental-health-support-age-12-2027",
+      "title_zh": "台灣政策：心理健康支持方案 2027 年起下修至 12 歲，每人每年 3 次免費心理諮商",
+      "title_en": "Taiwan Mental Health Support Scheme Lowers Age to 12 from 2027",
+      "summary_zh": "台灣衛福部宣布，「青壯世代心理健康支持方案」自 2027 年 1 月 1 日起由 15 至 45 歲向下延伸至 12 歲，投入新台幣 4.3 億元，每人每年 3 次免費心理諮商。配套包括強化高風險個案轉銜、建立兒少心理諮商知情同意能力評估指引（不會因沒有家長同意書便拒於門外），以及擴展通訊心理諮商與偏遠地區服務。",
+      "summary_en": "Taiwan's Ministry of Health and Welfare lowers its mental health support scheme from ages 15-45 to age 12 from 1 January 2027, with NT$430 million funding and three free counselling sessions per person per year, plus referral, consent-guideline and tele-counselling measures.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "政府政策報道（央廣轉述衛福部心理健康司說明），非研究證據；金額與次數照原頁。",
+      "evidence_quote": "自明年1月1日起將服務向下延伸至12歲國中階段",
+      "page_date": "2026-12-28",
+      "brief_zh": [
+        "2027 年 1 月 1 日起適用年齡下修至 12 歲",
+        "每人每年 3 次免費心理諮商，經費新台幣 4.3 億元",
+        "配套：高風險轉銜、兒少知情同意指引、通訊諮商擴展"
+      ],
+      "caution": "此為台灣方案，港澳讀者不適用；報道提及自殺統計，轉述時避免渲染方法與細節。台灣求助：生命線 1995。",
+      "supervision_questions": [
+        "兒少知情同意與家長參與如何平衡？",
+        "3 次免費諮商後的高風險轉銜責任由誰跟進？"
+      ],
+      "tags": [
+        "台灣",
+        "心理健康政策",
+        "兒少心理健康",
+        "免費心理諮商"
+      ],
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [
+        "自殺報道"
+      ],
+      "model_names": [],
+      "source": {
+        "url": "https://www.rti.org.tw/news?uid=3&pid=1060022",
+        "title": "兒少自殺死亡呈上升趨勢 2027元旦起免費心理諮商下修至12歲",
+        "author_name": "Rti 中央廣播電臺",
+        "content": "衛福部政策宣布之報道，數字照原頁。"
+      },
+      "training": null
+    },
+    {
+      "type": "case",
+      "slug": "ucep-functional-behavioural-analysis-online-jan-2027",
+      "title_zh": "線上培訓：功能行為分析及其應用（FBA）工作坊（1 月 9 及 16 日，廣東話）",
+      "title_en": "Online Workshop: Functional Behavioural Analysis and Its Application (9 & 16 Jan 2027)",
+      "summary_zh": "情緒健康輔導服務（UCEP）2027 年 1 月 9 日及 16 日上午 9:30 至下午 1:00 以 Zoom 線上舉辦功能行為分析（FBA）工作坊，由臨床心理學家黃玫芳博士以廣東話授課，講解以行為動機分析設計介入策略，特別針對自閉症譜系與 ADHD 等特殊學習需要相關的問題行為。對象為輔導員、社工、治療師、教師及助人專業工作者，費用正價 HK$1,800。",
+      "summary_en": "UCEP runs a Cantonese Zoom workshop on Functional Behavioural Analysis on 9 and 16 January 2027, 9:30am-1:00pm, led by clinical psychologist Dr Rose Wong, for counsellors, social workers, therapists and educators; regular fee HK$1,800.",
+      "category": "進修培訓",
+      "kind": "training",
+      "evidence_hint": "個人經驗或評論",
+      "evidence_note": "主辦方培訓頁，日期、費用、對象照原頁；頁面無發布日期。",
+      "evidence_quote": "2027年1月9日 及 1月16日（星期六）",
+      "page_date": "",
+      "brief_zh": [
+        "1 月 9 及 16 日上午 Zoom 線上，廣東話",
+        "主題：FBA 與 SEN 學生行為技巧",
+        "正價 HK$1,800（早鳥 HK$1,650 至 11 月 30 日已過）"
+      ],
+      "caution": "收費培訓；報名經 Google Form，原頁擷取文字未顯示表單連結，報名前請向主辦方確認名額與付款方式。",
+      "supervision_questions": [
+        "FBA 的行為功能假設如何在個案紀錄中寫得可驗證？"
+      ],
+      "tags": [
+        "功能行為分析",
+        "FBA",
+        "特殊教育需要",
+        "線上培訓",
+        "香港"
+      ],
+      "population": [
+        "臨床工作者"
+      ],
+      "verify_needed": true,
+      "verify_reason": "原頁無發布日期；報名 Google Form 連結未在擷取文字顯示，signup_url 暫用主辦方課程頁。",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://ucep.org.hk/services/courses.htm",
+        "title": "情緒健康輔導服務 Emotional Health & Counselling Service",
+        "author_name": "情緒健康輔導服務（UCEP）",
+        "content": "主辦方官方課程頁。"
+      },
+      "training": {
+        "provider": "情緒健康輔導服務 Emotional Health & Counselling Service (UCEP)",
+        "format": "線上授課 (Zoom)",
+        "price": "正價 HK$1,800",
+        "price_tier": "其他",
+        "ce_credits": "",
+        "language": "廣東話",
+        "event_date": "2027-01-09",
+        "deadline": "",
+        "audience_level": "輔導員、社工、治療師、教師、教育工作者、醫護人員、助人專業工作者及其學生",
+        "topic": "功能行為分析及其應用（FBA）、SEN 學生行為",
+        "signup_url": "https://ucep.org.hk/services/courses.htm"
+      }
+    },
+    {
+      "type": "case",
+      "slug": "anna-freud-boxing-peer-mentoring-southwark-2026",
+      "title_zh": "英國兒童心理：Anna Freud 與 In Your Corner 以拳擊加朋輩導師做早期支援（11 至 18 歲）",
+      "title_en": "Anna Freud and In Your Corner: Boxing and Peer Mentoring for Early Support",
+      "summary_zh": "Anna Freud 與 In Your Corner 在倫敦 Southwark 合辦 12 週小組，13 名 11 至 18 歲青少年以非接觸拳擊結合情緒支援，朋輩導師受訓以心智化（mentalizing）技巧聆聽與陪伴。計劃面向未達專科門檻的青少年，可經學校、地方政府或兒童服務轉介；2027 及 2028 年將再辦兩期朋輩導師組別。",
+      "summary_en": "Anna Freud and In Your Corner ran a 12-week Southwark group for 13 young people aged 11-18 combining non-contact boxing with emotional support and peer mentors trained in mentalizing; two more mentor cohorts follow in 2027 and 2028.",
+      "category": "臨床實務",
+      "kind": "practice",
+      "evidence_hint": "前導或質性研究",
+      "evidence_note": "機構計劃報道，含參加者與家長回饋；無對照組成效數據，不宜作療效宣稱。",
+      "evidence_quote": "combined boxing and emotional support",
+      "page_date": "2026-12-29",
+      "brief_zh": [
+        "12 週、13 名 11 至 18 歲青少年、非接觸拳擊加情緒支援",
+        "朋輩導師受心智化技巧訓練",
+        "面向未達專科門檻者，經學校等轉介"
+      ],
+      "caution": "計劃規模小、無成效對照數據；拳擊元素須由合資格教練帶領並做風險評估，不可直接移植為治療處方。",
+      "supervision_questions": [
+        "朋輩導師的界線、保密與升級轉介如何督導？",
+        "運動型小組如何篩選不適合參加的青少年？"
+      ],
+      "tags": [
+        "英國",
+        "兒童心理",
+        "朋輩支援",
+        "心智化",
+        "早期介入"
+      ],
+      "population": [
+        "兒童青少年",
+        "臨床工作者"
+      ],
+      "verify_needed": false,
+      "verify_reason": "",
+      "ethics_flags": [],
+      "model_names": [],
+      "source": {
+        "url": "https://www.annafreud.org/news/young-people-in-southwark-get-early-mental-health-support-through-boxing-and-peer-mentoring/",
+        "title": "Young People in Southwark Get Early Mental Health Support Through Boxing and Peer Mentoring",
+        "author_name": "Anna Freud",
+        "content": "機構官方新聞稿，數字照原頁；不轉載參加者姓名。"
+      },
+      "training": null
+    },
+    {
+      "type": "family",
+      "evidence_quote": "工作坊開始報名日期為2027年1月2日",
+      "page_date": "",
+      "family": {
+        "kind": "activity",
+        "title_zh": "親子工作坊：畫中有話——寫給孫中山先生的明信片（沙田公共圖書館，1 月 16 日）",
+        "title_en": "Parent-Child Postcard Workshop (Sha Tin Public Library, 16 Jan)",
+        "summary_zh": "香港公共圖書館與孫中山紀念館合辦，2027 年 1 月 16 日下午 2 時至 3 時 30 分在沙田公共圖書館舉行。參加者在導師指導下用乾花、顏色色紙和卡紙等材料設計明信片，圖書館提供材料及清潔用品。適合 6 至 12 歲小朋友由一位家長陪同，粵語進行，費用全免；2027 年 1 月 2 日起致電或親臨相關圖書館報名，名額有限先到先得。",
+        "summary_en": "Free Cantonese postcard-making workshop for ages 6-12 with one parent, 16 Jan 2027, Sha Tin Public Library; registration from 2 Jan 2027 by phone or in person.",
+        "ages": [
+          "6-12歲"
+        ],
+        "topic": "親子活動",
+        "region": "香港",
+        "tips": [
+          "2027 年 1 月 2 日起才接受報名，查詢電話 2694 3788",
+          "材料由圖書館提供，可按需要自備防污用品"
+        ],
+        "source_type": "政府",
+        "posted_at": "",
+        "tags": [
+          "親子工作坊",
+          "明信片",
+          "沙田公共圖書館",
+          "香港"
+        ],
+        "verify_needed": false,
+        "verify_reason": "",
+        "activity": {
+          "date_start": "2027-01-16",
+          "date_end": "2027-01-16",
+          "time": "下午2時至下午3時30分",
+          "venue": "沙田公共圖書館",
+          "price": "費用全免",
+          "free": true,
+          "age_range": "6至12歲小朋友由一位家長陪同參加",
+          "signup": "2027年1月2日起致電2694 3788或親臨相關圖書館報名",
+          "deadline": "",
+          "organizer": "香港公共圖書館與孫中山紀念館合辦",
+          "last_checked": "2027-01-01"
+        },
+        "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/307251/stories-in-pictures-postcards-to-dr-sun-yat-sen-parent-child-workshop",
+        "source_title": "「畫中有話：寫給孫中山先生的明信片」親子工作坊",
+        "org": "香港公共圖書館",
+        "slug": "hkpl-postcard-parent-child-workshop-2027-01-16",
+        "when_to_seek_help": "",
+        "bounty": null,
+        "created_at": "2027-01-01T01:00:00+00:00",
+        "ended": false
+      },
+      "source": {
+        "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/307251/stories-in-pictures-postcards-to-dr-sun-yat-sen-parent-child-workshop",
+        "title": "「畫中有話：寫給孫中山先生的明信片」親子工作坊",
+        "author_name": "香港公共圖書館"
+      }
+    },
+    {
+      "type": "family",
+      "evidence_quote": "適合 6 - 9 歲小朋友 及 其1位家長參加",
+      "page_date": "",
+      "family": {
+        "kind": "activity",
+        "title_zh": "親子工作坊：讓孩子從親子共讀認識自我（香港中央圖書館，1 月 23 日）",
+        "title_en": "Parent-Child Workshop: Self-Discovery Through Shared Reading (23 Jan)",
+        "summary_zh": "香港公共圖書館主辦、聖雅各福群會青萌銅鑼灣綜合服務中心主持，2027 年 1 月 23 日上午 11 時至中午 12 時 30 分在香港中央圖書館二樓兒童活動室舉行。內容包括熱身遊戲、親子共讀技巧介紹及演示、講故事時間、主題勞作「幻彩鏡子」及延伸閱讀推介。適合 6 至 9 歲小朋友及其 1 位家長，每場 30 組家庭，粵語進行；活動舉行前一星期開始接受電話或親臨報名。",
+        "summary_en": "Shared-reading workshop for ages 6-9 with one parent, 23 Jan 2027 at Hong Kong Central Library; 30 families, registration opens one week before by phone or in person.",
+        "ages": [
+          "6-12歲"
+        ],
+        "topic": "親子活動",
+        "region": "香港",
+        "tips": [
+          "活動前一星期才開始報名，查詢電話 2921 0385",
+          "每組家庭只需登記一個名額，先到先得"
+        ],
+        "source_type": "政府",
+        "posted_at": "",
+        "tags": [
+          "親子共讀",
+          "認識自我",
+          "香港中央圖書館",
+          "香港"
+        ],
+        "verify_needed": true,
+        "verify_reason": "原頁未列費用，參加前請向圖書館查詢。",
+        "activity": {
+          "date_start": "2027-01-23",
+          "date_end": "2027-01-23",
+          "time": "上午11時至中午12時30分",
+          "venue": "香港中央圖書館 (二樓兒童活動室)",
+          "price": "",
+          "free": false,
+          "age_range": "6 - 9 歲小朋友及其1位家長",
+          "signup": "每節活動舉行前一星期開始接受電話2921 0385或親臨2樓兒童圖書館櫃檯報名",
+          "deadline": "",
+          "organizer": "香港公共圖書館主辦（主持：聖雅各福群會青萌銅鑼灣綜合服務中心）",
+          "last_checked": "2027-01-01"
+        },
+        "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/309835/parent-child-workshops-parent-child-workshops-unlocking-self-discovery-through-parent-child-reading",
+        "source_title": "親子工作坊：讓孩子從親子共讀認識自我",
+        "org": "香港公共圖書館",
+        "slug": "hkpl-parent-child-reading-self-discovery-2027-01-23",
+        "when_to_seek_help": "",
+        "bounty": null,
+        "created_at": "2027-01-01T01:00:00+00:00",
+        "ended": false
+      },
+      "source": {
+        "url": "https://www.hkpl.gov.hk/tc/extension-activities/event-detail/309835/parent-child-workshops-parent-child-workshops-unlocking-self-discovery-through-parent-child-reading",
+        "title": "親子工作坊：讓孩子從親子共讀認識自我",
+        "author_name": "香港公共圖書館"
+      }
+    },
+    {
+      "type": "family",
+      "evidence_quote": "No dia 9 de Janeiro de 2027",
+      "page_date": "2026-12-28",
+      "family": {
+        "kind": "activity",
+        "title_zh": "澳門親子「自然學堂」工作坊：植物浮游瓶（路氹城生態保護區，1 月 9 日）",
+        "title_en": "Macau Parent-Child Nature Classroom: Herbarium Bottle Workshop (9 Jan)",
+        "summary_zh": "澳門環境保護局 2027 年 1 月 9 日上午 10 時及下午 3 時在路氹城生態保護區舉辦親子「自然學堂」工作坊，每場 10 組（每組 1 位小朋友和 1 位陪同成人），活動約兩個半小時。導師講解生態知識，指導小朋友用就地取材的植物製作植物浮游瓶。2026 年 12 月 29 日起可致電環保熱線 2876 2626 或經網頁報名，名額有限額滿即止；建議自備飲水樽並做好防蚊防曬。",
+        "summary_en": "Macau DSPA parent-child nature workshop on 9 Jan 2027 (10am and 3pm, 10 pairs per session) making herbarium bottles at Cotai Ecological Zone; register via hotline 2876 2626 or website.",
+        "ages": [
+          "3-6歲",
+          "6-12歲"
+        ],
+        "topic": "親子活動",
+        "region": "澳門",
+        "tips": [
+          "每場只設 10 組，盡早致電 2876 2626 報名",
+          "自備飲水樽，做好防蚊和防曬"
+        ],
+        "source_type": "政府",
+        "posted_at": "2026-12-28",
+        "tags": [
+          "親子工作坊",
+          "自然學堂",
+          "路氹城生態保護區",
+          "澳門"
+        ],
+        "verify_needed": true,
+        "verify_reason": "官方葡文頁未列適合年齡及費用，年齡分組為編輯估計，報名前請向環境保護局確認。",
+        "activity": {
+          "date_start": "2027-01-09",
+          "date_end": "2027-01-09",
+          "time": "上午10時及下午3時（每場約兩個半小時）",
+          "venue": "路氹城生態保護區",
+          "price": "",
+          "free": false,
+          "age_range": "",
+          "signup": "2026年12月29日起致電環保熱線2876 2626或經網頁報名",
+          "deadline": "",
+          "organizer": "澳門環境保護局",
+          "last_checked": "2027-01-01"
+        },
+        "url": "https://www.gov.mo/pt/noticias/860404/",
+        "source_title": "Está aberta a inscrição para as actividades ecológicas de Janeiro de 2027 nas Zonas Ecológicas",
+        "org": "澳門環境保護局",
+        "slug": "macau-dspa-nature-classroom-2027-01-09",
+        "when_to_seek_help": "",
+        "bounty": null,
+        "created_at": "2027-01-01T01:00:00+00:00",
+        "ended": false
+      },
+      "source": {
+        "url": "https://www.gov.mo/pt/noticias/860404/",
+        "title": "生態區2027年1月生態活動接受報名",
+        "author_name": "澳門環境保護局"
+      }
+    },
+    {
+      "type": "family",
+      "evidence_quote": "盼透過親子及師生共讀",
+      "page_date": "2026-12-31",
+      "family": {
+        "kind": "article",
+        "title_zh": "守住數位身體界線：婦援會推幼兒繪本《等一下，我不想拍！》與青少年圖文書《界線》",
+        "title_en": "Digital Body Boundaries: Two New Books for Young Children and Teens",
+        "summary_zh": "台灣婦女救援基金會 2026 年 12 月 31 日推出幼兒繪本《等一下，我不想拍！》及青少年圖文書《界線》，回應家長曬娃與數位戀愛中索討私密影像等風險。繪本以 2 至 6 歲常見情境設計翻翻書，幫助家長留意孩子被拍時的停頓與不舒服；圖文書從姊弟兩個視角談情感操縱，強調信任不等於犧牲。教育工作者或家長可寄送 80 元郵票索書。",
+        "summary_en": "Taiwan's Garden of Hope Foundation released a picture book for ages 2-6 on being photographed and a graphic book for teens on digital dating boundaries; educators and parents can request copies by sending NT$80 in stamps.",
+        "ages": [
+          "1-3歲",
+          "3-6歲",
+          "12-18歲"
+        ],
+        "topic": "螢幕與AI",
+        "region": "台灣",
+        "tips": [
+          "拍照或上傳前先問孩子，留意停頓與不舒服的反應",
+          "同青少年講明：信任不等於犧牲，不以私密影像作交換"
+        ],
+        "source_type": "媒體",
+        "posted_at": "2026-12-31",
+        "tags": [
+          "數位身體界線",
+          "身體自主權",
+          "親子共讀",
+          "台灣"
+        ],
+        "verify_needed": false,
+        "verify_reason": "",
+        "activity": null,
+        "url": "https://www.rti.org.tw/news?uid=3&pid=1060697",
+        "source_title": "從家長曬娃到數位戀愛 婦援會推2新書教兒少守住身體界線",
+        "org": "Rti 中央廣播電臺",
+        "slug": "taiwan-digital-body-boundaries-books-2026-12-31",
+        "when_to_seek_help": "如孩子被索討私密影像或感到受威脅，應保存證據並向學校、社工或警方求助；台灣安心專線 1925。",
+        "bounty": null,
+        "created_at": "2027-01-01T01:00:00+00:00",
+        "ended": false
+      },
+      "source": {
+        "url": "https://www.rti.org.tw/news?uid=3&pid=1060697",
+        "title": "從家長曬娃到數位戀愛 婦援會推2新書教兒少守住身體界線",
+        "author_name": "Rti 中央廣播電臺"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.hkps.org.hk/en/education/activities_detail/138/",
+      "reason": "實體證書課程，非全程線上培訓"
+    },
+    {
+      "url": "https://lcpan.psychology.hku.hk/join-the-lab",
+      "reason": "認知脫離症候群賞金已收錄"
+    },
+    {
+      "url": "https://lablinkhk.com/studies/hku-hku-peace-lab-daily-commute-environment-noise-air-pollution-and-mental-heal-277?lang=en",
+      "reason": "第三方聚合，報名經小紅書，不收"
+    },
+    {
+      "url": "https://course.wacare.live/zh/course/270090179084160/main?associationId=14349721209120&categoryId=2573402601949",
+      "reason": "長照積分課程，需註冊帳戶，對象非心理專業核心，略過"
+    }
+  ],
+  "unreachable_sources": [],
+  "notes": "週五組：港台澳+英國兒童 case 3、親子活動 3、親子文章 1、賞金獵人 0（合資格新招募已收錄或第三方聚合）。無免費專業線上培訓需代報名（UCEP FBA 為收費 HK$1,800）。"
+}
